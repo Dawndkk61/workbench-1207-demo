@@ -1,0 +1,1272 @@
+{
+  "source": "@icon-park/svg@1.4.2",
+  "style": {
+    "viewBox": "0 0 24 24",
+    "strokeWidth": 2,
+    "strokeLinecap": "round",
+    "strokeLinejoin": "round",
+    "sourceGrid": 48,
+    "innerColor": "white"
+  },
+  "fileKey": "cNZuY3R4Dr26HE2AQgr29N",
+  "componentSet": "9226:22127",
+  "list": [
+    {
+      "id": "sidebar-left",
+      "title": "左侧栏",
+      "group": "工作台",
+      "iconpark": "left-bar",
+      "mode": "line",
+      "body": "<rect x=\"6\" y=\"6\" width=\"36\" height=\"36\" rx=\"3\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M16 6V42\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M13 42H19\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M13 6H19\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+      "aliases": [
+        "assets/sidebar.svg"
+      ],
+      "nodes": [],
+      "file": "assets/icons/sidebar-left.svg"
+    },
+    {
+      "id": "sidebar-right",
+      "title": "项目面板",
+      "group": "工作台",
+      "iconpark": "right-bar",
+      "mode": "line",
+      "body": "<rect x=\"6\" y=\"6\" width=\"36\" height=\"36\" rx=\"3\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M32 6V42\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M29 42H35\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M29 6H35\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+      "aliases": [
+        "assets/project-sidebar.svg",
+        "category=system, name=sidebar, style=line"
+      ],
+      "nodes": [
+        {
+          "id": "9588:16270",
+          "name": "category=system, name=sidebar, style=line"
+        }
+      ],
+      "file": "assets/icons/sidebar-right.svg"
+    },
+    {
+      "id": "control-platform-filled",
+      "title": "项目",
+      "group": "工作台",
+      "iconpark": "application-one-filled",
+      "mode": "fill",
+      "body": "<path d=\"M41 13.9997L24 4L7 13.9997V33.9998L24 44L41 33.9998V13.9997Z\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M16 18.9976L23.9932 24.0002L31.9951 18.9976\" stroke=\"white\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M24 24V33\" stroke=\"white\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+      "aliases": [
+        "assets/project-icon.svg",
+        "category=system, name=project, style=fill"
+      ],
+      "nodes": [
+        {
+          "id": "9741:4772",
+          "name": "category=system, name=project, style=fill"
+        }
+      ],
+      "file": "assets/icons/control-platform-filled.svg"
+    },
+    {
+      "id": "folder-open-1",
+      "title": "打开文件夹",
+      "group": "工作台",
+      "iconpark": "folder-open",
+      "mode": "line",
+      "body": "<path d=\"M4 9V41L9 21H39.5V15C39.5 13.8954 38.6046 13 37.5 13H24L19 7H6C4.89543 7 4 7.89543 4 9Z\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M40 41L44 21H8.8125L4 41H40Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+      "aliases": [
+        "assets/folder.svg",
+        "assets/project.svg",
+        "assets/project-nav.svg",
+        "assets/review-shortcut.svg",
+        "category=file, name=folder-open, style=line",
+        "Infcode",
+        "InfCode"
+      ],
+      "nodes": [
+        {
+          "id": "9580:13040",
+          "name": "category=file, name=folder-open, style=line"
+        }
+      ],
+      "file": "assets/icons/folder-open-1.svg"
+    },
+    {
+      "id": "palette",
+      "title": "创意设计",
+      "group": "工作台",
+      "iconpark": "platte",
+      "mode": "line",
+      "body": "<path d=\"M24 44C29.9601 44 26.3359 35.136 30 31C33.1264 27.4709 44 29.0856 44 24C44 12.9543 35.0457 4 24 4C12.9543 4 4 12.9543 4 24C4 35.0457 12.9543 44 24 44Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M28 17C29.6569 17 31 15.6569 31 14C31 12.3431 29.6569 11 28 11C26.3431 11 25 12.3431 25 14C25 15.6569 26.3431 17 28 17Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M16 21C17.6569 21 19 19.6569 19 18C19 16.3431 17.6569 15 16 15C14.3431 15 13 16.3431 13 18C13 19.6569 14.3431 21 16 21Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M17 34C18.6569 34 20 32.6569 20 31C20 29.3431 18.6569 28 17 28C15.3431 28 14 29.3431 14 31C14 32.6569 15.3431 34 17 34Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/>",
+      "aliases": [
+        "assets/design-system-icon.svg",
+        "assets/design-tag-icon.svg",
+        "assets/shortcut-design.svg",
+        "assets/suggestion-design.svg",
+        "category=activity, name=palette, style=line",
+        "创意设计"
+      ],
+      "nodes": [
+        {
+          "id": "9615:23475",
+          "name": "category=activity, name=palette, style=line"
+        }
+      ],
+      "file": "assets/icons/palette.svg"
+    },
+    {
+      "id": "scan",
+      "title": "代码审查",
+      "group": "工作台",
+      "iconpark": "scan-code",
+      "mode": "line",
+      "body": "<path d=\"M6 15V6H15\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M15 42H6V33\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M42 33V42H33\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M33 6H42V15\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M10 24H38\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+      "aliases": [
+        "assets/shortcut-review.svg",
+        "assets/suggestion-review.svg",
+        "category=activity, name=scan-code, style=line",
+        "代码审查"
+      ],
+      "nodes": [
+        {
+          "id": "9615:23463",
+          "name": "category=activity, name=scan-code, style=line"
+        }
+      ],
+      "file": "assets/icons/scan.svg"
+    },
+    {
+      "id": "experiment",
+      "title": "测试执行",
+      "group": "工作台",
+      "iconpark": "experiment-one",
+      "mode": "line",
+      "body": "<path d=\"M10.7769 30L18.019 15.0386V4H30.0283V15.0386L37.246 30\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M7.79433 43.673C6.16744 42.8855 5.48698 40.9282 6.27449 39.3013L10.7769 30C10.7769 30 18.0001 35 24.0001 30C30.0001 25 37.2461 30 37.2461 30L41.7352 39.3052C41.9492 39.7488 42.0603 40.2348 42.0603 40.7273C42.0603 42.5347 40.595 44 38.7876 44H9.22025C8.72636 44 8.23888 43.8882 7.79433 43.673Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/>",
+      "aliases": [
+        "assets/shortcut-test.svg",
+        "assets/suggestion-test.svg",
+        "category=activity, name=experiment, style=line",
+        "测试执行"
+      ],
+      "nodes": [
+        {
+          "id": "9615:23468",
+          "name": "category=activity, name=experiment, style=line"
+        }
+      ],
+      "file": "assets/icons/experiment.svg"
+    },
+    {
+      "id": "file-code-1",
+      "title": "开发",
+      "group": "工作台",
+      "iconpark": "file-code",
+      "mode": "line",
+      "body": "<path d=\"M10 44H38C39.1046 44 40 43.1046 40 42V14H30V4H10C8.89543 4 8 4.89543 8 6V42C8 43.1046 8.89543 44 10 44Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M30 4L40 14\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M27 24L32 29L27 34\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M21 24L16 29L21 34\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+      "aliases": [
+        "assets/shortcut-dev.svg",
+        "assets/suggestion-dev.svg",
+        "category=file, name=html, style=line",
+        "编码",
+        "SDLC 工厂"
+      ],
+      "nodes": [
+        {
+          "id": "9574:2519",
+          "name": "category=file, name=html, style=line"
+        }
+      ],
+      "file": "assets/icons/file-code-1.svg"
+    },
+    {
+      "id": "file-markdown",
+      "title": "文档",
+      "group": "工作台",
+      "iconpark": "notes",
+      "mode": "line",
+      "body": "<path d=\"M8 6C8 4.89543 8.89543 4 10 4H30L40 14V42C40 43.1046 39.1046 44 38 44H10C8.89543 44 8 43.1046 8 42V6Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M16 20H32\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M16 28H32\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+      "aliases": [
+        "assets/document.svg",
+        "assets/reference.svg",
+        "category=file, name=markdown, style=line",
+        "产物管理"
+      ],
+      "nodes": [
+        {
+          "id": "9574:2514",
+          "name": "category=file, name=markdown, style=line"
+        }
+      ],
+      "file": "assets/icons/file-markdown.svg"
+    },
+    {
+      "id": "control-platform",
+      "title": "扩展",
+      "group": "工作台",
+      "iconpark": "stereo-perspective",
+      "mode": "line",
+      "body": "<path d=\"M4 44V14L14 4H44V34L34 44H4Z\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M34 14V44\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M14 4L14 34\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M4 14L34 14\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M44 4L34 14\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M4 44L14 34\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M14 34L44 34\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+      "aliases": [
+        "assets/shortcut-understand.svg",
+        "assets/suggestion-understand.svg",
+        "category=activity, name=stereo-perspective, style=line",
+        "扩展"
+      ],
+      "nodes": [
+        {
+          "id": "9615:23455",
+          "name": "category=activity, name=stereo-perspective, style=line"
+        }
+      ],
+      "file": "assets/icons/control-platform.svg"
+    },
+    {
+      "id": "book-open",
+      "title": "知识库",
+      "group": "工作台",
+      "iconpark": "book-open",
+      "mode": "line",
+      "body": "<path d=\"M5 7H16C20.4183 7 24 10.5817 24 15V42C24 38.6863 21.3137 36 18 36H5V7Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M43 7H32C27.5817 7 24 10.5817 24 15V42C24 38.6863 26.6863 36 30 36H43V7Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/>",
+      "aliases": [
+        "assets/knowledge-book.svg",
+        "category=activity, name=read, style=line",
+        "知识库"
+      ],
+      "nodes": [
+        {
+          "id": "9226:22128",
+          "name": "category=activity, name=read, style=line"
+        }
+      ],
+      "file": "assets/icons/book-open.svg"
+    },
+    {
+      "id": "pen-quill",
+      "title": "摘要",
+      "group": "工作台",
+      "iconpark": "pencil",
+      "mode": "line",
+      "body": "<g clip-path=\"url(#ipref-line-pencil)\"><path d=\"M30.9995 8.99902L38.9995 16.999\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M7.99953 31.999L35.9994 4L43.9995 11.999L15.9995 39.999L5.99951 41.999L7.99953 31.999Z\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M30.9995 8.99902L38.9995 16.999\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8.99951 31.999L15.9995 38.999\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M12.9995 34.999L34.9995 12.999\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><defs><clipPath id=\"ipref-line-pencil\"><rect width=\"48\" height=\"48\" fill=\"currentColor\"/></clipPath></defs>",
+      "aliases": [
+        "assets/summary-feather.svg"
+      ],
+      "nodes": [],
+      "file": "assets/icons/pen-quill.svg"
+    },
+    {
+      "id": "dashboard",
+      "title": "用量",
+      "group": "工作台",
+      "iconpark": "dashboard",
+      "mode": "line",
+      "body": "<path d=\"M8.44365 41.5564C4.46243 37.5751 2 32.0751 2 26C2 13.8497 11.8497 4 24 4C36.1503 4 46 13.8497 46 26C46 32.0751 43.5376 37.5751 39.5564 41.5564\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M14.1005 35.8995C11.567 33.366 10 29.866 10 26C10 18.268 16.268 12 24 12\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M24 26V18\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+      "aliases": [
+        "assets/usage.svg"
+      ],
+      "nodes": [],
+      "file": "assets/icons/dashboard.svg"
+    },
+    {
+      "id": "setting-1",
+      "title": "设置",
+      "group": "工作台",
+      "iconpark": "setting-two",
+      "mode": "line",
+      "body": "<path d=\"M18.2838 43.1713C14.9327 42.1736 11.9498 40.3213 9.58787 37.867C10.469 36.8227 11 35.4734 11 34.0001C11 30.6864 8.31371 28.0001 5 28.0001C4.79955 28.0001 4.60139 28.01 4.40599 28.0292C4.13979 26.7277 4 25.3803 4 24.0001C4 21.9095 4.32077 19.8938 4.91579 17.9995C4.94381 17.9999 4.97188 18.0001 5 18.0001C8.31371 18.0001 11 15.3138 11 12.0001C11 11.0488 10.7786 10.1493 10.3846 9.35011C12.6975 7.1995 15.5205 5.59002 18.6521 4.72314C19.6444 6.66819 21.6667 8.00013 24 8.00013C26.3333 8.00013 28.3556 6.66819 29.3479 4.72314C32.4795 5.59002 35.3025 7.1995 37.6154 9.35011C37.2214 10.1493 37 11.0488 37 12.0001C37 15.3138 39.6863 18.0001 43 18.0001C43.0281 18.0001 43.0562 17.9999 43.0842 17.9995C43.6792 19.8938 44 21.9095 44 24.0001C44 25.3803 43.8602 26.7277 43.594 28.0292C43.3986 28.01 43.2005 28.0001 43 28.0001C39.6863 28.0001 37 30.6864 37 34.0001C37 35.4734 37.531 36.8227 38.4121 37.867C36.0502 40.3213 33.0673 42.1736 29.7162 43.1713C28.9428 40.752 26.676 39.0001 24 39.0001C21.324 39.0001 19.0572 40.752 18.2838 43.1713Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M24 31C27.866 31 31 27.866 31 24C31 20.134 27.866 17 24 17C20.134 17 17 20.134 17 24C17 27.866 20.134 31 24 31Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/>",
+      "aliases": [
+        "assets/project-settings.svg",
+        "assets/settings.svg",
+        "category=system, name=settings-gear, style=line"
+      ],
+      "nodes": [
+        {
+          "id": "9580:12980",
+          "name": "category=system, name=settings-gear, style=line"
+        }
+      ],
+      "file": "assets/icons/setting-1.svg"
+    },
+    {
+      "id": "terminal-window",
+      "title": "终端",
+      "group": "工作台",
+      "iconpark": "terminal",
+      "mode": "line",
+      "body": "<rect x=\"4\" y=\"8\" width=\"40\" height=\"32\" rx=\"2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M12 18L19 24L12 30\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M23 32H36\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+      "aliases": [
+        "category=activity, name=terminal, style=line"
+      ],
+      "nodes": [
+        {
+          "id": "9226:22134",
+          "name": "category=activity, name=terminal, style=line"
+        }
+      ],
+      "file": "assets/icons/terminal-window.svg"
+    },
+    {
+      "id": "desktop",
+      "title": "计算机",
+      "group": "工作台",
+      "iconpark": "computer",
+      "mode": "line",
+      "body": "<rect x=\"19\" y=\"32\" width=\"10\" height=\"9\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"5\" y=\"8\" width=\"38\" height=\"24\" rx=\"2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M22 27H26\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M14 41L34 41\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+      "aliases": [
+        "assets/computer.svg"
+      ],
+      "nodes": [],
+      "file": "assets/icons/desktop.svg"
+    },
+    {
+      "id": "app",
+      "title": "应用市场",
+      "group": "工作台",
+      "iconpark": "all-application",
+      "mode": "line",
+      "body": "<path d=\"M18 6H8C6.89543 6 6 6.89543 6 8V18C6 19.1046 6.89543 20 8 20H18C19.1046 20 20 19.1046 20 18V8C20 6.89543 19.1046 6 18 6Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M18 28H8C6.89543 28 6 28.8954 6 30V40C6 41.1046 6.89543 42 8 42H18C19.1046 42 20 41.1046 20 40V30C20 28.8954 19.1046 28 18 28Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M40 6H30C28.8954 6 28 6.89543 28 8V18C28 19.1046 28.8954 20 30 20H40C41.1046 20 42 19.1046 42 18V8C42 6.89543 41.1046 6 40 6Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M40 28H30C28.8954 28 28 28.8954 28 30V40C28 41.1046 28.8954 42 30 42H40C41.1046 42 42 41.1046 42 40V30C42 28.8954 41.1046 28 40 28Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/>",
+      "aliases": [
+        "能力与资源",
+        "市场"
+      ],
+      "nodes": [],
+      "file": "assets/icons/app.svg"
+    },
+    {
+      "id": "file-code-1-filled",
+      "title": "代码文件",
+      "group": "工作台",
+      "iconpark": "file-code-filled",
+      "mode": "fill",
+      "body": "<path d=\"M10 44H38C39.1046 44 40 43.1046 40 42V14H30V4H10C8.89543 4 8 4.89543 8 6V42C8 43.1046 8.89543 44 10 44Z\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M30 4L40 14\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M27 24L32 29L27 34\" stroke=\"white\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M21 24L16 29L21 34\" stroke=\"white\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+      "aliases": [],
+      "nodes": [],
+      "file": "assets/icons/file-code-1-filled.svg"
+    },
+    {
+      "id": "book",
+      "title": "笔记本",
+      "group": "工作台",
+      "iconpark": "notebook",
+      "mode": "line",
+      "body": "<path d=\"M10 6C10 4.89543 10.8954 4 12 4H40C41.1046 4 42 4.89543 42 6V42C42 43.1046 41.1046 44 40 44H12C10.8954 44 10 43.1046 10 42V6Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M34 6V42\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M6 14H14\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M6 24H14\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M6 34H14\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M27 4H39\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M27 44H39\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+      "aliases": [
+        "category=file, name=notebook, style=line"
+      ],
+      "nodes": [
+        {
+          "id": "9677:15035",
+          "name": "category=file, name=notebook, style=line"
+        }
+      ],
+      "file": "assets/icons/book.svg"
+    },
+    {
+      "id": "search",
+      "title": "搜索",
+      "group": "操作",
+      "iconpark": "search",
+      "mode": "line",
+      "body": "<path d=\"M21 38C30.3888 38 38 30.3888 38 21C38 11.6112 30.3888 4 21 4C11.6112 4 4 11.6112 4 21C4 30.3888 11.6112 38 21 38Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M26.657 14.3431C25.2093 12.8954 23.2093 12 21.0001 12C18.791 12 16.791 12.8954 15.3433 14.3431\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M33.2216 33.2217L41.7069 41.707\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+      "aliases": [
+        "assets/context-search.svg",
+        "category=system, name=search, style=line"
+      ],
+      "nodes": [
+        {
+          "id": "9505:22571",
+          "name": "category=system, name=search, style=line"
+        }
+      ],
+      "file": "assets/icons/search.svg"
+    },
+    {
+      "id": "add",
+      "title": "添加",
+      "group": "操作",
+      "iconpark": "plus",
+      "mode": "line",
+      "body": "<path d=\"M24.0605 10L24.0239 38\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M10 24L38 24\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+      "aliases": [
+        "assets/plus.svg",
+        "assets/plus-white.svg",
+        "category=system, name=plus, style=line"
+      ],
+      "nodes": [
+        {
+          "id": "9505:22745",
+          "name": "category=system, name=plus, style=line"
+        }
+      ],
+      "file": "assets/icons/add.svg"
+    },
+    {
+      "id": "add-rectangle",
+      "title": "新建任务",
+      "group": "操作",
+      "iconpark": "add",
+      "mode": "line",
+      "body": "<rect x=\"6\" y=\"6\" width=\"36\" height=\"36\" rx=\"3\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M24 16V32\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M16 24L32 24\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+      "aliases": [
+        "assets/nav.svg",
+        "新的任务"
+      ],
+      "nodes": [],
+      "file": "assets/icons/add-rectangle.svg"
+    },
+    {
+      "id": "filter",
+      "title": "筛选",
+      "group": "操作",
+      "iconpark": "filter",
+      "mode": "line",
+      "body": "<path d=\"M6 9L20.4 25.8178V38.4444L27.6 42V25.8178L42 9H6Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/>",
+      "aliases": [
+        "assets/context-filter.svg",
+        "category=system, name=filter, style=line"
+      ],
+      "nodes": [
+        {
+          "id": "9588:17371",
+          "name": "category=system, name=filter, style=line"
+        }
+      ],
+      "file": "assets/icons/filter.svg"
+    },
+    {
+      "id": "copy",
+      "title": "复制",
+      "group": "操作",
+      "iconpark": "copy",
+      "mode": "line",
+      "body": "<path d=\"M13 12.4316V7.8125C13 6.2592 14.2592 5 15.8125 5H40.1875C41.7408 5 43 6.2592 43 7.8125V32.1875C43 33.7408 41.7408 35 40.1875 35H35.5163\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M32.1875 13H7.8125C6.2592 13 5 14.2592 5 15.8125V40.1875C5 41.7408 6.2592 43 7.8125 43H32.1875C33.7408 43 35 41.7408 35 40.1875V15.8125C35 14.2592 33.7408 13 32.1875 13Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/>",
+      "aliases": [],
+      "nodes": [],
+      "file": "assets/icons/copy.svg"
+    },
+    {
+      "id": "edit",
+      "title": "编辑",
+      "group": "操作",
+      "iconpark": "edit-two",
+      "mode": "line",
+      "body": "<path d=\"M42 26V40C42 41.1046 41.1046 42 40 42H8C6.89543 42 6 41.1046 6 40V8C6 6.89543 6.89543 6 8 6L22 6\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M14 26.7199V34H21.3172L42 13.3081L34.6951 6L14 26.7199Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/>",
+      "aliases": [
+        "category=activity, name=edit, style=line"
+      ],
+      "nodes": [
+        {
+          "id": "9226:22131",
+          "name": "category=activity, name=edit, style=line"
+        }
+      ],
+      "file": "assets/icons/edit.svg"
+    },
+    {
+      "id": "delete",
+      "title": "删除",
+      "group": "操作",
+      "iconpark": "delete",
+      "mode": "line",
+      "body": "<path d=\"M9 10V44H39V10H9Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M20 20V33\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M28 20V33\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M4 10H44\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M16 10L19.289 4H28.7771L32 10H16Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/>",
+      "aliases": [
+        "category=system, name=delete, style=line"
+      ],
+      "nodes": [
+        {
+          "id": "9505:23614",
+          "name": "category=system, name=delete, style=line"
+        }
+      ],
+      "file": "assets/icons/delete.svg"
+    },
+    {
+      "id": "share",
+      "title": "分享",
+      "group": "操作",
+      "iconpark": "share-one",
+      "mode": "line",
+      "body": "<path d=\"M35 16C37.7614 16 40 13.7614 40 11C40 8.23858 37.7614 6 35 6C32.2386 6 30 8.23858 30 11C30 13.7614 32.2386 16 35 16Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M13 29C15.7614 29 18 26.7614 18 24C18 21.2386 15.7614 19 13 19C10.2386 19 8 21.2386 8 24C8 26.7614 10.2386 29 13 29Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M30.0004 13.5745L17.3393 21.2454\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M17.3385 26.5639L30.6789 34.4469\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M35 32C37.7614 32 40 34.2386 40 37C40 39.7614 37.7614 42 35 42C32.2386 42 30 39.7614 30 37C30 34.2386 32.2386 32 35 32Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/>",
+      "aliases": [
+        "extensions-data.js/createExtShareSvg"
+      ],
+      "nodes": [],
+      "file": "assets/icons/share.svg"
+    },
+    {
+      "id": "send-1",
+      "title": "发送",
+      "group": "操作",
+      "iconpark": "send",
+      "mode": "line",
+      "body": "<path d=\"M43 5L29.7 43L22.1 25.9L5 18.3L43 5Z\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M43.0001 5L22.1001 25.9\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+      "aliases": [
+        "category=system, name=send, style=line"
+      ],
+      "nodes": [
+        {
+          "id": "9513:24714",
+          "name": "category=system, name=send, style=line"
+        }
+      ],
+      "file": "assets/icons/send-1.svg"
+    },
+    {
+      "id": "move",
+      "title": "拖动",
+      "group": "操作",
+      "iconpark": "drag",
+      "mode": "line",
+      "body": "<path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M19 10C19 12.2091 17.2091 14 15 14C12.7909 14 11 12.2091 11 10C11 7.79086 12.7909 6 15 6C17.2091 6 19 7.79086 19 10ZM15 28C17.2091 28 19 26.2091 19 24C19 21.7909 17.2091 20 15 20C12.7909 20 11 21.7909 11 24C11 26.2091 12.7909 28 15 28ZM15 42C17.2091 42 19 40.2091 19 38C19 35.7909 17.2091 34 15 34C12.7909 34 11 35.7909 11 38C11 40.2091 12.7909 42 15 42Z\" fill=\"currentColor\"/><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M37 10C37 12.2091 35.2091 14 33 14C30.7909 14 29 12.2091 29 10C29 7.79086 30.7909 6 33 6C35.2091 6 37 7.79086 37 10ZM33 28C35.2091 28 37 26.2091 37 24C37 21.7909 35.2091 20 33 20C30.7909 20 29 21.7909 29 24C29 26.2091 30.7909 28 33 28ZM33 42C35.2091 42 37 40.2091 37 38C37 35.7909 35.2091 34 33 34C30.7909 34 29 35.7909 29 38C29 40.2091 30.7909 42 33 42Z\" fill=\"currentColor\"/>",
+      "aliases": [
+        "category=system, name=drag, style=line"
+      ],
+      "nodes": [
+        {
+          "id": "9513:24779",
+          "name": "category=system, name=drag, style=line"
+        }
+      ],
+      "file": "assets/icons/move.svg"
+    },
+    {
+      "id": "adjustment",
+      "title": "调整",
+      "group": "操作",
+      "iconpark": "setting-config",
+      "mode": "line",
+      "body": "<path d=\"M41.5 10H35.5\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M27.5 6V14\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M27.5 10L5.5 10\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M13.5 24H5.5\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M21.5 20V28\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M43.5 24H21.5\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M41.5 38H35.5\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M27.5 34V42\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M27.5 38H5.5\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+      "aliases": [
+        "category=system, name=settings, style=line"
+      ],
+      "nodes": [
+        {
+          "id": "9505:22757",
+          "name": "category=system, name=settings, style=line"
+        }
+      ],
+      "file": "assets/icons/adjustment.svg"
+    },
+    {
+      "id": "fullscreen-1",
+      "title": "全屏",
+      "group": "操作",
+      "iconpark": "full-screen",
+      "mode": "line",
+      "body": "<path d=\"M33 6H42V15\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M42 33V42H33\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M15 42H6V33\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M6 15V6H15\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+      "aliases": [
+        "assets/expand.svg"
+      ],
+      "nodes": [],
+      "file": "assets/icons/fullscreen-1.svg"
+    },
+    {
+      "id": "more",
+      "title": "更多操作",
+      "group": "操作",
+      "iconpark": "more",
+      "mode": "line",
+      "body": "<circle cx=\"12\" cy=\"24\" r=\"3\" fill=\"currentColor\"/><circle cx=\"24\" cy=\"24\" r=\"3\" fill=\"currentColor\"/><circle cx=\"36\" cy=\"24\" r=\"3\" fill=\"currentColor\"/>",
+      "aliases": [
+        "assets/more.svg"
+      ],
+      "nodes": [],
+      "file": "assets/icons/more.svg"
+    },
+    {
+      "id": "ellipsis",
+      "title": "更多选项",
+      "group": "操作",
+      "iconpark": "more-one",
+      "mode": "line",
+      "body": "<circle cx=\"24\" cy=\"12\" r=\"3\" fill=\"currentColor\"/><circle cx=\"24\" cy=\"24\" r=\"3\" fill=\"currentColor\"/><circle cx=\"24\" cy=\"35\" r=\"3\" fill=\"currentColor\"/>",
+      "aliases": [
+        "category=system, name=more, style=line"
+      ],
+      "nodes": [
+        {
+          "id": "9588:17852",
+          "name": "category=system, name=more, style=line"
+        }
+      ],
+      "file": "assets/icons/ellipsis.svg"
+    },
+    {
+      "id": "bulletpoint",
+      "title": "列表",
+      "group": "操作",
+      "iconpark": "list-two",
+      "mode": "line",
+      "body": "<path d=\"M9 42C11.2091 42 13 40.2091 13 38C13 35.7909 11.2091 34 9 34C6.79086 34 5 35.7909 5 38C5 40.2091 6.79086 42 9 42Z\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M9 14C11.2091 14 13 12.2092 13 10C13 7.79086 11.2091 6 9 6C6.79086 6 5 7.79086 5 10C5 12.2092 6.79086 14 9 14Z\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M9 28C11.2091 28 13 26.2092 13 24C13 21.7908 11.2091 20 9 20C6.79086 20 5 21.7908 5 24C5 26.2092 6.79086 28 9 28Z\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M21 24H43\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M21 38H43\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M21 10H43\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+      "aliases": [
+        "assets/tab-list.svg"
+      ],
+      "nodes": [],
+      "file": "assets/icons/bulletpoint.svg"
+    },
+    {
+      "id": "order-ascending",
+      "title": "升序",
+      "group": "操作",
+      "iconpark": "sort-amount-up",
+      "mode": "line",
+      "body": "<path d=\"M23 9H43\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M5 16L13 8\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M13 8V42\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M23 19H39\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M23 29H35\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M23 39H31\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+      "aliases": [
+        "demo.js/treeSortSvg/asc"
+      ],
+      "nodes": [],
+      "file": "assets/icons/order-ascending.svg"
+    },
+    {
+      "id": "order-descending",
+      "title": "降序",
+      "group": "操作",
+      "iconpark": "sort-amount-down",
+      "mode": "line",
+      "body": "<path d=\"M23 8H43\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M14 41L6 33\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M14 7V41\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M23 18H39\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M23 28H35\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M23 38H31\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+      "aliases": [
+        "demo.js/treeSortSvg/desc"
+      ],
+      "nodes": [],
+      "file": "assets/icons/order-descending.svg"
+    },
+    {
+      "id": "gesture-click",
+      "title": "点击授权",
+      "group": "操作",
+      "iconpark": "turn-on",
+      "mode": "line",
+      "body": "<path d=\"M21 43C16.2742 41.2327 12.3325 35.1851 10.3597 31.6428C9.50794 30.1134 9.95664 28.2347 11.3236 27.1411C12.8473 25.9222 15.0438 26.0438 16.4236 27.4236L18 29V17.5C18 16.1193 19.1193 15 20.5 15C21.8807 15 23 16.1193 23 17.5V23.5C23 22.1193 24.1193 21 25.5 21C26.8807 21 28 22.1193 28 23.5V25.5C28 24.1193 29.1193 23 30.5 23C31.8807 23 33 24.1193 33 25.5V27.5C33 26.1193 34.1193 25 35.5 25C36.8807 25 38 26.1193 38 27.5V35.368C38 36.4383 37.7354 37.496 37.1185 38.3707C36.0949 39.8219 34.255 42.0336 32 43C28.5 44.5 25.3701 44.6343 21 43Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M12 9L15 12\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M19 4L20 10\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M27 8L25 11\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+      "aliases": [
+        "assets/permission.svg",
+        "assets/permission-requested.svg",
+        "category=activity, name=click, style=line"
+      ],
+      "nodes": [
+        {
+          "id": "9280:25023",
+          "name": "category=activity, name=click, style=line"
+        }
+      ],
+      "file": "assets/icons/gesture-click.svg"
+    },
+    {
+      "id": "secured",
+      "title": "自动审批",
+      "group": "操作",
+      "iconpark": "shield",
+      "mode": "line",
+      "body": "<path d=\"M6 8.25564L24.0086 3L42 8.25564V19.0337C42 30.3622 34.7502 40.4194 24.0026 44.0005C13.2521 40.4195 6 30.36 6 19.0287V8.25564Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/>",
+      "aliases": [
+        "assets/shield.svg"
+      ],
+      "nodes": [],
+      "file": "assets/icons/secured.svg"
+    },
+    {
+      "id": "loading",
+      "title": "进行中",
+      "group": "任务与状态",
+      "iconpark": "loading-one",
+      "mode": "line",
+      "body": "<path d=\"M24 4V8\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M34 6.6795L32 10.1436\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M41.3203 14L37.8562 16\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M44 24H40\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M41.3203 34L37.8562 32\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M34 41.3205L32 37.8564\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M24 44V40\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M14 41.3205L16 37.8564\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M6.67969 34L10.1438 32\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M4 24H8\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M6.67969 14L10.1438 16\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M14 6.6795L16 10.1436\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+      "aliases": [
+        "assets/loading.svg",
+        "assets/task-running.svg",
+        "category=activity, name=loading, style=line"
+      ],
+      "nodes": [
+        {
+          "id": "9290:27629",
+          "name": "category=activity, name=loading, style=line"
+        }
+      ],
+      "file": "assets/icons/loading.svg"
+    },
+    {
+      "id": "check-circle-filled",
+      "title": "已完成",
+      "group": "任务与状态",
+      "iconpark": "check-one-filled",
+      "mode": "fill",
+      "body": "<path d=\"M24 44C29.5228 44 34.5228 41.7614 38.1421 38.1421C41.7614 34.5228 44 29.5228 44 24C44 18.4772 41.7614 13.4772 38.1421 9.85786C34.5228 6.23858 29.5228 4 24 4C18.4772 4 13.4772 6.23858 9.85786 9.85786C6.23858 13.4772 4 18.4772 4 24C4 29.5228 6.23858 34.5228 9.85786 38.1421C13.4772 41.7614 18.4772 44 24 44Z\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M16 24L22 30L34 18\" stroke=\"white\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+      "aliases": [
+        "assets/task-completed-check.svg",
+        "extensions-data.js/createExtBadgeSvg",
+        "category=system, name=check-circle, style=fill"
+      ],
+      "nodes": [
+        {
+          "id": "9591:19836",
+          "name": "category=system, name=check-circle, style=fill"
+        }
+      ],
+      "file": "assets/icons/check-circle-filled.svg"
+    },
+    {
+      "id": "error-circle-filled",
+      "title": "等待审批",
+      "group": "任务与状态",
+      "iconpark": "attention-filled",
+      "mode": "fill",
+      "body": "<path d=\"M24 44C29.5228 44 34.5228 41.7614 38.1421 38.1421C41.7614 34.5228 44 29.5228 44 24C44 18.4772 41.7614 13.4772 38.1421 9.85786C34.5228 6.23858 29.5228 4 24 4C18.4772 4 13.4772 6.23858 9.85786 9.85786C6.23858 13.4772 4 18.4772 4 24C4 29.5228 6.23858 34.5228 9.85786 38.1421C13.4772 41.7614 18.4772 44 24 44Z\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M24 37C25.3807 37 26.5 35.8807 26.5 34.5C26.5 33.1193 25.3807 32 24 32C22.6193 32 21.5 33.1193 21.5 34.5C21.5 35.8807 22.6193 37 24 37Z\" fill=\"white\"/><path d=\"M24 12V28\" stroke=\"white\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+      "aliases": [
+        "assets/task-approval.svg",
+        "category=system, name=alert-circle, style=fill"
+      ],
+      "nodes": [
+        {
+          "id": "9591:19842",
+          "name": "category=system, name=alert-circle, style=fill"
+        }
+      ],
+      "file": "assets/icons/error-circle-filled.svg"
+    },
+    {
+      "id": "help-rectangle-filled",
+      "title": "等待回答",
+      "group": "任务与状态",
+      "iconpark": "helpcenter-filled",
+      "mode": "fill",
+      "body": "<path d=\"M39 6H9C7.34315 6 6 7.34315 6 9V39C6 40.6569 7.34315 42 9 42H39C40.6569 42 42 40.6569 42 39V9C42 7.34315 40.6569 6 39 6Z\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M24 28.625V24.625C27.3137 24.625 30 21.9387 30 18.625C30 15.3113 27.3137 12.625 24 12.625C20.6863 12.625 18 15.3113 18 18.625\" stroke=\"white\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M24 37.625C25.3807 37.625 26.5 36.5057 26.5 35.125C26.5 33.7443 25.3807 32.625 24 32.625C22.6193 32.625 21.5 33.7443 21.5 35.125C21.5 36.5057 22.6193 37.625 24 37.625Z\" fill=\"white\"/>",
+      "aliases": [
+        "assets/task-question.svg",
+        "category=system, name=help-square, style=fill"
+      ],
+      "nodes": [
+        {
+          "id": "9591:19818",
+          "name": "category=system, name=help-square, style=fill"
+        }
+      ],
+      "file": "assets/icons/help-rectangle-filled.svg"
+    },
+    {
+      "id": "circle",
+      "title": "未开始",
+      "group": "任务与状态",
+      "iconpark": "round",
+      "mode": "line",
+      "body": "<circle cx=\"24\" cy=\"24\" r=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/>",
+      "aliases": [
+        "assets/task-idle.svg",
+        "category=system, name=circle, style=line"
+      ],
+      "nodes": [
+        {
+          "id": "9580:12856",
+          "name": "category=system, name=circle, style=line"
+        }
+      ],
+      "file": "assets/icons/circle.svg"
+    },
+    {
+      "id": "check-circle",
+      "title": "成功",
+      "group": "任务与状态",
+      "iconpark": "check-one",
+      "mode": "line",
+      "body": "<path d=\"M24 44C29.5228 44 34.5228 41.7614 38.1421 38.1421C41.7614 34.5228 44 29.5228 44 24C44 18.4772 41.7614 13.4772 38.1421 9.85786C34.5228 6.23858 29.5228 4 24 4C18.4772 4 13.4772 6.23858 9.85786 9.85786C6.23858 13.4772 4 18.4772 4 24C4 29.5228 6.23858 34.5228 9.85786 38.1421C13.4772 41.7614 18.4772 44 24 44Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M16 24L22 30L34 18\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+      "aliases": [
+        "assets/done.svg",
+        "category=system, name=check-circle, style=line"
+      ],
+      "nodes": [
+        {
+          "id": "9226:22126",
+          "name": "category=system, name=check-circle, style=line"
+        }
+      ],
+      "file": "assets/icons/check-circle.svg"
+    },
+    {
+      "id": "help-circle",
+      "title": "帮助",
+      "group": "任务与状态",
+      "iconpark": "help",
+      "mode": "line",
+      "body": "<path d=\"M24 44C29.5228 44 34.5228 41.7614 38.1421 38.1421C41.7614 34.5228 44 29.5228 44 24C44 18.4772 41.7614 13.4772 38.1421 9.85786C34.5228 6.23858 29.5228 4 24 4C18.4772 4 13.4772 6.23858 9.85786 9.85786C6.23858 13.4772 4 18.4772 4 24C4 29.5228 6.23858 34.5228 9.85786 38.1421C13.4772 41.7614 18.4772 44 24 44Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M24 28.6248V24.6248C27.3137 24.6248 30 21.9385 30 18.6248C30 15.3111 27.3137 12.6248 24 12.6248C20.6863 12.6248 18 15.3111 18 18.6248\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M24 37.6248C25.3807 37.6248 26.5 36.5055 26.5 35.1248C26.5 33.7441 25.3807 32.6248 24 32.6248C22.6193 32.6248 21.5 33.7441 21.5 35.1248C21.5 36.5055 22.6193 37.6248 24 37.6248Z\" fill=\"currentColor\"/>",
+      "aliases": [
+        "category=system, name=help-circle, style=line"
+      ],
+      "nodes": [
+        {
+          "id": "9226:22125",
+          "name": "category=system, name=help-circle, style=line"
+        }
+      ],
+      "file": "assets/icons/help-circle.svg"
+    },
+    {
+      "id": "minus-circle",
+      "title": "移除",
+      "group": "任务与状态",
+      "iconpark": "reduce-one",
+      "mode": "line",
+      "body": "<path d=\"M24 44C35.0457 44 44 35.0457 44 24C44 12.9543 35.0457 4 24 4C12.9543 4 4 12.9543 4 24C4 35.0457 12.9543 44 24 44Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M16 24L32 24\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+      "aliases": [
+        "category=system, name=minus-circle, style=line"
+      ],
+      "nodes": [
+        {
+          "id": "9226:22124",
+          "name": "category=system, name=minus-circle, style=line"
+        }
+      ],
+      "file": "assets/icons/minus-circle.svg"
+    },
+    {
+      "id": "close-circle",
+      "title": "失败",
+      "group": "任务与状态",
+      "iconpark": "close-one",
+      "mode": "line",
+      "body": "<path d=\"M24 44C35.0457 44 44 35.0457 44 24C44 12.9543 35.0457 4 24 4C12.9543 4 4 12.9543 4 24C4 35.0457 12.9543 44 24 44Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M29.6567 18.3432L18.343 29.6569\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M18.3433 18.3432L29.657 29.6569\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+      "aliases": [
+        "assets/close-circle.svg",
+        "category=system, name=close-circle, style=line",
+        "category=activity, name=failure, style=line"
+      ],
+      "nodes": [
+        {
+          "id": "9226:22123",
+          "name": "category=system, name=close-circle, style=line"
+        },
+        {
+          "id": "9265:24546",
+          "name": "category=activity, name=failure, style=line"
+        }
+      ],
+      "file": "assets/icons/close-circle.svg"
+    },
+    {
+      "id": "help-rectangle",
+      "title": "提问",
+      "group": "任务与状态",
+      "iconpark": "helpcenter",
+      "mode": "line",
+      "body": "<path d=\"M39 6H9C7.34315 6 6 7.34315 6 9V39C6 40.6569 7.34315 42 9 42H39C40.6569 42 42 40.6569 42 39V9C42 7.34315 40.6569 6 39 6Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M24 28.625V24.625C27.3137 24.625 30 21.9387 30 18.625C30 15.3113 27.3137 12.625 24 12.625C20.6863 12.625 18 15.3113 18 18.625\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M24 37.625C25.3807 37.625 26.5 36.5057 26.5 35.125C26.5 33.7443 25.3807 32.625 24 32.625C22.6193 32.625 21.5 33.7443 21.5 35.125C21.5 36.5057 22.6193 37.625 24 37.625Z\" fill=\"currentColor\"/>",
+      "aliases": [
+        "assets/approval.svg"
+      ],
+      "nodes": [],
+      "file": "assets/icons/help-rectangle.svg"
+    },
+    {
+      "id": "pause-circle-stroke",
+      "title": "暂停",
+      "group": "任务与状态",
+      "iconpark": "pause-one",
+      "mode": "line",
+      "body": "<path d=\"M24 44C35.0457 44 44 35.0457 44 24C44 12.9543 35.0457 4 24 4C12.9543 4 4 12.9543 4 24C4 35.0457 12.9543 44 24 44Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M19 18V30\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M29 18V30\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+      "aliases": [
+        "category=system, name=pause-circle, style=line"
+      ],
+      "nodes": [
+        {
+          "id": "9505:23606",
+          "name": "category=system, name=pause-circle, style=line"
+        }
+      ],
+      "file": "assets/icons/pause-circle-stroke.svg"
+    },
+    {
+      "id": "play-circle-stroke",
+      "title": "播放",
+      "group": "任务与状态",
+      "iconpark": "play",
+      "mode": "line",
+      "body": "<path d=\"M24 44C35.0457 44 44 35.0457 44 24C44 12.9543 35.0457 4 24 4C12.9543 4 4 12.9543 4 24C4 35.0457 12.9543 44 24 44Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M20 24V17.0718L26 20.5359L32 24L26 27.4641L20 30.9282V24Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/>",
+      "aliases": [
+        "category=system, name=play-circle, style=line"
+      ],
+      "nodes": [
+        {
+          "id": "9505:23670",
+          "name": "category=system, name=play-circle, style=line"
+        }
+      ],
+      "file": "assets/icons/play-circle-stroke.svg"
+    },
+    {
+      "id": "alarm",
+      "title": "定时任务",
+      "group": "任务与状态",
+      "iconpark": "alarm-clock",
+      "mode": "line",
+      "body": "<path d=\"M23.9998 44.3332C34.1251 44.3332 42.3332 36.1251 42.3332 25.9999C42.3332 15.8747 34.1251 7.66656 23.9998 7.66656C13.8746 7.66656 5.6665 15.8747 5.6665 25.9999C5.6665 36.1251 13.8746 44.3332 23.9998 44.3332Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M23.7594 15.3536L23.7582 26.3624L31.5305 34.1347\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M4 9.00001L11 4.00001\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M44 9.00001L37 4.00001\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+      "aliases": [
+        "assets/clock.svg",
+        "category=system, name=clock, style=line"
+      ],
+      "nodes": [
+        {
+          "id": "9592:21261",
+          "name": "category=system, name=clock, style=line"
+        }
+      ],
+      "file": "assets/icons/alarm.svg"
+    },
+    {
+      "id": "time",
+      "title": "时间",
+      "group": "任务与状态",
+      "iconpark": "time",
+      "mode": "line",
+      "body": "<path d=\"M24 44C35.0457 44 44 35.0457 44 24C44 12.9543 35.0457 4 24 4C12.9543 4 4 12.9543 4 24C4 35.0457 12.9543 44 24 44Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M24.0084 12.0001L24.0072 24.0089L32.4866 32.4883\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+      "aliases": [
+        "category=system, name=time, style=line"
+      ],
+      "nodes": [
+        {
+          "id": "9513:24764",
+          "name": "category=system, name=time, style=line"
+        }
+      ],
+      "file": "assets/icons/time.svg"
+    },
+    {
+      "id": "assignment-checked",
+      "title": "任务清单",
+      "group": "任务与状态",
+      "iconpark": "list-success",
+      "mode": "line",
+      "body": "<path d=\"M20 10H44\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M20 24H44\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M20 38H44\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"8\" cy=\"24\" r=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"8\" cy=\"38\" r=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M4 10L7 13L13 7\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+      "aliases": [
+        "category=activity, name=success-list, style=line"
+      ],
+      "nodes": [
+        {
+          "id": "9290:27592",
+          "name": "category=activity, name=success-list, style=line"
+        }
+      ],
+      "file": "assets/icons/assignment-checked.svg"
+    },
+    {
+      "id": "task",
+      "title": "计划",
+      "group": "任务与状态",
+      "iconpark": "plan",
+      "mode": "line",
+      "body": "<path d=\"M5 19H43V41C43 42.1046 42.1046 43 41 43H7C5.89543 43 5 42.1046 5 41V19Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M5 10C5 8.89543 5.89543 8 7 8H41C42.1046 8 43 8.89543 43 10V19H5V10Z\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M16 31L22 37L34 25\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M16 5V13\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M32 5V13\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\"/>",
+      "aliases": [
+        "category=activity, name=plan, style=line"
+      ],
+      "nodes": [
+        {
+          "id": "9322:7284",
+          "name": "category=activity, name=plan, style=line"
+        }
+      ],
+      "file": "assets/icons/task.svg"
+    },
+    {
+      "id": "arrow-left",
+      "title": "返回",
+      "group": "方向",
+      "iconpark": "arrow-left",
+      "mode": "line",
+      "body": "<path d=\"M5.79889 24H41.7989\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M17.7988 36L5.79883 24L17.7988 12\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+      "aliases": [
+        "assets/back.svg"
+      ],
+      "nodes": [],
+      "file": "assets/icons/arrow-left.svg"
+    },
+    {
+      "id": "arrow-right",
+      "title": "前进",
+      "group": "方向",
+      "iconpark": "arrow-right",
+      "mode": "line",
+      "body": "<path d=\"M41.9999 24H5.99994\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M30 12L42 24L30 36\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+      "aliases": [
+        "assets/forward.svg",
+        "extensions-data.js/createExtArrowSvg"
+      ],
+      "nodes": [],
+      "file": "assets/icons/arrow-right.svg"
+    },
+    {
+      "id": "arrow-up",
+      "title": "向上发送",
+      "group": "方向",
+      "iconpark": "arrow-up",
+      "mode": "line",
+      "body": "<path d=\"M24 6V42\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M12 18L24 6L36 18\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+      "aliases": [
+        "assets/send.svg"
+      ],
+      "nodes": [],
+      "file": "assets/icons/arrow-up.svg"
+    },
+    {
+      "id": "chevron-down",
+      "title": "展开",
+      "group": "方向",
+      "iconpark": "down",
+      "mode": "line",
+      "body": "<path d=\"M36 18L24 30L12 18\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+      "aliases": [
+        "assets/chevron.svg",
+        "assets/chevron-down.svg",
+        "assets/group-chevron.svg",
+        "assets/model-chevron.svg",
+        "assets/permission-chevron.svg",
+        "assets/small-chevron.svg",
+        "category=system, name=chevron-down, style=line"
+      ],
+      "nodes": [
+        {
+          "id": "9226:22192",
+          "name": "category=system, name=chevron-down, style=line"
+        }
+      ],
+      "file": "assets/icons/chevron-down.svg"
+    },
+    {
+      "id": "chevron-left",
+      "title": "向左",
+      "group": "方向",
+      "iconpark": "left",
+      "mode": "line",
+      "body": "<path d=\"M31 36L19 24L31 12\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+      "aliases": [
+        "category=system, name=chevron-left, style=line"
+      ],
+      "nodes": [
+        {
+          "id": "9290:27194",
+          "name": "category=system, name=chevron-left, style=line"
+        }
+      ],
+      "file": "assets/icons/chevron-left.svg"
+    },
+    {
+      "id": "chevron-right",
+      "title": "向右",
+      "group": "方向",
+      "iconpark": "right",
+      "mode": "line",
+      "body": "<path d=\"M19 12L31 24L19 36\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+      "aliases": [
+        "assets/chevron-right.svg",
+        "category=system, name=chevron-right, style=line"
+      ],
+      "nodes": [
+        {
+          "id": "9226:22196",
+          "name": "category=system, name=chevron-right, style=line"
+        }
+      ],
+      "file": "assets/icons/chevron-right.svg"
+    },
+    {
+      "id": "chevron-up",
+      "title": "收起",
+      "group": "方向",
+      "iconpark": "up",
+      "mode": "line",
+      "body": "<path d=\"M13 30L25 18L37 30\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+      "aliases": [
+        "category=system, name=chevron-up, style=line"
+      ],
+      "nodes": [
+        {
+          "id": "9290:27198",
+          "name": "category=system, name=chevron-up, style=line"
+        }
+      ],
+      "file": "assets/icons/chevron-up.svg"
+    },
+    {
+      "id": "ai-tool",
+      "title": "技能",
+      "group": "智能体",
+      "iconpark": "toolkit",
+      "mode": "line",
+      "body": "<path d=\"M8 25V38C8 39.6569 9.34315 41 11 41H37C38.6569 41 40 39.6569 40 38V25\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M5 15C5 13.8954 5.89543 13 7 13H41C42.1046 13 43 13.8954 43 15V23C43 24.1046 42.1046 25 41 25H7C5.89543 25 5 24.1046 5 23V15Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M31 13V9C31 7.89543 30.1046 7 29 7H19C17.8954 7 17 7.89543 17 9V13\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M15 23V29\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M33 23V29\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+      "aliases": [
+        "category=activity, name=skill, style=line"
+      ],
+      "nodes": [
+        {
+          "id": "9226:22132",
+          "name": "category=activity, name=skill, style=line"
+        }
+      ],
+      "file": "assets/icons/ai-tool.svg"
+    },
+    {
+      "id": "lightbulb",
+      "title": "思考",
+      "group": "智能体",
+      "iconpark": "tips",
+      "mode": "line",
+      "body": "<path d=\"M40 20C40 26.8077 35.7484 32.6224 29.7555 34.9336H24H18.2445C12.2516 32.6224 8 26.8077 8 20C8 11.1634 15.1634 4 24 4C32.8366 4 40 11.1634 40 20Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M29.7557 34.9336L29.0766 43.0831C29.0334 43.6014 28.6001 44 28.08 44H19.9203C19.4002 44 18.9669 43.6014 18.9238 43.0831L18.2446 34.9336\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M18 17V23L24 20L30 23V17\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+      "aliases": [
+        "assets/thought.svg",
+        "category=activity, name=think, style=line"
+      ],
+      "nodes": [
+        {
+          "id": "9226:22130",
+          "name": "category=activity, name=think, style=line"
+        }
+      ],
+      "file": "assets/icons/lightbulb.svg"
+    },
+    {
+      "id": "extension",
+      "title": "插件",
+      "group": "智能体",
+      "iconpark": "puzzle",
+      "mode": "line",
+      "body": "<path d=\"M4 24V12H13V10C13 6.68629 15.6863 4 19 4C22.3137 4 25 6.68629 25 10V12H34V24H38C41.3137 24 44 26.6863 44 30C44 33.3137 41.3137 36 38 36H34V44H4V36H8C11.3137 36 14 33.3137 14 30C14 26.6863 11.3137 24 8 24H4Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/>",
+      "aliases": [
+        "category=activity, name=plugin, style=line"
+      ],
+      "nodes": [
+        {
+          "id": "9226:22129",
+          "name": "category=activity, name=plugin, style=line"
+        }
+      ],
+      "file": "assets/icons/extension.svg"
+    },
+    {
+      "id": "git-branch",
+      "title": "分支",
+      "group": "智能体",
+      "iconpark": "branch-two",
+      "mode": "line",
+      "body": "<path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M36 12C38.2091 12 40 10.2091 40 8C40 5.79086 38.2091 4 36 4C33.7909 4 32 5.79086 32 8C32 10.2091 33.7909 12 36 12Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M14 12C16.2091 12 18 10.2091 18 8C18 5.79086 16.2091 4 14 4C11.7909 4 10 5.79086 10 8C10 10.2091 11.7909 12 14 12Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M14 44C16.2091 44 18 42.2091 18 40C18 37.7909 16.2091 36 14 36C11.7909 36 10 37.7909 10 40C10 42.2091 11.7909 44 14 44Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M14 12L14 36L14 33C14 25 36 24 36 16V12\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+      "aliases": [
+        "category=activity, name=mcp, style=line"
+      ],
+      "nodes": [
+        {
+          "id": "9505:23166",
+          "name": "category=activity, name=mcp, style=line"
+        }
+      ],
+      "file": "assets/icons/git-branch.svg"
+    },
+    {
+      "id": "dart-board",
+      "title": "目标",
+      "group": "智能体",
+      "iconpark": "target",
+      "mode": "line",
+      "body": "<path d=\"M21.4172 18.5828C19.3962 19.5481 18 21.6109 18 23.9999C18 27.3136 20.6863 29.9999 24 29.9999C26.389 29.9999 28.4519 28.6037 29.4172 26.5828\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M28.2793 11.7207C26.9392 11.2538 25.4992 11 24 11C16.8203 11 11 16.8203 11 24C11 31.1797 16.8203 37 24 37C31.1797 37 37 31.1797 37 24C37 22.5008 36.7462 21.0608 36.2793 19.7207\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M33.5675 6.43255C30.7255 4.88151 27.4657 4 24 4C12.9543 4 4 12.9543 4 24C4 35.0457 12.9543 44 24 44C35.0457 44 44 35.0457 44 24C44 20.5343 43.1185 17.2745 41.5675 14.4325\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M44 4L24 24\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+      "aliases": [
+        "category=activity, name=goal, style=line"
+      ],
+      "nodes": [
+        {
+          "id": "9505:23203",
+          "name": "category=activity, name=goal, style=line"
+        }
+      ],
+      "file": "assets/icons/dart-board.svg"
+    },
+    {
+      "id": "anchor",
+      "title": "钩子",
+      "group": "智能体",
+      "iconpark": "anchor-two",
+      "mode": "line",
+      "body": "<path d=\"M10 24H4C4 35.0457 12.9543 44 24 44C35.0457 44 44 35.0457 44 24H38\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M24 44V14\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M24 14C26.7614 14 29 11.7614 29 9C29 6.23858 26.7614 4 24 4C21.2386 4 19 6.23858 19 9C19 11.7614 21.2386 14 24 14Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+      "aliases": [
+        "category=activity, name=hook, style=line"
+      ],
+      "nodes": [
+        {
+          "id": "9306:35543",
+          "name": "category=activity, name=hook, style=line"
+        }
+      ],
+      "file": "assets/icons/anchor.svg"
+    },
+    {
+      "id": "internet",
+      "title": "浏览器",
+      "group": "智能体",
+      "iconpark": "browser",
+      "mode": "line",
+      "body": "<path d=\"M42 18V40C42 41.1046 41.1046 42 40 42H8C6.89543 42 6 41.1046 6 40V18\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M6 8C6 6.89543 6.89543 6 8 6H40C41.1046 6 42 6.89543 42 8V18H6V8Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M12 14C13.1046 14 14 13.1046 14 12C14 10.8954 13.1046 10 12 10C10.8954 10 10 10.8954 10 12C10 13.1046 10.8954 14 12 14Z\" fill=\"currentColor\"/><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M18 14C19.1046 14 20 13.1046 20 12C20 10.8954 19.1046 10 18 10C16.8954 10 16 10.8954 16 12C16 13.1046 16.8954 14 18 14Z\" fill=\"currentColor\"/><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M24 14C25.1046 14 26 13.1046 26 12C26 10.8954 25.1046 10 24 10C22.8954 10 22 10.8954 22 12C22 13.1046 22.8954 14 24 14Z\" fill=\"currentColor\"/>",
+      "aliases": [
+        "category=activity, name=browser, style=line"
+      ],
+      "nodes": [
+        {
+          "id": "9280:25081",
+          "name": "category=activity, name=browser, style=line"
+        }
+      ],
+      "file": "assets/icons/internet.svg"
+    },
+    {
+      "id": "chat-bubble-1",
+      "title": "评论",
+      "group": "智能体",
+      "iconpark": "comment",
+      "mode": "line",
+      "body": "<path d=\"M44 6H4V36H13V41L23 36H44V6Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M14 19.5V22.5\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M24 19.5V22.5\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M34 19.5V22.5\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+      "aliases": [
+        "category=system, name=comment, style=line"
+      ],
+      "nodes": [
+        {
+          "id": "9513:24538",
+          "name": "category=system, name=comment, style=line"
+        }
+      ],
+      "file": "assets/icons/chat-bubble-1.svg"
+    },
+    {
+      "id": "chat-bubble-help",
+      "title": "询问用户",
+      "group": "智能体",
+      "iconpark": "tips-one",
+      "mode": "line",
+      "body": "<path d=\"M44 8H4V38H19L24 43L29 38H44V8Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M24 23V32\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M24 16V17\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\"/>",
+      "aliases": [
+        "category=activity, name=ask-user, style=line"
+      ],
+      "nodes": [
+        {
+          "id": "9283:26632",
+          "name": "category=activity, name=ask-user, style=line"
+        }
+      ],
+      "file": "assets/icons/chat-bubble-help.svg"
+    },
+    {
+      "id": "chat-message",
+      "title": "消息",
+      "group": "智能体",
+      "iconpark": "message-one",
+      "mode": "line",
+      "body": "<path d=\"M4 6H44V36H29L24 41L19 36H4V6Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M23 21H25.0025\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M33.001 21H34.9999\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M13.001 21H14.9999\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\"/>",
+      "aliases": [
+        "category=system, name=message, style=line"
+      ],
+      "nodes": [
+        {
+          "id": "9588:17749",
+          "name": "category=system, name=message, style=line"
+        }
+      ],
+      "file": "assets/icons/chat-message.svg"
+    },
+    {
+      "id": "letters-t",
+      "title": "文本",
+      "group": "智能体",
+      "iconpark": "font-size",
+      "mode": "line",
+      "body": "<path d=\"M8 10.9333L8 6H40V10.9333\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M24 6V42\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M16 42H32\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+      "aliases": [
+        "extensions-data.js/createExtSkillGlyphSvg"
+      ],
+      "nodes": [],
+      "file": "assets/icons/letters-t.svg"
+    }
+  ]
+}

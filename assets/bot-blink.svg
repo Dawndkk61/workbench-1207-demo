@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="bot-title bot-desc">
+  <title id="bot-title">初始态 · 眨眼</title>
+  <desc id="bot-desc">保持微低头的姿态，双眼轻轻眨一下。</desc>
+  <defs>
+    <linearGradient id="shell-tint" gradientUnits="userSpaceOnUse" x1="59" y1="390" x2="402" y2="75" inkscape:label="薄壳 · 冰蓝与淡紫">
+      <stop offset="0" stop-color="#CEF2FF" stop-opacity="0.7" />
+      <stop offset="0.29" stop-color="#DCEAFF" stop-opacity="0.78" />
+      <stop offset="0.52" stop-color="#DFD9FD" stop-opacity="0.76" />
+      <stop offset="0.78" stop-color="#CFEAFF" stop-opacity="0.74" />
+      <stop offset="1" stop-color="#C4ECFF" stop-opacity="0.65" />
+    </linearGradient>
+    <radialGradient id="blue-body" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="matrix(229 -42 40 188 259 253)" inkscape:label="主体 · 蓝心到浅蓝边缘">
+      <stop offset="0" stop-color="#0670F1" />
+      <stop offset="0.26" stop-color="#0979F5" />
+      <stop offset="0.52" stop-color="#1387FA" />
+      <stop offset="0.7" stop-color="#2994FC" />
+      <stop offset="0.84" stop-color="#5BA9FE" />
+      <stop offset="0.94" stop-color="#8CC1FF" />
+      <stop offset="1" stop-color="#A7D2FF" />
+    </radialGradient>
+    <linearGradient id="upper-air" gradientUnits="userSpaceOnUse" x1="265" y1="65" x2="259" y2="147" inkscape:label="上缘 · 雾蓝过渡">
+      <stop offset="0" stop-color="#ECEDFF" stop-opacity="0.78" />
+      <stop offset="0.23" stop-color="#C7DFFF" stop-opacity="0.56" />
+      <stop offset="0.54" stop-color="#92C6FF" stop-opacity="0.18" />
+      <stop offset="1" stop-color="#72BAFF" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="lower-air" gradientUnits="userSpaceOnUse" x1="253" y1="454" x2="248" y2="353" inkscape:label="下缘 · 透蓝过渡">
+      <stop offset="0" stop-color="#CCEFFF" stop-opacity="0.82" />
+      <stop offset="0.25" stop-color="#A0D7FF" stop-opacity="0.68" />
+      <stop offset="0.63" stop-color="#77BEFF" stop-opacity="0.2" />
+      <stop offset="1" stop-color="#58ADFF" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="edge-tint" gradientUnits="userSpaceOnUse" x1="40" y1="292" x2="119" y2="269" inkscape:label="左侧 · 薄蓝过渡">
+      <stop offset="0" stop-color="#D9F1FF" stop-opacity="0.65" />
+      <stop offset="0.27" stop-color="#C4E2FF" stop-opacity="0.45" />
+      <stop offset="0.65" stop-color="#90C7FF" stop-opacity="0.16" />
+      <stop offset="1" stop-color="#65ADFF" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="core-profile" clipPathUnits="userSpaceOnUse" inkscape:label="蓝色主体轮廓">
+      <path id="editable-core-contour" d="M 455.37 319.15 C 455.37 330.76 453.83 342.46 449.61 353.35 C 438.87 381.04 412.75 395.71 387.54 408.68 C 376.73 414.25 365.96 419.96 354.92 425.07 C 341.75 431.16 328.05 435.9 313.75 438.59 C 293.13 442.46 272.01 442.42 251.11 442.5 C 234.11 442.57 217.07 442.89 200.09 442.19 C 186.09 441.61 171.98 440.17 158.55 436.06 C 151.21 433.81 144.11 430.75 137.58 426.72 C 110.65 410.15 98.37 379.92 90.02 351 C 82.72 325.7 77.18 299.85 71.21 274.22 C 65.43 249.43 59.03 224.04 59.03 198.45 C 59.03 186.84 60.57 175.14 64.79 164.25 C 75.53 136.56 101.65 121.89 126.86 108.92 C 137.67 103.35 148.44 97.64 159.48 92.53 C 172.65 86.44 186.35 81.7 200.65 79.01 C 221.27 75.14 242.39 75.18 263.29 75.1 C 280.29 75.03 297.33 74.71 314.31 75.41 C 328.31 75.99 342.42 77.43 355.85 81.54 C 363.19 83.79 370.29 86.85 376.82 90.88 C 403.75 107.45 416.03 137.68 424.38 166.6 C 431.68 191.9 437.22 217.75 443.19 243.38 C 448.97 268.17 455.37 293.56 455.37 319.15 Z" inkscape:label="主体剪裁路径" />
+    </clipPath>
+  </defs>
+  <g id="outer-shell" inkscape:label="01 透明外壳" inkscape:groupmode="layer">
+    <path id="shell-profile" d="M 462.21 319.4 C 462.21 331.59 460.61 343.88 456.22 355.32 C 445.04 384.4 417.86 399.81 391.63 413.44 C 380.38 419.29 369.18 425.28 357.68 430.65 C 343.98 437.05 329.72 442.03 314.84 444.85 C 293.39 448.92 271.42 448.88 249.66 448.96 C 231.97 449.03 214.24 449.37 196.57 448.63 C 182.01 448.02 167.32 446.52 153.35 442.2 C 145.71 439.84 138.32 436.62 131.52 432.39 C 103.5 414.98 90.72 383.23 82.04 352.85 C 74.44 326.27 68.68 299.12 62.46 272.2 C 56.45 246.16 49.79 219.49 49.79 192.6 C 49.79 180.41 51.39 168.12 55.78 156.68 C 66.96 127.6 94.14 112.19 120.37 98.56 C 131.62 92.71 142.82 86.72 154.32 81.35 C 168.02 74.95 182.28 69.97 197.16 67.15 C 218.61 63.08 240.58 63.12 262.34 63.04 C 280.03 62.97 297.76 62.63 315.43 63.37 C 329.99 63.98 344.68 65.48 358.65 69.8 C 366.29 72.16 373.68 75.38 380.48 79.61 C 408.5 97.02 421.28 128.77 429.96 159.15 C 437.56 185.73 443.32 212.88 449.54 239.8 C 455.55 265.84 462.21 292.51 462.21 319.4 Z" fill="url(#shell-tint)" inkscape:label="冰蓝薄壳" />
+  </g>
+  <g id="blue-core" inkscape:label="02 蓝色主体" inkscape:groupmode="layer" clip-path="url(#core-profile)">
+    <rect id="body-colour" x="28" y="48" width="456" height="416" fill="url(#blue-body)" inkscape:label="蓝心与外缘渐变" />
+    <g id="soft-edge" inkscape:label="柔边 · 上缘、左侧与底缘" inkscape:groupmode="layer">
+      <rect id="wash-upper-air" x="28" y="48" width="456" height="416" fill="url(#upper-air)" inkscape:label="上缘雾蓝" />
+      <rect id="wash-edge-tint" x="28" y="48" width="456" height="416" fill="url(#edge-tint)" inkscape:label="左侧薄蓝" />
+      <rect id="wash-lower-air" x="28" y="48" width="456" height="416" fill="url(#lower-air)" inkscape:label="底缘透蓝" />
+    </g>
+  </g>
+  <g id="eyes" inkscape:label="04 白色胶囊眼" inkscape:groupmode="layer">
+    <rect id="eye-left" x="286.1" y="165.66" width="31" height="80" rx="15.5" ry="15.5" fill="#F9FEFF" transform="rotate(-13.12 301.6 205.66)" inkscape:label="左眼 · 胶囊"><animate attributeName="y" values="165.66;165.66;180.86;200.46;200.46;184.06;168.46;165.66;165.66" keyTimes="0.000000;0.266667;0.277778;0.290278;0.298611;0.313889;0.333333;0.347222;1.000000" dur="3.6s" repeatCount="indefinite" /><animate attributeName="height" values="80;80;49.6;10.4;10.4;43.2;74.4;80;80" keyTimes="0.000000;0.266667;0.277778;0.290278;0.298611;0.313889;0.333333;0.347222;1.000000" dur="3.6s" repeatCount="indefinite" /><animate attributeName="rx" values="15.5;15.5;15.5;5.2;5.2;15.5;15.5;15.5;15.5" keyTimes="0.000000;0.266667;0.277778;0.290278;0.298611;0.313889;0.333333;0.347222;1.000000" dur="3.6s" repeatCount="indefinite" /><animate attributeName="ry" values="15.5;15.5;15.5;5.2;5.2;15.5;15.5;15.5;15.5" keyTimes="0.000000;0.266667;0.277778;0.290278;0.298611;0.313889;0.333333;0.347222;1.000000" dur="3.6s" repeatCount="indefinite" /></rect>
+    <rect id="eye-right" x="363.58" y="166.15" width="30.2" height="78.5" rx="15.1" ry="15.1" fill="#F9FEFF" transform="rotate(-13.12 378.68 205.4)" inkscape:label="右眼 · 胶囊"><animate attributeName="y" values="166.15;166.15;181.065;200.298;200.298;184.205;168.898;166.15;166.15" keyTimes="0.000000;0.266667;0.277778;0.290278;0.298611;0.313889;0.333333;0.347222;1.000000" dur="3.6s" repeatCount="indefinite" /><animate attributeName="height" values="78.5;78.5;48.67;10.205;10.205;42.39;73.005;78.5;78.5" keyTimes="0.000000;0.266667;0.277778;0.290278;0.298611;0.313889;0.333333;0.347222;1.000000" dur="3.6s" repeatCount="indefinite" /><animate attributeName="rx" values="15.1;15.1;15.1;5.103;5.103;15.1;15.1;15.1;15.1" keyTimes="0.000000;0.266667;0.277778;0.290278;0.298611;0.313889;0.333333;0.347222;1.000000" dur="3.6s" repeatCount="indefinite" /><animate attributeName="ry" values="15.1;15.1;15.1;5.103;5.103;15.1;15.1;15.1;15.1" keyTimes="0.000000;0.266667;0.277778;0.290278;0.298611;0.313889;0.333333;0.347222;1.000000" dur="3.6s" repeatCount="indefinite" /></rect>
+  </g>
+</svg>

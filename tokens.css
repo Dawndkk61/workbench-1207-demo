@@ -1,0 +1,94 @@
+/* Figma · 工作台 demo / 1207 */
+:root {
+  /* 01-Color · Light */
+  --neutral-0: #ffffff;  /* Colors/IDE-Neutral/0 */
+  --neutral-1: #fafafa;  /* Colors/IDE-Neutral/1 */
+  --neutral-2: #f4f4f6;  /* Colors/IDE-Neutral/2 */
+  --neutral-3: #ececef;  /* Colors/IDE-Neutral/3 */
+  --neutral-4: #dcdce0;  /* Colors/IDE-Neutral/4 */
+  --neutral-5: #cfcfd4;  /* Colors/IDE-Neutral/5 */
+  --neutral-6: #b0b0b6;  /* Colors/IDE-Neutral/6 */
+  --neutral-7: #8e8e95;  /* Colors/IDE-Neutral/7 */
+  --neutral-8: #70707a;  /* Colors/IDE-Neutral/8 */
+  --neutral-10: #3d3d45;  /* Colors/IDE-Neutral/10 */
+  --neutral-12: #18181b;  /* Colors/IDE-Neutral/12 */
+  --blue-1: #f0f7ff;  /* Colors/Blue/1 */
+  --blue-3: #c2ddff;  /* Colors/Blue/3 */
+  --blue-5: #85baff;  /* Colors/Blue/5 */
+  --blue-7: #4e97ff;  /* Colors/Blue/7 */
+  --blue-8: #418bff;  /* Colors/Blue/8 */
+  --blue-9: #3b83ff;  /* Colors/Blue/9 */
+  --blue-11: #1f5fcc;  /* Colors/Blue/11 */
+  --blue-brand-6: #455cff;  /* Colors/Blue-brand/6 */
+  --system-blue-3: #3b83ff;  /* Colors/Base/SystemBlue/3 */
+  --cyan-8: #3db9cf;  /* Colors/Cyan/8 */
+  --green-8: #2ead74;  /* Colors/Green/8 */
+  --orange-9: #f76b15;  /* Colors/Orange/9 */
+  --warning-yellow-3: #eb990b;  /* Colors/Base/WarningYellow/3 */
+  --yellow-2: #fefce9;  /* Colors/Yellow/2 */
+
+  /* 02 Semantic · 语义 · Light */
+  --workspace-text-primary: #141414;  /* color/text/primary */
+  --text-subtitle: #555555;  /* 文字色图标色/二级标题 */
+
+  /* 02-Typography · Value */
+  --pingfang: "PingFang SC";  /* font family/text-PingFang SC */
+  --inter: "Inter";  /* font family/text-Inter */
+  --mono: "IBM Plex Mono";  /* font family/code-IBM Plex Mono */
+  --weight-regular: 400;  /* font-weight/regular */
+  --weight-medium: 500;  /* font-weight/medium */
+  --weight-semibold: 600;  /* font-weight/semi-bold */
+  --weight-bold: 700;  /* font-weight/bold */
+  --tracking: 0px;  /* letter-spacing/base-letter-spacing */
+  --tracking-large: 0.4px;  /* letter-spacing/large-letter-spacing */
+  --font-11: 11px;  /* font-size/11/font-size */
+  --line-11: 16px;  /* font-size/11/line-height */
+  --font-12: 12px;  /* font-size/12/font-size */
+  --line-12: 18px;  /* font-size/12/line-height */
+  --font-13: 13px;  /* font-size/13/font-size */
+  --line-13: 20px;  /* font-size/13/line-height */
+  --font-14: 14px;  /* font-size/14/font-size */
+  --line-14: 20px;  /* font-size/14/line-height */
+  --font-16: 16px;  /* font-size/16/font-size */
+  --line-16: 24px;  /* font-size/16/line-height */
+  --font-20: 20px;  /* font-size/20/font-size */
+  --line-20: 28px;  /* font-size/20/line-height */
+  --font-24: 24px;  /* font-size/24/font-size */
+  --line-24: 32px;  /* font-size/24/line-height */
+
+  /* 03-Layout · Default */
+  --space-0: 0px;  /* space/space-0 */
+  --space-2: 2px;  /* space/space-2 */
+  --space-4: 4px;  /* space/space-4 */
+  --space-6: 6px;  /* space/space-6 */
+  --space-8: 8px;  /* space/space-8 */
+  --space-10: 10px;  /* space/space-10 */
+  --space-12: 12px;  /* space/space-12 */
+  --space-24: 24px;  /* space/space-24 */
+
+  /* 04-Style · Light */
+  --radius-2: 2px;  /* radius/radius-2 */
+  --radius-4: 4px;  /* radius/radius-4 */
+  --radius-6: 6px;  /* radius/radius-6 */
+  --radius-8: 8px;  /* radius/radius-8 */
+  --radius-full: 9999px;  /* radius/rounded-full */
+  --stroke-1: 1px;  /* stroke/stroke-1 */
+  --opacity-60: 60%;  /* opacity/opacity-60 */
+
+  /* 03-Layout · Default */
+  --width-32: 32px;  /* width/w-32 */
+  --height-32: 32px;  /* height/h-32 */
+  --height-24: 24px;  /* height/h-24 */
+  --min-width-48: 48px;  /* min-width/min-w-48 */
+
+  /* Figma 字体样式中实际使用的 PingFang SC Light 字形。 */
+  --weight-light-face: 300;
+
+  /* 1207 画板及组件上的直接属性。 */
+  --radius-shell: 12px;
+  --context-preview: #f2faff;
+  --design-empty-placeholder: #d9d9d9;
+  --design-cover-tint: rgba(147, 197, 253, 0.94);
+  --design-aura-blue: rgb(190 226 255 / 10%);  /* #BEE2FF @ 10% */
+}
+

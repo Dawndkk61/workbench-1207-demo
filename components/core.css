@@ -1,0 +1,506 @@
+/* ==========================================================================
+   工作台 Design System · Core Shared Components (Phase 1)
+   Single source of truth consumed by BOTH `index.html` and `design-system.html`.
+   RULE: Zero hardcoded hex colors. All colors/radii/spacing/type come from `tokens.css`.
+   ========================================================================== */
+
+/* 1. Action Button Family (Icon, Square/Send, Primary, Secondary, Extension Actions)
+   -------------------------------------------------------------------------- */
+.icon-button {
+  display: grid;
+  place-items: center;
+  flex: none;
+  border-radius: var(--radius-4);
+}
+.icon-button:not(:disabled):hover {
+  background: var(--neutral-3);
+}
+
+.square-button {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: var(--width-32);
+  height: var(--height-32);
+  border: var(--stroke-1) solid var(--neutral-3);
+  border-radius: var(--radius-4);
+  background: var(--neutral-1);
+}
+.square-button:hover:not(:disabled) {
+  background: var(--neutral-2);
+}
+
+.send-button {
+  border-color: transparent;
+  background: var(--blue-7);
+}
+.send-button:hover:not(:disabled) {
+  background: var(--blue-8);
+}
+.send-button:disabled {
+  opacity: var(--opacity-60);
+}
+
+.design-create-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-12);
+  min-width: 60px;
+  padding: var(--space-8) var(--space-12);
+  border-radius: var(--radius-4);
+  background: var(--blue-8);
+  color: var(--neutral-0);
+  font-size: var(--font-14);
+  line-height: var(--line-14);
+  font-weight: var(--weight-medium);
+}
+.design-create-btn:hover {
+  background: var(--blue-9);
+}
+
+.asset-drawer-secondary,
+.asset-drawer-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-6);
+  padding: var(--space-8) var(--space-12);
+  border-radius: var(--radius-6);
+  font-size: var(--font-13);
+  line-height: var(--line-13);
+  font-weight: var(--weight-medium);
+}
+.asset-drawer-secondary {
+  border: var(--stroke-1) solid var(--neutral-3);
+  background: var(--neutral-0);
+  color: var(--neutral-10);
+}
+.asset-drawer-secondary:hover {
+  border-color: var(--blue-5);
+  color: var(--blue-11);
+}
+.asset-drawer-primary {
+  flex: 1;
+  background: var(--blue-9);
+  color: var(--neutral-0);
+}
+.asset-drawer-primary:hover {
+  background: var(--blue-11);
+}
+
+.ext-action-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  width: 28px;
+  height: 28px;
+  border: var(--stroke-1) solid var(--neutral-3);
+  border-radius: var(--radius-6);
+  background: var(--neutral-0);
+  color: var(--neutral-10);
+  font-size: var(--font-12);
+  line-height: 1;
+  transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease;
+}
+.ext-action-btn img {
+  width: 14px;
+  height: 14px;
+}
+.ext-action-btn:hover {
+  background: var(--neutral-2);
+  border-color: var(--neutral-4);
+}
+.ext-action-btn[data-state="update"] {
+  width: auto;
+  height: 26px;
+  padding: 0 var(--space-10);
+  border-color: transparent;
+  background: var(--neutral-2);
+  color: var(--neutral-10);
+  font-weight: var(--weight-medium);
+}
+.ext-action-btn[data-state="update"]:hover {
+  background: var(--neutral-3);
+  color: var(--neutral-12);
+}
+.ext-action-btn[data-state="installed"] {
+  width: auto;
+  height: 26px;
+  padding: 0 var(--space-10);
+  border-color: var(--blue-3);
+  background: var(--blue-1);
+  color: var(--blue-11);
+  font-weight: var(--weight-medium);
+}
+
+.ext-detail-share {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-6);
+  height: var(--height-32);
+  padding: 0 var(--space-12);
+  border-radius: var(--radius-6);
+  background: var(--neutral-2);
+  color: var(--neutral-10);
+  font-size: var(--font-13);
+  line-height: var(--line-13);
+  font-weight: var(--weight-medium);
+  transition: background-color 150ms ease, color 150ms ease;
+}
+.ext-detail-share:hover {
+  background: var(--neutral-3);
+  color: var(--neutral-12);
+}
+
+.ext-detail-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 68px;
+  height: var(--height-32);
+  padding: 0 16px;
+  border-radius: var(--radius-6);
+  background: var(--blue-9);
+  color: var(--neutral-0);
+  font-size: var(--font-13);
+  line-height: var(--line-13);
+  font-weight: var(--weight-medium);
+  transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease;
+}
+.ext-detail-cta:hover {
+  background: var(--blue-11);
+}
+.ext-detail-cta[data-state="installed"] {
+  border: var(--stroke-1) solid var(--blue-3);
+  background: var(--blue-1);
+  color: var(--blue-11);
+}
+.ext-detail-cta[data-state="installed"]:hover {
+  border-color: var(--neutral-4);
+  background: var(--neutral-2);
+  color: var(--neutral-10);
+}
+
+/* 2. Pill Tabs (.design-nav / .ext-categories)
+   -------------------------------------------------------------------------- */
+.design-nav,
+.ext-categories {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+}
+.design-nav :is(button, a),
+.ext-categories button {
+  display: inline-flex;
+  align-items: center;
+  padding: var(--space-6) 16px;
+  border-radius: var(--radius-4);
+  font-size: var(--font-12);
+  line-height: var(--line-12);
+  font-weight: var(--weight-light-face);
+  color: var(--neutral-10);
+}
+.design-nav :is(button, a):hover,
+.ext-categories button:hover {
+  background: var(--neutral-1);
+  color: var(--neutral-12);
+}
+.design-nav :is(button[aria-pressed="true"], a[aria-current="page"]),
+.ext-categories button[aria-pressed="true"] {
+  background: var(--neutral-2);
+  color: var(--neutral-12);
+  font-weight: var(--weight-semibold);
+}
+
+/* 3. Permission Card (.permission-card)
+   -------------------------------------------------------------------------- */
+.permission-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-10);
+  min-height: 118px;
+  padding: var(--space-12);
+  border: var(--stroke-1) solid var(--neutral-3);
+  border-radius: var(--radius-8);
+  box-shadow: 0 1px 3px rgb(24 24 27 / 8%);
+}
+.permission-card h2 {
+  display: flex;
+  align-items: center;
+  gap: var(--space-6);
+  font-size: var(--font-14);
+  font-weight: var(--weight-regular);
+  color: var(--neutral-10);
+}
+.permission-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 16px;
+  margin-top: auto;
+}
+.permission-actions button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-6);
+  min-width: 60px;
+  min-height: 28px;
+  padding-inline: var(--space-6);
+  border-radius: var(--radius-4);
+  background: var(--neutral-3);
+  font-size: var(--font-12);
+  font-weight: var(--weight-medium);
+}
+.permission-actions button:hover {
+  background: var(--neutral-4);
+}
+#allow-permission,
+.permission-allow-btn {
+  background: var(--neutral-12);
+  color: var(--neutral-0);
+}
+#allow-permission:hover,
+.permission-allow-btn:hover {
+  background: var(--neutral-10);
+}
+.permission-chevron {
+  display: grid;
+  place-items: center;
+  width: 18px;
+  height: 14px;
+  border-left: var(--stroke-1) solid var(--neutral-7);
+}
+
+/* 4. Task Card & Tag Pill (.task-card, .task-tag)
+   -------------------------------------------------------------------------- */
+.task-card {
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  align-items: stretch;
+  gap: var(--space-2);
+  padding: var(--space-12);
+  border: var(--stroke-1) solid var(--neutral-3);
+  border-radius: var(--radius-6);
+  background: var(--neutral-0);
+  color: var(--neutral-10);
+  text-align: left;
+  cursor: pointer;
+  width: 100%;
+}
+.task-card:hover {
+  border-color: var(--neutral-4);
+}
+.task-card-head {
+  display: flex;
+  align-items: center;
+  gap: var(--space-6);
+  height: 20px;
+}
+.task-name {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: var(--font-13);
+  line-height: var(--line-13);
+  font-weight: var(--weight-semibold);
+}
+.task-meta,
+.task-tags {
+  display: flex;
+  align-items: center;
+  gap: var(--space-6);
+  padding-inline-start: 20px;
+  font-size: var(--font-12);
+  line-height: var(--line-12);
+  color: var(--neutral-7);
+}
+.task-tags {
+  flex-wrap: wrap;
+  margin-top: var(--space-8);
+}
+.task-card-head > img:first-child {
+  width: 14px;
+  height: 14px;
+}
+.task-card-head > img:last-child {
+  transform: rotate(-90deg);
+}
+.task-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-4);
+  padding: var(--space-2) var(--space-6);
+  background: var(--neutral-2);
+  border-radius: var(--radius-full);
+  white-space: nowrap;
+  color: var(--neutral-8);
+  font-size: var(--font-12);
+  line-height: var(--line-12);
+  cursor: pointer;
+}
+.task-tag:hover {
+  background: var(--neutral-3);
+  color: var(--neutral-12);
+}
+
+/* 5. Artifact / File Card & Adaptive Container Grid (.file-card, .context-grid)
+   -------------------------------------------------------------------------- */
+.context-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+.overview-files {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-12);
+}
+.file-card {
+  display: grid;
+  width: 100%;
+  overflow: hidden;
+  border: var(--stroke-1) solid var(--neutral-3);
+  border-radius: var(--radius-8);
+  color: var(--neutral-10);
+  text-align: left;
+  font-size: var(--font-12);
+  line-height: var(--line-12);
+}
+.file-card:hover {
+  border-color: var(--neutral-4);
+}
+.file-frame {
+  aspect-ratio: 220 / 160;
+  background: var(--context-preview);
+}
+.file-information {
+  display: grid;
+  gap: var(--space-4);
+  padding: var(--space-8) var(--space-12);
+}
+.file-name {
+  color: var(--neutral-12);
+  font-weight: var(--weight-semibold);
+}
+.file-meta {
+  color: var(--neutral-7);
+}
+.context-groups[data-view="list"] .context-grid {
+  grid-template-columns: 1fr;
+  gap: var(--space-8);
+}
+.context-groups[data-view="list"] .file-card {
+  grid-template-columns: 54px minmax(0, 1fr);
+  align-items: stretch;
+  max-width: none;
+}
+
+@container context-panel (max-width: 520px) {
+  .context-groups:not([data-view="list"]) .context-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-12);
+  }
+}
+@container context-panel (min-width: 720px) {
+  .context-groups:not([data-view="list"]) .context-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+  }
+}
+@container context-panel (min-width: 1240px) {
+  .context-groups:not([data-view="list"]) .context-grid {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: var(--space-24);
+  }
+}
+@container overview-panel (min-width: 520px) {
+  .overview-files {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+  }
+}
+@container overview-panel (min-width: 720px) {
+  .overview-files {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+  }
+}
+
+/* 6. Extension Card (.ext-card)
+   -------------------------------------------------------------------------- */
+.ext-card {
+  display: flex;
+  align-items: center;
+  gap: var(--space-12);
+  min-width: 0;
+  padding: var(--space-8);
+  border-radius: var(--radius-8);
+  transition: background-color 150ms ease;
+}
+.ext-card:hover {
+  background: var(--neutral-1);
+}
+.ext-card-main {
+  display: flex;
+  align-items: center;
+  gap: var(--space-12);
+  flex: 1;
+  min-width: 0;
+  text-align: left;
+}
+.ext-card-icon {
+  flex: none;
+  width: 44px;
+  height: 44px;
+  overflow: hidden;
+  border-radius: 10px;
+  border: var(--stroke-1) solid var(--neutral-3);
+  background: var(--neutral-0);
+  box-shadow: 0 1px 2px rgb(24 24 27 / 4%);
+}
+.ext-card-icon svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.ext-card-info {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  flex: 1;
+  min-width: 0;
+}
+.ext-card-title-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-6);
+  min-width: 0;
+}
+.ext-card-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: var(--font-14);
+  line-height: var(--line-14);
+  font-weight: var(--weight-semibold);
+  color: var(--neutral-12);
+}
+.ext-card-badge {
+  flex: none;
+  width: 14px;
+  height: 14px;
+  display: inline-flex;
+}
+.ext-card-desc {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: var(--font-12);
+  line-height: var(--line-12);
+  color: var(--neutral-8);
+}

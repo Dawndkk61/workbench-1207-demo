@@ -1,0 +1,28 @@
+/* Place the perch immediately behind the opaque composer surface. */
+[data-bot-perch] {
+  position: absolute;
+  right: var(--bot-inset, clamp(25px, 6vw, 52px));
+  bottom: calc(100% - var(--bot-rim-overlap, 6px));
+  width: 80px;
+  height: 80px;
+  z-index: 0;
+  pointer-events: none;
+  clip-path: inset(-100% -75% var(--bot-rim-overlap, 6px));
+}
+[data-bot-peek] {
+  display: block;
+  width: 100%;
+  height: 100%;
+  transform-origin: 50% 88%;
+}
+@media (prefers-reduced-motion: no-preference) {
+  [data-bot-peek="enter"] {
+    animation: composer-bot-peek 1560ms cubic-bezier(.35, 0, .25, 1) both;
+  }
+}
+@keyframes composer-bot-peek {
+  0%, 8% { transform: translate(2%, 110%) rotate(19deg) scale(.98, .93); }
+  39%, 55% { transform: translate(1%, 25.5%) rotate(19deg) scale(.99, .96); }
+  81% { transform: translate(0, -3%) rotate(5deg) scale(1, 1.025); }
+  100% { transform: none; }
+}

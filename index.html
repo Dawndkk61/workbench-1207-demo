@@ -1,0 +1,542 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>工作台 Demo · 1207</title>
+  <link rel="stylesheet" href="tokens/figma-tokens.css?v=20261211a">
+  <link rel="stylesheet" href="tokens/semantic.css?v=20261211a">
+  <link rel="stylesheet" href="tokens.css?v=20261209b">
+  <link rel="stylesheet" href="components/core.css?v=20261209b">
+  <link rel="stylesheet" href="styles.css?v=20261209g">
+  <link rel="stylesheet" href="assets/composer-peek.css?v=20261208w">
+  <script src="assets/sidebar-bot.js?v=20261208c" defer></script>
+  <script src="design-assets.js?v=20261208c" defer></script>
+  <script src="components/inline-icons.js?v=ip1" defer></script>
+  <script src="extensions-data.js?v=ip1" defer></script>
+  <script src="demo.js?v=ip1" defer></script>
+  <script src="design-aura.js?v=20261208s" defer></script>
+  <script src="assets/bot-scenes.js?v=20261208" defer></script>
+  <script src="bot.js?v=20261208" defer></script>
+  <script src="slogan.js?v=20261208" defer></script>
+  <script src="composer-bot.js?v=20261208w" defer></script>
+  <script src="home-composer.js?v=20261208w" defer></script>
+</head>
+<body>
+  <div class="app" id="app">
+    <aside class="sidebar" aria-label="工作台导航">
+      <div class="sidebar-content">
+        <div class="sidebar-toolbar">
+          <button class="icon-button sidebar-collapse-btn" type="button" data-toggle-sidebar aria-expanded="true" aria-label="收起侧栏" title="收起侧栏"><img src="assets/sidebar.svg" alt="" width="16" height="16"></button>
+          <div class="toolbar-actions">
+            <button class="icon-button" type="button" data-history="-1" aria-label="后退"></button>
+            <button class="icon-button" type="button" data-history="1" aria-label="前进"></button>
+          </div>
+        </div>
+        <nav class="navigation">
+          <div>
+            <a class="nav-row" id="home-link" href="#home" aria-current="page">
+              <span data-bot-slot aria-hidden="true"><img class="fallback" src="assets/nav.svg" alt="" width="16" height="16"></span>新的任务
+            </a>
+            <button class="nav-row" type="button" disabled title="此页面未纳入 1207 原型"><img src="assets/document.svg" alt="" width="16" height="16">产物管理</button>
+            <a class="nav-row" id="extensions-link" href="#extensions"><span data-bot-slot aria-hidden="true"><img class="fallback" src="assets/shortcut-understand.svg" alt="" width="16" height="16"></span>扩展</a>
+            <div class="nav-folder">
+              <button class="nav-row disclosure" type="button" aria-expanded="true" aria-controls="sdlc-items"><img src="assets/shortcut-dev.svg" alt="" width="16" height="16"><span>SDLC 工厂</span><img src="assets/chevron.svg" alt=""></button>
+              <div id="sdlc-items">
+                <a class="nav-row nav-child" id="design-link" href="#design"><span data-bot-slot aria-hidden="true"><img class="fallback" src="assets/shortcut-design.svg" alt="" width="16" height="16"></span>创意设计</a>
+                <a class="nav-row nav-child" id="review-link" href="#review"><span data-bot-slot aria-hidden="true"><img class="fallback" src="assets/shortcut-review.svg" alt="" width="16" height="16"></span>代码审查</a>
+                <a class="nav-row nav-child" id="test-link" href="#test"><span data-bot-slot aria-hidden="true"><img class="fallback" src="assets/shortcut-test.svg" alt="" width="16" height="16"></span>测试执行</a>
+              </div>
+            </div>
+          </div>
+          <div>
+            <button class="nav-row disclosure section-label" type="button" aria-expanded="true" aria-controls="project-items"><span>项目</span><img src="assets/chevron.svg" alt=""></button>
+            <div id="project-items">
+              <a class="nav-row" id="infone-link" href="#project"><span data-bot-slot aria-hidden="true"><img class="fallback" src="assets/project-icon.svg" alt="" width="16" height="16"></span>InfOne</a>
+              <button class="nav-row" type="button" disabled title="此页面未纳入 1207 原型"><img src="assets/project-nav.svg" alt="" width="16" height="16">InfCode</button>
+            </div>
+          </div>
+          <div>
+            <button class="nav-row disclosure section-label" type="button" aria-expanded="true" aria-controls="recent-items"><span>最近任务</span><img src="assets/chevron.svg" alt=""></button>
+            <div id="recent-items">
+              <div id="new-recent-tasks"></div>
+              <a class="nav-row recent-task-row" id="recent-desktop-link" href="#desktop-task"><span class="recent-task-title">桌面文件夹视觉分析</span><span class="recent-task-tag">项目</span></a>
+              <button class="nav-row recent-task-row" type="button" disabled title="此任务未纳入 1207 原型"><span class="recent-task-title">InfOne 席位管理前端开发</span><span class="recent-task-tag">项目</span></button>
+              <button class="nav-row recent-task-row" type="button" disabled title="此任务未纳入 1207 原型"><span class="recent-task-title">分析SDLC 工作台视觉风格及定位</span><span class="recent-task-tag">项目</span></button>
+              <button class="nav-row recent-task-row" type="button" disabled title="此任务未纳入 1207 原型"><span class="recent-task-title">infone页面支持批量操作</span></button>
+              <button class="nav-row recent-task-row" type="button" disabled title="此任务未纳入 1207 原型"><span class="recent-task-title">incode工作台组件库搭建</span></button>
+            </div>
+          </div>
+        </nav>
+      </div>
+      <footer class="sidebar-footer">
+        <div class="profile"><img src="assets/avatar.png" alt="" width="24" height="24"><span>姜韵笛</span></div>
+        <div class="toolbar-actions">
+          <button class="icon-button" type="button" id="usage-shortcut" aria-label="Token 用量"><img src="assets/usage.svg" alt=""></button>
+          <button class="icon-button" type="button" disabled aria-label="设置" title="此页面未纳入 1207 原型"><img src="assets/settings.svg" alt=""></button>
+        </div>
+      </footer>
+    </aside>
+    <nav class="sidebar-rail" aria-label="收起态工作台导航">
+      <div class="rail-top">
+        <button class="rail-toggle" type="button" data-toggle-sidebar aria-expanded="false" aria-label="展开侧栏" data-tooltip="展开侧栏">
+          <img src="assets/sidebar.svg" alt="" width="16" height="16">
+        </button>
+        <div class="rail-pill" role="group" aria-label="主导航">
+          <a class="rail-item" id="rail-home-link" href="#home" aria-label="新的任务" data-tooltip="新的任务"><img src="assets/nav.svg" alt="" width="16" height="16"></a>
+          <button class="rail-item" type="button" disabled aria-label="产物管理（未纳入 1207 原型）" data-tooltip="产物管理"><img src="assets/document.svg" alt="" width="16" height="16"></button>
+          <a class="rail-item" id="rail-extensions-link" href="#extensions" aria-label="扩展" data-tooltip="扩展"><img src="assets/shortcut-understand.svg" alt="" width="16" height="16"></a>
+          <span class="rail-divider" aria-hidden="true"></span>
+          <a class="rail-item" id="rail-design-link" href="#design" aria-label="创意设计" data-tooltip="创意设计"><img src="assets/shortcut-design.svg" alt="" width="16" height="16"></a>
+          <a class="rail-item" id="rail-review-link" href="#review" aria-label="代码审查" data-tooltip="代码审查"><img src="assets/shortcut-review.svg" alt="" width="16" height="16"></a>
+          <a class="rail-item" id="rail-test-link" href="#test" aria-label="测试执行" data-tooltip="测试执行"><img src="assets/shortcut-test.svg" alt="" width="16" height="16"></a>
+          <span class="rail-divider" aria-hidden="true"></span>
+          <a class="rail-item rail-item-project" id="rail-infone-link" href="#project" aria-label="InfOne 项目" data-tooltip="InfOne"><img src="assets/project-icon.svg" alt="" width="18" height="18"></a>
+        </div>
+      </div>
+      <span class="rail-connector" aria-hidden="true"></span>
+      <div class="rail-pill rail-pill-footer" role="group" aria-label="账户与工具">
+        <button class="rail-item" type="button" id="rail-usage-shortcut" aria-label="Token 用量" data-tooltip="Token 用量"><img src="assets/usage.svg" alt="" width="16" height="16"></button>
+        <button class="rail-item" type="button" disabled aria-label="设置（未纳入 1207 原型）" data-tooltip="设置"><img src="assets/settings.svg" alt="" width="16" height="16"></button>
+        <span class="rail-avatar" title="姜韵笛" aria-label="姜韵笛"><img src="assets/avatar.png" alt="" width="24" height="24"></span>
+      </div>
+    </nav>
+
+    <main class="main">
+      <section class="surface home" id="home" data-home-mode="overview" aria-label="新的任务">
+        <div class="home-overview">
+          <div class="home-identity">
+            <div class="hero-bot" id="hero-bot" aria-hidden="true">
+              <img class="bot-still" src="assets/bot-hero.png" alt="" width="80" height="80">
+            </div>
+            <h1 aria-label="不止于编程，Coding、Testing、Review、Design"><span aria-hidden="true">不止于编程，<span class="slogan-reel" id="slogan-reel">Coding</span></span></h1>
+          </div>
+          <section class="activity" aria-label="工作记录">
+            <div class="activity-top">
+              <p>与 InfCode 一起工作的第 <strong>253</strong> 天</p>
+              <div class="activity-tabs" aria-label="统计类型">
+                <button type="button" aria-pressed="true" aria-controls="activity-grid" data-activity="activity">活跃情况</button>
+                <button type="button" aria-pressed="false" aria-controls="token-usage" data-activity="tokens">Token 用量</button>
+              </div>
+            </div>
+            <img class="activity-grid" id="activity-grid" src="assets/activity.svg" alt="最近工作活跃情况热力图" width="810" height="126">
+            <div class="token-grid" id="token-usage" role="img" aria-label="Token 用量随机点阵热力图" hidden></div>
+          </section>
+        </div>
+        <div class="home-composer">
+          <div class="home-composer-stage">
+            <div data-bot-perch aria-hidden="true" hidden><span class="home-peek-art"></span></div>
+            <div data-composer="home"></div>
+          </div>
+          <div class="home-suggestions" aria-label="任务快捷入口" hidden>
+            <button type="button" disabled title="此入口未纳入 1207 原型"><img src="assets/suggestion-dev.svg" alt="" width="16" height="16"><span>应用开发</span></button>
+            <button type="button" disabled title="此入口未纳入 1207 原型"><img src="assets/suggestion-understand.svg" alt="" width="16" height="16"><span>项目理解</span></button>
+            <a class="home-suggestion-link" href="#review"><img src="assets/suggestion-review.svg" alt="" width="16" height="16"><span>代码审查</span></a>
+            <a class="home-suggestion-link" href="#test"><img src="assets/suggestion-test.svg" alt="" width="16" height="16"><span>测试执行</span></a>
+            <a class="home-suggestion-link" id="enter-home-design" href="#home-design"><img src="assets/suggestion-design.svg" alt="" width="16" height="16"><span>创意设计</span></a>
+          </div>
+          <div class="home-design-gallery" id="home-design-gallery" hidden>
+            <div class="design-nav" role="group" aria-label="设计案例分类">
+              <button type="button" data-case-category="全部" aria-pressed="true">全部</button>
+              <button type="button" data-case-category="落地页" aria-pressed="false">落地页</button>
+              <button type="button" data-case-category="数据看板" aria-pressed="false">数据看板</button>
+              <button type="button" data-case-category="平面创意" aria-pressed="false">平面创意</button>
+            </div>
+            <div class="design-case-grid" id="design-case-grid"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="surface workspace" id="workspace" aria-label="InfOne 项目" hidden>
+        <section class="conversation" aria-label="项目对话">
+          <header class="conversation-header">
+            <div class="conversation-header-left">
+              <a href="#project" class="project-title" id="workspace-project-link" aria-label="返回 InfOne 项目首页" title="返回项目首页"><img src="assets/project-icon.svg" alt=""><h1 id="workspace-project-title">InfOne 项目空间</h1></a>
+              <h1 class="task-header-title" id="task-header-title" hidden>桌面文件夹视觉分析</h1>
+            </div>
+            <div class="toolbar-actions">
+              <button class="icon-button" id="project-settings" type="button" aria-label="项目设置" disabled title="此页面未纳入 1207 原型"><img src="assets/project-settings.svg" alt=""></button>
+              <button class="icon-button" type="button" id="project-panel-open" aria-label="打开项目侧栏" aria-expanded="false"><img src="assets/project-sidebar.svg" alt=""></button>
+            </div>
+          </header>
+          <div class="conversation-content">
+            <div class="project-dashboard" id="project-dashboard" aria-label="项目主页信息" hidden>
+              <div class="project-summary-card" id="project-summary-card" role="button" tabindex="0">
+                <section class="summary-block">
+                  <div class="summary-block-head">
+                    <span class="summary-block-title"><img src="assets/summary-feather.svg" alt="" width="16" height="16"><h2>目标与规划</h2></span>
+                    <span class="summary-block-meta"><span>姜韵笛</span><span>更新于 2026-11-19 13:57</span></span>
+                  </div>
+                  <p class="summary-block-body">🚩 当前阶段重点完成工作台核心框架、项目空间及任务管理机制的搭建，验证 InfCode、InfReview、DeepMap 等核心能力的集成链路，计划于 12 月底完成首版 MVP 交付及内部试用。</p>
+                </section>
+                <section class="summary-block">
+                  <div class="summary-block-head">
+                    <span class="summary-block-title"><img src="assets/summary-feather.svg" alt="" width="16" height="16"><h2>项目进展摘要</h2></span>
+                    <span class="summary-block-meta"><span>Agent</span><span>更新于 2026-11-19 13:57</span></span>
+                  </div>
+                  <div class="summary-block-submeta"><span>Agent</span><span>更新于 2026-11-19 13:57</span></div>
+                  <div class="summary-block-body summary-block-paragraphs">
+                    <p>目前项目处于核心功能设计与技术方案验证阶段。过去 24 小时内，团队已完成项目空间与任务执行层的架构讨论，明确了项目上下文共享、个人对话隔离及任务调度的基本原则。</p>
+                    <p>InfReview 的集成方案已初步收敛，正在推进本地审查触发、结果展示及修复链路的设计。目前仍有两项关键问题待确认：项目级与全局模块的功能边界，以及官方 Agent 的调用机制。</p>
+                    <p>建议接下来优先完善项目初始化与成员加入链路，并同步推进 Review 核心场景的 Demo 验证。</p>
+                  </div>
+                </section>
+              </div>
+              <section class="project-work-section" aria-labelledby="project-work-heading">
+                <h2 class="project-section-heading" id="project-work-heading">我的工作</h2>
+                <div class="work-board">
+                  <section class="work-column" aria-labelledby="work-todo-heading">
+                    <h3 id="work-todo-heading">需要我处理</h3>
+                    <div class="work-card-grid" id="work-todo-grid"></div>
+                  </section>
+                  <section class="work-column" aria-labelledby="work-doing-heading">
+                    <h3 id="work-doing-heading">进行中</h3>
+                    <div class="work-card-grid" id="work-doing-grid"></div>
+                  </section>
+                </div>
+              </section>
+              <section class="project-task-tabs-section" aria-label="项目任务列表">
+                <div class="work-list-tabs" id="work-list-tabs" role="tablist" aria-label="任务筛选">
+                  <button type="button" role="tab" data-work-tab="pending" aria-selected="true">待开始</button>
+                  <button type="button" role="tab" data-work-tab="completed" aria-selected="false">最近完成</button>
+                  <button type="button" role="tab" data-work-tab="all" aria-selected="false">全部任务</button>
+                </div>
+                <div class="work-task-list" id="work-task-list"></div>
+              </section>
+            </div>
+            <div class="conversation-scroll" id="conversation-scroll">
+              <section class="desktop-thread" id="desktop-thread" aria-label="桌面文件夹视觉分析" hidden>
+                <div class="bubble request-message">
+                  <p>请做一次「桌面文件夹视觉分析」，整理桌面文件夹里的工作台登录页截图和界面参考，为 InfOne 的 SDLC 工作台提炼视觉方向。</p>
+                  <p>按桌面端、移动端和参考素材分类，记录每一组样例的布局、层级、字体、色彩和关键组件状态。</p>
+                  <p>对照浅色、单一蓝色、专业可靠的设计约束，归纳可沿用的设计细节，以及还需要补齐的截图和状态。</p>
+                  <p>最后给出一份简短的视觉结论，说明主要发现和建议优先核对的组件。</p>
+                </div>
+                <div class="assistant-identity"><img src="assets/bot-assistant.png" alt="" width="24" height="24"><h2>小块</h2></div>
+                <div class="task-timeline">
+                  <details class="thought" open>
+                    <summary><img src="assets/thought.svg" alt="">思考<img src="assets/chevron-down.svg" alt=""></summary>
+                    <p>需要先确认桌面文件夹的访问权限。获得许可后，才能查看素材、核对界面，并整理视觉分析结论。</p>
+                  </details>
+                  <p class="activity-status"><img id="desktop-activity-icon" src="assets/permission-requested.svg" alt=""><span id="desktop-activity">已请求权限</span></p>
+                </div>
+              </section>
+            </div>
+            <div class="conversation-compose">
+              <section class="permission-card" id="desktop-permission" aria-labelledby="permission-title">
+                <h2 id="permission-title"><img src="assets/permission.svg" alt="">权限</h2>
+                <p id="permission-copy">允许访问桌面文件夹吗？</p>
+                <div class="permission-actions">
+                  <button type="button" id="deny-permission">拒绝</button>
+                  <button type="button" id="allow-permission">允许一次<span class="permission-chevron" aria-hidden="true"><img src="assets/permission-chevron.svg" alt=""></span></button>
+                </div>
+              </section>
+              <div class="project-composer">
+                <div class="queue-bar">
+                  <a class="icon-button" href="#tasks" aria-label="打开任务看板"><img src="assets/tab-list.svg" alt=""></a>
+                  <a class="icon-button" href="#context" aria-label="打开 Context"><img src="assets/document.svg" alt=""></a>
+                </div>
+                <div data-composer="project"></div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="project-panel" aria-label="项目任务与上下文">
+          <div class="project-panel-resizer" id="project-panel-resizer" role="separator" aria-orientation="vertical" aria-label="拖动调整项目侧栏宽度" title="拖动调整宽度，双击恢复默认" tabindex="0"></div>
+          <header class="project-panel-header" id="panel-header">
+            <nav class="panel-tabs" aria-label="项目视图">
+              <a href="#context" id="context-link">Context</a>
+              <button type="button" id="artifacts-tab" hidden>产物</button>
+              <div class="doc-tabs" id="doc-tabs"></div>
+            </nav>
+            <div class="toolbar-actions">
+              <button class="icon-button" id="expand-panel" type="button" aria-label="展开项目面板" aria-pressed="false"><img src="assets/expand.svg" alt=""></button>
+              <button class="icon-button" type="button" id="project-panel-close" aria-label="收起项目侧栏" aria-expanded="true"><img src="assets/project-sidebar.svg" alt=""></button>
+            </div>
+          </header>
+          <div class="project-overview" id="project-overview" aria-label="项目概览">
+            <section class="overview-section">
+              <header><h2>成员</h2><button type="button" id="project-members-manage">管理<img src="assets/chevron-right.svg" alt=""></button></header>
+              <div class="member-list">
+                <span class="member-chip"><img src="assets/avatar.png" alt="" width="24" height="24"><span>姜韵笛</span></span>
+                <span class="member-chip"><img src="assets/avatar.png" alt="" width="24" height="24"><span>姜韵笛</span></span>
+                <span class="member-chip"><img src="assets/avatar.png" alt="" width="24" height="24"><span>姜韵笛</span></span>
+                <span class="member-chip"><img src="assets/avatar.png" alt="" width="24" height="24"><span>姜韵笛</span></span>
+              </div>
+            </section>
+            <section class="overview-section">
+              <header><h2>知识库</h2><a href="#context">全部<img src="assets/chevron-right.svg" alt=""></a></header>
+              <div class="kb-list">
+                <a class="kb-item" href="#context">
+                  <span class="kb-icon-box"><img src="assets/knowledge-book.svg" alt="" width="16" height="16"></span>
+                  <span class="kb-title">知识库名称</span>
+                  <span class="kb-updated">更新于 12/03</span>
+                </a>
+                <a class="kb-item" href="#context">
+                  <span class="kb-icon-box"><img src="assets/knowledge-book.svg" alt="" width="16" height="16"></span>
+                  <span class="kb-title">知识库名称</span>
+                  <span class="kb-updated">更新于 12/03</span>
+                </a>
+              </div>
+            </section>
+            <section class="overview-section">
+              <header><h2>扩展</h2><a href="#extensions">管理<img src="assets/chevron-right.svg" alt=""></a></header>
+              <div class="project-ext-list">
+                <a class="project-ext-item" href="#extensions">
+                  <span class="project-ext-icon"><span class="project-ext-tile"></span></span>
+                  <span class="project-ext-info"><strong>扩展资源名称</strong><small>这是扩展资源的描述文字这是扩展资源的描述文字</small></span>
+                </a>
+                <a class="project-ext-item" href="#extensions">
+                  <span class="project-ext-icon"><span class="project-ext-tile"></span></span>
+                  <span class="project-ext-info"><strong>扩展资源名称</strong><small>这是扩展资源的描述文字这是扩展资源的描述文字</small></span>
+                </a>
+                <a class="project-ext-item" href="#extensions">
+                  <span class="project-ext-icon"><span class="project-ext-tile"></span></span>
+                  <span class="project-ext-info"><strong>扩展资源名称</strong><small>这是扩展资源的描述文字这是扩展资源的描述文字</small></span>
+                </a>
+                <a class="project-ext-item" href="#extensions">
+                  <span class="project-ext-icon"><span class="project-ext-tile"></span></span>
+                  <span class="project-ext-info"><strong>扩展资源名称</strong><small>这是扩展资源的描述文字这是扩展资源的描述文字</small></span>
+                </a>
+              </div>
+            </section>
+            <section class="overview-section">
+              <header><h2>自动化</h2><button type="button" id="project-automation-manage">管理<img src="assets/chevron-right.svg" alt=""></button></header>
+              <div class="automation-list">
+                <div class="automation-card"><span class="automation-head"><img src="assets/clock.svg" alt="" width="14" height="14"><strong>这是自动化任务的标题文字</strong></span><small>每周五 11 点运行 下次运行16小时后</small></div>
+                <div class="automation-card"><span class="automation-head"><img src="assets/clock.svg" alt="" width="14" height="14"><strong>这是自动化任务的标题文字</strong></span><small>每周五 11 点运行 下次运行16小时后</small></div>
+                <div class="automation-card"><span class="automation-head"><img src="assets/clock.svg" alt="" width="14" height="14"><strong>这是自动化任务的标题文字</strong></span><small>每周五 11 点运行 下次运行16小时后</small></div>
+              </div>
+            </section>
+          </div>
+          <div class="board" id="tasks" aria-label="任务看板" hidden></div>
+          <div class="context" id="context" aria-label="Context 产物" hidden>
+            <div class="context-toolbar">
+              <label class="context-search"><img src="assets/context-search.svg" alt=""><input type="search" id="context-search" aria-label="搜索产物" placeholder="搜索"></label>
+              <div class="context-controls">
+                <button class="icon-button context-filter" type="button" id="context-filter" aria-label="筛选产物" aria-expanded="false" aria-controls="context-options"><img src="assets/context-filter.svg" alt=""></button>
+                <div class="context-options" id="context-options" hidden>
+                  <label><input type="radio" name="context-category" value="" checked>全部产物</label>
+                  <label><input type="radio" name="context-category" value="产物分类">产物分类</label>
+                </div>
+                <div class="context-switch" aria-label="产物显示方式">
+                  <button type="button" data-context-view="list" aria-pressed="false">列表</button>
+                  <button type="button" data-context-view="grid" aria-pressed="true">宫格</button>
+                </div>
+              </div>
+            </div>
+            <div id="context-groups" class="context-groups"></div>
+            <div id="context-list" class="context-tree" role="treegrid" aria-label="产物文件列表" hidden></div>
+            <p id="context-empty" class="context-empty" hidden>没有找到匹配的产物</p>
+          </div>
+          <article class="doc-viewer" id="doc-viewer" aria-label="产物文档预览" hidden></article>
+        </section>
+        <button class="project-bot-fab" id="project-bot-fab" type="button" aria-label="小块 Agent 对话入口，可拖动调整位置" title="小块 Agent（拖动可调整位置，双击恢复右下角）" hidden>
+          <img src="assets/bot-hero.png" alt="" width="40" height="40" draggable="false">
+        </button>
+      </section>
+
+      <section class="surface design-page" id="design-page" aria-label="创意设计" hidden>
+        <div class="design-aura" aria-hidden="true">
+          <div class="design-aura-circle"></div>
+          <canvas class="design-aura-ascii" id="design-aura-ascii"></canvas>
+        </div>
+        <div class="design-inner">
+          <header class="design-hero">
+            <div class="design-bot-icon" aria-hidden="true">
+              <img class="design-bot-loop" src="assets/bot-design-loop.svg" alt="" width="80" height="80">
+            </div>
+            <div class="design-hero-text">
+              <h1>Design</h1>
+              <p>探索创意设计，和我们一起无限创造</p>
+            </div>
+          </header>
+          <nav class="design-nav" aria-label="设计资产视图">
+            <a href="#design" id="design-tab-mine">我的设计</a>
+            <a href="#design-shared" id="design-tab-shared">分享给我的</a>
+          </nav>
+          <div class="design-empty" id="design-mine">
+            <div class="design-showcase" id="design-showcase">
+              <div class="design-showcase-frame" aria-hidden="true">
+                <div class="design-showcase-bar">
+                  <span class="showcase-dot-circle"></span>
+                  <span class="showcase-dot-triangle"></span>
+                  <span class="showcase-dot-square"></span>
+                </div>
+                <div class="design-showcase-viewport"></div>
+              </div>
+              <div class="design-showcase-track" id="design-showcase-track"></div>
+            </div>
+            <h2>开始你的第一个设计</h2>
+            <p>从模板开始或者创建新站点</p>
+            <a class="design-create-btn" href="#home-design"><img src="assets/plus-white.svg" alt="" width="14" height="14"><span>创建设计</span></a>
+          </div>
+          <div class="design-shared" id="design-shared" hidden>
+            <section class="design-asset-section" aria-labelledby="design-sys-heading">
+              <h2 id="design-sys-heading">设计系统 <span class="design-section-count" id="design-sys-count">4</span></h2>
+              <div class="design-asset-grid" id="design-systems-grid"></div>
+            </section>
+            <section class="design-asset-section" aria-labelledby="design-proto-heading">
+              <h2 id="design-proto-heading">原型 <span class="design-section-count" id="design-proto-count">6</span></h2>
+              <div class="design-asset-grid" id="design-protos-grid"></div>
+            </section>
+          </div>
+        </div>
+      </section>
+
+      <section class="surface design-page factory-review-page" id="review-page" aria-label="代码审查" hidden>
+        <div class="design-aura" aria-hidden="true">
+          <div class="design-aura-circle"></div>
+          <canvas class="design-aura-ascii"></canvas>
+        </div>
+        <div class="design-inner">
+          <header class="design-hero">
+            <div class="design-bot-icon" aria-hidden="true">
+              <img class="design-bot-loop" src="assets/bot-review-loop.svg" alt="" width="80" height="80">
+            </div>
+            <div class="design-hero-text">
+              <h1>Review</h1>
+              <p>开始代码审查，占位文字占位文字</p>
+            </div>
+          </header>
+        </div>
+      </section>
+
+      <section class="surface design-page factory-test-page" id="test-page" aria-label="测试执行" hidden>
+        <div class="design-aura" aria-hidden="true">
+          <div class="design-aura-circle"></div>
+          <canvas class="design-aura-ascii"></canvas>
+        </div>
+        <div class="design-inner">
+          <header class="design-hero">
+            <div class="design-bot-icon" aria-hidden="true">
+              <img class="design-bot-loop" src="assets/bot-test-loop.svg" alt="" width="80" height="80">
+            </div>
+            <div class="design-hero-text">
+              <h1>Testing</h1>
+              <p>开始测试执行，占位文字占位文字</p>
+            </div>
+          </header>
+        </div>
+      </section>
+
+      <section class="surface extensions-page" id="extensions-page" aria-label="扩展" hidden>
+        <div class="design-aura" aria-hidden="true">
+          <div class="design-aura-circle"></div>
+          <canvas class="design-aura-ascii"></canvas>
+        </div>
+        <aside class="ext-subnav" aria-label="扩展导航">
+          <button class="ext-subnav-item" type="button" data-ext-view="market" aria-current="page">
+            <img src="assets/shortcut-understand.svg" alt="" width="16" height="16">
+            <span>市场</span>
+          </button>
+          <div class="ext-subnav-group">
+            <button class="nav-row disclosure section-label" type="button" aria-expanded="true" aria-controls="ext-mine-items">
+              <span>我的拓展</span>
+              <img src="assets/chevron.svg" alt="" width="16" height="16">
+            </button>
+            <div class="ext-subnav-list" id="ext-mine-items">
+              <button class="ext-subnav-item" type="button" data-ext-view="mine-plugins"><span>插件</span><span class="ext-subnav-count" data-ext-count="mine-plugins">0</span></button>
+              <button class="ext-subnav-item" type="button" data-ext-view="mine-skills"><span>技能</span><span class="ext-subnav-count" data-ext-count="mine-skills">0</span></button>
+              <button class="ext-subnav-item" type="button" data-ext-view="mine-connectors"><span>连接器</span><span class="ext-subnav-count" data-ext-count="mine-connectors">0</span></button>
+              <button class="ext-subnav-item" type="button" data-ext-view="mine-im"><span>IM</span><span class="ext-subnav-count" data-ext-count="mine-im">0</span></button>
+              <button class="ext-subnav-item" type="button" data-ext-view="mine-hooks"><span>钩子</span><span class="ext-subnav-count" data-ext-count="mine-hooks">0</span></button>
+            </div>
+          </div>
+        </aside>
+        <div class="ext-body">
+          <div class="ext-content">
+            <header class="ext-market-header" id="ext-market-header">
+              <div class="ext-pillars" role="tablist" aria-label="扩展类型">
+                <button type="button" role="tab" data-ext-pillar="plugins" aria-selected="true">插件</button>
+                <button type="button" role="tab" data-ext-pillar="skills" aria-selected="false">技能</button>
+                <button type="button" role="tab" data-ext-pillar="connectors" aria-selected="false">连接器</button>
+              </div>
+              <div class="ext-hero">
+                <img class="ext-hero-bot" src="assets/bot-extensions-loop.svg" alt="" width="80" height="80">
+                <div class="ext-hero-text">
+                  <h1 id="ext-hero-title">插件</h1>
+                  <p id="ext-hero-subtitle">聚焦 SDLC 场景全链路</p>
+                </div>
+              </div>
+              <div class="ext-categories" role="group" aria-label="扩展分类">
+                <button type="button" data-ext-category="官方精选" aria-pressed="true">官方精选</button>
+                <button type="button" data-ext-category="开发" aria-pressed="false">开发</button>
+                <button type="button" data-ext-category="设计" aria-pressed="false">设计</button>
+                <button type="button" data-ext-category="测试" aria-pressed="false">测试</button>
+                <button type="button" data-ext-category="审查" aria-pressed="false">审查</button>
+                <button type="button" data-ext-category="内容创作" aria-pressed="false">内容创作</button>
+              </div>
+            </header>
+            <header class="ext-mine-header" id="ext-mine-header" hidden>
+              <h1 id="ext-mine-title"></h1>
+              <p id="ext-mine-subtitle"></p>
+            </header>
+            <div class="ext-catalog" id="ext-catalog"></div>
+            <article class="ext-detail" id="ext-detail-view" aria-label="扩展详情" hidden></article>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <template id="composer-template">
+    <form class="composer">
+      <div class="composer-box">
+        <div class="composer-input-row">
+          <button type="button" class="composer-mode-tag" hidden aria-label="退出创意设计模式"><img src="assets/design-tag-icon.svg" alt="" width="12" height="12"><span>创意设计</span></button>
+          <textarea class="prompt" aria-label="任务内容" placeholder="默认文案" rows="3" required></textarea>
+        </div>
+        <div class="attachments" hidden></div>
+        <div class="composer-controls">
+          <div class="composer-tools">
+            <button type="button" class="square-button add-file" aria-label="添加附件"><img src="assets/plus.svg" alt=""></button>
+            <input type="file" class="file-input" multiple hidden>
+            <label class="select-wrap">
+              <img src="assets/shield.svg" alt="">
+              <span class="select-label">自动审批</span>
+              <select class="approval-mode" aria-label="审批模式"><option>自动审批</option><option>手动审批</option></select>
+              <img src="assets/model-chevron.svg" alt="">
+            </label>
+          </div>
+          <div class="composer-tools">
+            <button type="button" class="model-choice" aria-label="模型 DeepSeek-V4-Pro，推理强度高" disabled title="Demo 使用默认模型配置">
+              <img class="model-logo" src="assets/model.svg" alt=""><span>DeepSeek-V4-Pro</span><span class="reasoning">高</span><img src="assets/model-chevron.svg" alt="">
+            </button>
+            <button type="submit" class="square-button send-button" aria-label="发送任务" disabled><img src="assets/send.svg" alt=""></button>
+          </div>
+        </div>
+      </div>
+      <div class="composer-context">
+        <label class="select-wrap project-select"><img src="assets/project.svg" alt=""><span class="select-label">项目</span><select class="project-choice" aria-label="选择项目"><option value="">项目</option><option>InfOne</option></select></label>
+        <label class="select-wrap"><img src="assets/computer.svg" alt=""><span class="select-label">此计算机</span><select class="computer-choice" aria-label="执行环境"><option>此计算机</option></select><img src="assets/model-chevron.svg" alt=""></label>
+        <label class="select-wrap design-system-select" hidden><img src="assets/design-system-icon.svg" alt="" width="14" height="14"><span class="select-label">不使用设计系统</span><select class="design-system-choice" aria-label="选择设计系统"><option>不使用设计系统</option><option>InfCode IDE</option><option>InfOne Design System</option></select><img src="assets/model-chevron.svg" alt=""></label>
+      </div>
+    </form>
+  </template>
+
+  <dialog id="detail-dialog" class="detail-dialog" aria-labelledby="detail-title">
+    <form method="dialog" class="dialog-header">
+      <h2 id="detail-title"></h2>
+      <button class="square-button" type="submit" aria-label="关闭"><img src="assets/close-circle.svg" alt=""></button>
+    </form>
+    <div id="detail-content" class="detail-content"></div>
+    <footer id="detail-actions" class="detail-actions" hidden></footer>
+  </dialog>
+  <div class="asset-drawer-backdrop" id="asset-drawer" hidden>
+    <div class="asset-drawer-scrim" data-close-asset-drawer></div>
+    <aside class="asset-drawer" role="dialog" aria-modal="true" aria-labelledby="asset-drawer-title">
+      <header class="asset-drawer-header">
+        <div class="asset-drawer-badges">
+          <span class="asset-drawer-category" id="asset-drawer-category"></span>
+          <span class="asset-drawer-version" id="asset-drawer-version"></span>
+        </div>
+        <button class="icon-button asset-drawer-close" type="button" data-close-asset-drawer aria-label="关闭预览"><img src="assets/close-circle.svg" alt=""></button>
+      </header>
+      <div class="asset-drawer-body" id="asset-drawer-body"></div>
+      <footer class="asset-drawer-footer" id="asset-drawer-footer"></footer>
+    </aside>
+  </div>
+  <p class="sr-only" id="status" role="status"></p>
+</body>
+</html>

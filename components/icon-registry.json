@@ -1,0 +1,802 @@
+{
+  "source": "@icon-park/svg@1.4.2",
+  "license": "assets/IconPark-LICENSE.txt",
+  "style": {
+    "viewBox": "0 0 24 24",
+    "strokeWidth": 2,
+    "strokeLinecap": "round",
+    "strokeLinejoin": "round",
+    "sourceGrid": 48,
+    "innerColor": "white"
+  },
+  "custom": {},
+  "assets": {
+    "assets/approval.svg": "help-rectangle",
+    "assets/back.svg": "arrow-left",
+    "assets/chevron.svg": "chevron-down",
+    "assets/chevron-down.svg": "chevron-down",
+    "assets/chevron-right.svg": "chevron-right",
+    "assets/clock.svg": "alarm",
+    "assets/close-circle.svg": "close-circle",
+    "assets/computer.svg": "desktop",
+    "assets/context-filter.svg": "filter",
+    "assets/context-search.svg": "search",
+    "assets/design-system-icon.svg": "palette",
+    "assets/design-tag-icon.svg": "palette",
+    "assets/document.svg": "file-markdown",
+    "assets/done.svg": "check-circle",
+    "assets/expand.svg": "fullscreen-1",
+    "assets/folder.svg": "folder-open-1",
+    "assets/forward.svg": "arrow-right",
+    "assets/group-chevron.svg": "chevron-down",
+    "assets/knowledge-book.svg": "book-open",
+    "assets/loading.svg": "loading",
+    "assets/model-chevron.svg": "chevron-down",
+    "assets/more.svg": "more",
+    "assets/nav.svg": "add-rectangle",
+    "assets/permission.svg": "gesture-click",
+    "assets/permission-chevron.svg": "chevron-down",
+    "assets/permission-requested.svg": "gesture-click",
+    "assets/plus.svg": "add",
+    "assets/plus-white.svg": "add",
+    "assets/project.svg": "folder-open-1",
+    "assets/project-icon.svg": "control-platform-filled",
+    "assets/project-nav.svg": "folder-open-1",
+    "assets/project-settings.svg": "setting-1",
+    "assets/project-sidebar.svg": "sidebar-right",
+    "assets/reference.svg": "file-markdown",
+    "assets/review-shortcut.svg": "folder-open-1",
+    "assets/send.svg": "arrow-up",
+    "assets/settings.svg": "setting-1",
+    "assets/shield.svg": "secured",
+    "assets/shortcut-design.svg": "palette",
+    "assets/shortcut-dev.svg": "file-code-1",
+    "assets/shortcut-review.svg": "scan",
+    "assets/shortcut-test.svg": "experiment",
+    "assets/shortcut-understand.svg": "control-platform",
+    "assets/sidebar.svg": "sidebar-left",
+    "assets/small-chevron.svg": "chevron-down",
+    "assets/suggestion-design.svg": "palette",
+    "assets/suggestion-dev.svg": "file-code-1",
+    "assets/suggestion-review.svg": "scan",
+    "assets/suggestion-test.svg": "experiment",
+    "assets/suggestion-understand.svg": "control-platform",
+    "assets/summary-feather.svg": "pen-quill",
+    "assets/tab-list.svg": "bulletpoint",
+    "assets/task-approval.svg": "error-circle-filled",
+    "assets/task-completed-check.svg": "check-circle-filled",
+    "assets/task-idle.svg": "circle",
+    "assets/task-question.svg": "help-rectangle-filled",
+    "assets/task-running.svg": "loading",
+    "assets/thought.svg": "lightbulb",
+    "assets/usage.svg": "dashboard"
+  },
+  "inline": {
+    "demo.js/treeSortSvg/asc": "order-ascending",
+    "demo.js/treeSortSvg/desc": "order-descending",
+    "extensions-data.js/createExtBadgeSvg": "check-circle-filled",
+    "extensions-data.js/createExtShareSvg": "share",
+    "extensions-data.js/createExtSkillGlyphSvg": "letters-t",
+    "extensions-data.js/createExtArrowSvg": "arrow-right"
+  },
+  "figma": {
+    "fileKey": "cNZuY3R4Dr26HE2AQgr29N",
+    "componentSet": "9226:22127",
+    "variants": [
+      {
+        "id": "9226:22126",
+        "name": "category=system, name=check-circle, style=line",
+        "glyph": "check-circle"
+      },
+      {
+        "id": "9226:22125",
+        "name": "category=system, name=help-circle, style=line",
+        "glyph": "help-circle"
+      },
+      {
+        "id": "9226:22124",
+        "name": "category=system, name=minus-circle, style=line",
+        "glyph": "minus-circle"
+      },
+      {
+        "id": "9226:22123",
+        "name": "category=system, name=close-circle, style=line",
+        "glyph": "close-circle"
+      },
+      {
+        "id": "9226:22192",
+        "name": "category=system, name=chevron-down, style=line",
+        "glyph": "chevron-down"
+      },
+      {
+        "id": "9226:22196",
+        "name": "category=system, name=chevron-right, style=line",
+        "glyph": "chevron-right"
+      },
+      {
+        "id": "9290:27194",
+        "name": "category=system, name=chevron-left, style=line",
+        "glyph": "chevron-left"
+      },
+      {
+        "id": "9290:27198",
+        "name": "category=system, name=chevron-up, style=line",
+        "glyph": "chevron-up"
+      },
+      {
+        "id": "9505:22571",
+        "name": "category=system, name=search, style=line",
+        "glyph": "search"
+      },
+      {
+        "id": "9505:22745",
+        "name": "category=system, name=plus, style=line",
+        "glyph": "add"
+      },
+      {
+        "id": "9505:22757",
+        "name": "category=system, name=settings, style=line",
+        "glyph": "adjustment"
+      },
+      {
+        "id": "9226:22128",
+        "name": "category=activity, name=read, style=line",
+        "glyph": "book-open"
+      },
+      {
+        "id": "9226:22130",
+        "name": "category=activity, name=think, style=line",
+        "glyph": "lightbulb"
+      },
+      {
+        "id": "9280:25081",
+        "name": "category=activity, name=browser, style=line",
+        "glyph": "internet"
+      },
+      {
+        "id": "9226:22131",
+        "name": "category=activity, name=edit, style=line",
+        "glyph": "edit"
+      },
+      {
+        "id": "9226:22134",
+        "name": "category=activity, name=terminal, style=line",
+        "glyph": "terminal-window"
+      },
+      {
+        "id": "9226:22129",
+        "name": "category=activity, name=plugin, style=line",
+        "glyph": "extension"
+      },
+      {
+        "id": "9226:22132",
+        "name": "category=activity, name=skill, style=line",
+        "glyph": "ai-tool"
+      },
+      {
+        "id": "9283:26632",
+        "name": "category=activity, name=ask-user, style=line",
+        "glyph": "chat-bubble-help"
+      },
+      {
+        "id": "9306:35543",
+        "name": "category=activity, name=hook, style=line",
+        "glyph": "anchor"
+      },
+      {
+        "id": "9290:27629",
+        "name": "category=activity, name=loading, style=line",
+        "glyph": "loading"
+      },
+      {
+        "id": "9265:24546",
+        "name": "category=activity, name=failure, style=line",
+        "glyph": "close-circle"
+      },
+      {
+        "id": "9280:25023",
+        "name": "category=activity, name=click, style=line",
+        "glyph": "gesture-click"
+      },
+      {
+        "id": "9290:27592",
+        "name": "category=activity, name=success-list, style=line",
+        "glyph": "assignment-checked"
+      },
+      {
+        "id": "9322:7284",
+        "name": "category=activity, name=plan, style=line",
+        "glyph": "task"
+      },
+      {
+        "id": "9505:23166",
+        "name": "category=activity, name=mcp, style=line",
+        "glyph": "git-branch"
+      },
+      {
+        "id": "9505:23203",
+        "name": "category=activity, name=goal, style=line",
+        "glyph": "dart-board"
+      },
+      {
+        "id": "9505:23606",
+        "name": "category=system, name=pause-circle, style=line",
+        "glyph": "pause-circle-stroke"
+      },
+      {
+        "id": "9505:23614",
+        "name": "category=system, name=delete, style=line",
+        "glyph": "delete"
+      },
+      {
+        "id": "9505:23670",
+        "name": "category=system, name=play-circle, style=line",
+        "glyph": "play-circle-stroke"
+      },
+      {
+        "id": "9513:24538",
+        "name": "category=system, name=comment, style=line",
+        "glyph": "chat-bubble-1"
+      },
+      {
+        "id": "9513:24714",
+        "name": "category=system, name=send, style=line",
+        "glyph": "send-1"
+      },
+      {
+        "id": "9513:24764",
+        "name": "category=system, name=time, style=line",
+        "glyph": "time"
+      },
+      {
+        "id": "9580:12856",
+        "name": "category=system, name=circle, style=line",
+        "glyph": "circle"
+      },
+      {
+        "id": "9513:24779",
+        "name": "category=system, name=drag, style=line",
+        "glyph": "move"
+      },
+      {
+        "id": "9574:2514",
+        "name": "category=file, name=markdown, style=line",
+        "glyph": "file-markdown"
+      },
+      {
+        "id": "9574:2519",
+        "name": "category=file, name=html, style=line",
+        "glyph": "file-code-1"
+      },
+      {
+        "id": "9580:12980",
+        "name": "category=system, name=settings-gear, style=line",
+        "glyph": "setting-1"
+      },
+      {
+        "id": "9580:13040",
+        "name": "category=file, name=folder-open, style=line",
+        "glyph": "folder-open-1"
+      },
+      {
+        "id": "9588:16270",
+        "name": "category=system, name=sidebar, style=line",
+        "glyph": "sidebar-right"
+      },
+      {
+        "id": "9588:17371",
+        "name": "category=system, name=filter, style=line",
+        "glyph": "filter"
+      },
+      {
+        "id": "9588:17749",
+        "name": "category=system, name=message, style=line",
+        "glyph": "chat-message"
+      },
+      {
+        "id": "9588:17852",
+        "name": "category=system, name=more, style=line",
+        "glyph": "ellipsis"
+      },
+      {
+        "id": "9591:19818",
+        "name": "category=system, name=help-square, style=fill",
+        "glyph": "help-rectangle-filled"
+      },
+      {
+        "id": "9591:19836",
+        "name": "category=system, name=check-circle, style=fill",
+        "glyph": "check-circle-filled"
+      },
+      {
+        "id": "9591:19842",
+        "name": "category=system, name=alert-circle, style=fill",
+        "glyph": "error-circle-filled"
+      },
+      {
+        "id": "9592:21261",
+        "name": "category=system, name=clock, style=line",
+        "glyph": "alarm"
+      },
+      {
+        "id": "9615:23455",
+        "name": "category=activity, name=stereo-perspective, style=line",
+        "glyph": "control-platform"
+      },
+      {
+        "id": "9615:23463",
+        "name": "category=activity, name=scan-code, style=line",
+        "glyph": "scan"
+      },
+      {
+        "id": "9615:23468",
+        "name": "category=activity, name=experiment, style=line",
+        "glyph": "experiment"
+      },
+      {
+        "id": "9615:23475",
+        "name": "category=activity, name=palette, style=line",
+        "glyph": "palette"
+      },
+      {
+        "id": "9677:15035",
+        "name": "category=file, name=notebook, style=line",
+        "glyph": "book"
+      },
+      {
+        "id": "9741:4772",
+        "name": "category=system, name=project, style=fill",
+        "glyph": "control-platform-filled"
+      }
+    ],
+    "navigation": {
+      "新的任务": "add-rectangle",
+      "编码": "file-code-1",
+      "产物管理": "file-markdown",
+      "扩展": "control-platform",
+      "SDLC 工厂": "file-code-1",
+      "知识库": "book-open",
+      "Infcode": "folder-open-1",
+      "能力与资源": "app",
+      "InfCode": "folder-open-1",
+      "代码审查": "scan",
+      "测试执行": "experiment",
+      "创意设计": "palette",
+      "市场": "app"
+    }
+  },
+  "entries": [
+    {
+      "id": "sidebar-left",
+      "title": "左侧栏",
+      "group": "工作台",
+      "iconpark": "left-bar"
+    },
+    {
+      "id": "sidebar-right",
+      "title": "项目面板",
+      "group": "工作台",
+      "iconpark": "right-bar"
+    },
+    {
+      "id": "control-platform-filled",
+      "title": "项目",
+      "group": "工作台",
+      "iconpark": "application-one-filled"
+    },
+    {
+      "id": "folder-open-1",
+      "title": "打开文件夹",
+      "group": "工作台",
+      "iconpark": "folder-open"
+    },
+    {
+      "id": "palette",
+      "title": "创意设计",
+      "group": "工作台",
+      "iconpark": "platte"
+    },
+    {
+      "id": "scan",
+      "title": "代码审查",
+      "group": "工作台",
+      "iconpark": "scan-code"
+    },
+    {
+      "id": "experiment",
+      "title": "测试执行",
+      "group": "工作台",
+      "iconpark": "experiment-one"
+    },
+    {
+      "id": "file-code-1",
+      "title": "开发",
+      "group": "工作台",
+      "iconpark": "file-code"
+    },
+    {
+      "id": "file-markdown",
+      "title": "文档",
+      "group": "工作台",
+      "iconpark": "notes"
+    },
+    {
+      "id": "control-platform",
+      "title": "扩展",
+      "group": "工作台",
+      "iconpark": "stereo-perspective"
+    },
+    {
+      "id": "book-open",
+      "title": "知识库",
+      "group": "工作台",
+      "iconpark": "book-open"
+    },
+    {
+      "id": "pen-quill",
+      "title": "摘要",
+      "group": "工作台",
+      "iconpark": "pencil"
+    },
+    {
+      "id": "dashboard",
+      "title": "用量",
+      "group": "工作台",
+      "iconpark": "dashboard"
+    },
+    {
+      "id": "setting-1",
+      "title": "设置",
+      "group": "工作台",
+      "iconpark": "setting-two"
+    },
+    {
+      "id": "terminal-window",
+      "title": "终端",
+      "group": "工作台",
+      "iconpark": "terminal"
+    },
+    {
+      "id": "desktop",
+      "title": "计算机",
+      "group": "工作台",
+      "iconpark": "computer"
+    },
+    {
+      "id": "app",
+      "title": "应用市场",
+      "group": "工作台",
+      "iconpark": "all-application"
+    },
+    {
+      "id": "file-code-1-filled",
+      "title": "代码文件",
+      "group": "工作台",
+      "iconpark": "file-code-filled"
+    },
+    {
+      "id": "book",
+      "title": "笔记本",
+      "group": "工作台",
+      "iconpark": "notebook"
+    },
+    {
+      "id": "search",
+      "title": "搜索",
+      "group": "操作",
+      "iconpark": "search"
+    },
+    {
+      "id": "add",
+      "title": "添加",
+      "group": "操作",
+      "iconpark": "plus"
+    },
+    {
+      "id": "add-rectangle",
+      "title": "新建任务",
+      "group": "操作",
+      "iconpark": "add"
+    },
+    {
+      "id": "filter",
+      "title": "筛选",
+      "group": "操作",
+      "iconpark": "filter"
+    },
+    {
+      "id": "copy",
+      "title": "复制",
+      "group": "操作",
+      "iconpark": "copy"
+    },
+    {
+      "id": "edit",
+      "title": "编辑",
+      "group": "操作",
+      "iconpark": "edit-two"
+    },
+    {
+      "id": "delete",
+      "title": "删除",
+      "group": "操作",
+      "iconpark": "delete"
+    },
+    {
+      "id": "share",
+      "title": "分享",
+      "group": "操作",
+      "iconpark": "share-one"
+    },
+    {
+      "id": "send-1",
+      "title": "发送",
+      "group": "操作",
+      "iconpark": "send"
+    },
+    {
+      "id": "move",
+      "title": "拖动",
+      "group": "操作",
+      "iconpark": "drag"
+    },
+    {
+      "id": "adjustment",
+      "title": "调整",
+      "group": "操作",
+      "iconpark": "setting-config"
+    },
+    {
+      "id": "fullscreen-1",
+      "title": "全屏",
+      "group": "操作",
+      "iconpark": "full-screen"
+    },
+    {
+      "id": "more",
+      "title": "更多操作",
+      "group": "操作",
+      "iconpark": "more"
+    },
+    {
+      "id": "ellipsis",
+      "title": "更多选项",
+      "group": "操作",
+      "iconpark": "more-one"
+    },
+    {
+      "id": "bulletpoint",
+      "title": "列表",
+      "group": "操作",
+      "iconpark": "list-two"
+    },
+    {
+      "id": "order-ascending",
+      "title": "升序",
+      "group": "操作",
+      "iconpark": "sort-amount-up"
+    },
+    {
+      "id": "order-descending",
+      "title": "降序",
+      "group": "操作",
+      "iconpark": "sort-amount-down"
+    },
+    {
+      "id": "gesture-click",
+      "title": "点击授权",
+      "group": "操作",
+      "iconpark": "turn-on"
+    },
+    {
+      "id": "secured",
+      "title": "自动审批",
+      "group": "操作",
+      "iconpark": "shield"
+    },
+    {
+      "id": "loading",
+      "title": "进行中",
+      "group": "任务与状态",
+      "iconpark": "loading-one"
+    },
+    {
+      "id": "check-circle-filled",
+      "title": "已完成",
+      "group": "任务与状态",
+      "iconpark": "check-one-filled"
+    },
+    {
+      "id": "error-circle-filled",
+      "title": "等待审批",
+      "group": "任务与状态",
+      "iconpark": "attention-filled"
+    },
+    {
+      "id": "help-rectangle-filled",
+      "title": "等待回答",
+      "group": "任务与状态",
+      "iconpark": "helpcenter-filled"
+    },
+    {
+      "id": "circle",
+      "title": "未开始",
+      "group": "任务与状态",
+      "iconpark": "round"
+    },
+    {
+      "id": "check-circle",
+      "title": "成功",
+      "group": "任务与状态",
+      "iconpark": "check-one"
+    },
+    {
+      "id": "help-circle",
+      "title": "帮助",
+      "group": "任务与状态",
+      "iconpark": "help"
+    },
+    {
+      "id": "minus-circle",
+      "title": "移除",
+      "group": "任务与状态",
+      "iconpark": "reduce-one"
+    },
+    {
+      "id": "close-circle",
+      "title": "失败",
+      "group": "任务与状态",
+      "iconpark": "close-one"
+    },
+    {
+      "id": "help-rectangle",
+      "title": "提问",
+      "group": "任务与状态",
+      "iconpark": "helpcenter"
+    },
+    {
+      "id": "pause-circle-stroke",
+      "title": "暂停",
+      "group": "任务与状态",
+      "iconpark": "pause-one"
+    },
+    {
+      "id": "play-circle-stroke",
+      "title": "播放",
+      "group": "任务与状态",
+      "iconpark": "play"
+    },
+    {
+      "id": "alarm",
+      "title": "定时任务",
+      "group": "任务与状态",
+      "iconpark": "alarm-clock"
+    },
+    {
+      "id": "time",
+      "title": "时间",
+      "group": "任务与状态",
+      "iconpark": "time"
+    },
+    {
+      "id": "assignment-checked",
+      "title": "任务清单",
+      "group": "任务与状态",
+      "iconpark": "list-success"
+    },
+    {
+      "id": "task",
+      "title": "计划",
+      "group": "任务与状态",
+      "iconpark": "plan"
+    },
+    {
+      "id": "arrow-left",
+      "title": "返回",
+      "group": "方向",
+      "iconpark": "arrow-left"
+    },
+    {
+      "id": "arrow-right",
+      "title": "前进",
+      "group": "方向",
+      "iconpark": "arrow-right"
+    },
+    {
+      "id": "arrow-up",
+      "title": "向上发送",
+      "group": "方向",
+      "iconpark": "arrow-up"
+    },
+    {
+      "id": "chevron-down",
+      "title": "展开",
+      "group": "方向",
+      "iconpark": "down"
+    },
+    {
+      "id": "chevron-left",
+      "title": "向左",
+      "group": "方向",
+      "iconpark": "left"
+    },
+    {
+      "id": "chevron-right",
+      "title": "向右",
+      "group": "方向",
+      "iconpark": "right"
+    },
+    {
+      "id": "chevron-up",
+      "title": "收起",
+      "group": "方向",
+      "iconpark": "up"
+    },
+    {
+      "id": "ai-tool",
+      "title": "技能",
+      "group": "智能体",
+      "iconpark": "toolkit"
+    },
+    {
+      "id": "lightbulb",
+      "title": "思考",
+      "group": "智能体",
+      "iconpark": "tips"
+    },
+    {
+      "id": "extension",
+      "title": "插件",
+      "group": "智能体",
+      "iconpark": "puzzle"
+    },
+    {
+      "id": "git-branch",
+      "title": "分支",
+      "group": "智能体",
+      "iconpark": "branch-two"
+    },
+    {
+      "id": "dart-board",
+      "title": "目标",
+      "group": "智能体",
+      "iconpark": "target"
+    },
+    {
+      "id": "anchor",
+      "title": "钩子",
+      "group": "智能体",
+      "iconpark": "anchor-two"
+    },
+    {
+      "id": "internet",
+      "title": "浏览器",
+      "group": "智能体",
+      "iconpark": "browser"
+    },
+    {
+      "id": "chat-bubble-1",
+      "title": "评论",
+      "group": "智能体",
+      "iconpark": "comment"
+    },
+    {
+      "id": "chat-bubble-help",
+      "title": "询问用户",
+      "group": "智能体",
+      "iconpark": "tips-one"
+    },
+    {
+      "id": "chat-message",
+      "title": "消息",
+      "group": "智能体",
+      "iconpark": "message-one"
+    },
+    {
+      "id": "letters-t",
+      "title": "文本",
+      "group": "智能体",
+      "iconpark": "font-size"
+    }
+  ]
+}

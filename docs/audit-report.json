@@ -1,0 +1,258 @@
+{
+  "generatedAt": "2026-12-13T13:22:53.352Z",
+  "passed": true,
+  "icons": {
+    "total": 72,
+    "unlinked": 20,
+    "catalog": 2658,
+    "choices": 4602
+  },
+  "summary": {
+    "totalTokens": 75,
+    "semanticTokenCount": 52,
+    "semanticPurityErrors": 0,
+    "cssTokenWhitelist": 873,
+    "figmaTotalVariables": 742,
+    "figmaEffectStyles": 4,
+    "figmaCssVarCount": 746,
+    "demoBoundToFigmaCount": 67,
+    "figmaDriftCount": 0,
+    "phase1Components": 6,
+    "phase2Backlog": 12,
+    "strictHexCount": 0,
+    "strictUndefCount": 0,
+    "registryErrors": 0,
+    "legacyStylesHexCount": 16,
+    "legacyStylesUndefCount": 20
+  },
+  "strictFiles": [
+    {
+      "file": "tokens/semantic.css",
+      "exists": true,
+      "rawLineCount": 83,
+      "hardcodedHex": [],
+      "undefinedVars": []
+    },
+    {
+      "file": "components/core.css",
+      "exists": true,
+      "rawLineCount": 507,
+      "hardcodedHex": [],
+      "undefinedVars": []
+    },
+    {
+      "file": "design-system.css",
+      "exists": true,
+      "rawLineCount": 1711,
+      "hardcodedHex": [],
+      "undefinedVars": []
+    }
+  ],
+  "semanticPurityIssues": [],
+  "legacyStylesScan": {
+    "file": "styles.css",
+    "rawLineCount": 938,
+    "hardcodedHexCount": 16,
+    "undefinedVarsCount": 20,
+    "sampleHex": [
+      {
+        "line": 143,
+        "value": "#F4F4F6",
+        "snippet": ".token-grid span { aspect-ratio: 1; border-radius: 3px; background: #F4F4F6; }"
+      },
+      {
+        "line": 144,
+        "value": "#C2DDFF",
+        "snippet": ".token-grid span[data-level=\"1\"] { background: #C2DDFF; }"
+      },
+      {
+        "line": 145,
+        "value": "#85BAFF",
+        "snippet": ".token-grid span[data-level=\"2\"] { background: #85BAFF; }"
+      },
+      {
+        "line": 146,
+        "value": "#4E97FF",
+        "snippet": ".token-grid span[data-level=\"3\"] { background: #4E97FF; }"
+      },
+      {
+        "line": 147,
+        "value": "#3B83FF",
+        "snippet": ".token-grid span[data-level=\"4\"] { background: #3B83FF; }"
+      },
+      {
+        "line": 148,
+        "value": "#1F5FCC",
+        "snippet": ".token-grid span[data-level=\"5\"] { background: #1F5FCC; }"
+      },
+      {
+        "line": 473,
+        "value": "#e5f3ff",
+        "snippet": ".project-ext-tile { width: 22px; height: 22px; border-radius: var(--radius-4); background: #e5f3"
+      },
+      {
+        "line": 591,
+        "value": "#000",
+        "snippet": "-webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 52%, transparent 71%);"
+      },
+      {
+        "line": 591,
+        "value": "#000",
+        "snippet": "-webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 52%, transparent 71%);"
+      },
+      {
+        "line": 592,
+        "value": "#000",
+        "snippet": "mask-image: linear-gradient(to bottom, #000 0%, #000 52%, transparent 71%);"
+      }
+    ]
+  },
+  "registryChecks": [
+    {
+      "id": "action-button",
+      "name": "Action Button",
+      "zhName": "动作按钮家族",
+      "selectorCount": 9,
+      "tokenCount": 16,
+      "missingTokens": [],
+      "missingSelectors": [],
+      "hasFigma": true,
+      "figmaUrl": "https://www.figma.com/design/cNZuY3R4Dr26HE2AQgr29N/%E5%B7%A5%E4%BD%9C%E5%8F%B0-demo?node-id=9643-26868"
+    },
+    {
+      "id": "pill-tabs",
+      "name": "Pill Tabs",
+      "zhName": "胶囊分类标签栏",
+      "selectorCount": 2,
+      "tokenCount": 10,
+      "missingTokens": [],
+      "missingSelectors": [],
+      "hasFigma": true,
+      "figmaUrl": "https://www.figma.com/design/cNZuY3R4Dr26HE2AQgr29N/%E5%B7%A5%E4%BD%9C%E5%8F%B0-demo?node-id=9580-14734"
+    },
+    {
+      "id": "permission-card",
+      "name": "Permission Card",
+      "zhName": "权限审批卡片",
+      "selectorCount": 4,
+      "tokenCount": 14,
+      "missingTokens": [],
+      "missingSelectors": [],
+      "hasFigma": true,
+      "figmaUrl": "https://www.figma.com/design/cNZuY3R4Dr26HE2AQgr29N/%E5%B7%A5%E4%BD%9C%E5%8F%B0-demo?node-id=9226-22127"
+    },
+    {
+      "id": "task-card",
+      "name": "Task Card",
+      "zhName": "任务看板卡片",
+      "selectorCount": 6,
+      "tokenCount": 18,
+      "missingTokens": [],
+      "missingSelectors": [],
+      "hasFigma": true,
+      "figmaUrl": "https://www.figma.com/design/cNZuY3R4Dr26HE2AQgr29N/%E5%B7%A5%E4%BD%9C%E5%8F%B0-demo?node-id=9226-22127"
+    },
+    {
+      "id": "file-card",
+      "name": "Artifact / File Card",
+      "zhName": "产物文件卡片",
+      "selectorCount": 7,
+      "tokenCount": 14,
+      "missingTokens": [],
+      "missingSelectors": [],
+      "hasFigma": true,
+      "figmaUrl": "https://www.figma.com/design/cNZuY3R4Dr26HE2AQgr29N/%E5%B7%A5%E4%BD%9C%E5%8F%B0-demo?node-id=9226-22127"
+    },
+    {
+      "id": "extension-card",
+      "name": "Extension Card",
+      "zhName": "扩展插件卡片",
+      "selectorCount": 9,
+      "tokenCount": 23,
+      "missingTokens": [],
+      "missingSelectors": [],
+      "hasFigma": true,
+      "figmaUrl": "https://www.figma.com/design/cNZuY3R4Dr26HE2AQgr29N/%E5%B7%A5%E4%BD%9C%E5%8F%B0-demo?node-id=9643-26868"
+    }
+  ],
+  "governanceFiles": [
+    {
+      "file": "docs/ICONS.md",
+      "exists": true,
+      "bytes": 8483,
+      "under24Kb": true
+    },
+    {
+      "file": "components/icon-registry.json",
+      "exists": true,
+      "bytes": 20140,
+      "under24Kb": true
+    },
+    {
+      "file": "components/icon-library.json",
+      "exists": true,
+      "bytes": 70716,
+      "under24Kb": false
+    },
+    {
+      "file": "icons/figma-pending.json",
+      "exists": true,
+      "bytes": 16637,
+      "under24Kb": true
+    },
+    {
+      "file": "AGENTS.md",
+      "exists": true,
+      "bytes": 4017,
+      "under24Kb": true
+    },
+    {
+      "file": ".agents/rules/workbench-design-system.md",
+      "exists": true,
+      "bytes": 3138,
+      "under24Kb": true
+    },
+    {
+      "file": "docs/DESIGN.md",
+      "exists": true,
+      "bytes": 18265,
+      "under24Kb": true
+    },
+    {
+      "file": "docs/COMPONENTS.md",
+      "exists": true,
+      "bytes": 20150,
+      "under24Kb": true
+    },
+    {
+      "file": "tokens/semantic.css",
+      "exists": true,
+      "bytes": 7473,
+      "under24Kb": true
+    },
+    {
+      "file": "tokens/semantic-export.json",
+      "exists": true,
+      "bytes": 23852,
+      "under24Kb": true
+    },
+    {
+      "file": "tokens/tokens.json",
+      "exists": true,
+      "bytes": 390371,
+      "under24Kb": false
+    },
+    {
+      "file": "tokens/figma-tokens.css",
+      "exists": true,
+      "bytes": 81882,
+      "under24Kb": false
+    },
+    {
+      "file": "tokens/figma-variables.json",
+      "exists": true,
+      "bytes": 240674,
+      "under24Kb": false
+    }
+  ]
+}

@@ -1,0 +1,1143 @@
+/* ==========================================================================
+   Auto-generated from Figma File: 工作台 demo (cNZuY3R4Dr26HE2AQgr29N)
+   Total Variables: 742 | Effect Styles: 4
+   DO NOT EDIT MANUALLY. Refresh via Figma MCP + node scripts/sync-ds.mjs
+   ========================================================================== */
+:root {
+  /* === 01-Color === */
+  --figma-color-ide-neutral-0: #ffffff; /* Colors/IDE-Neutral/0 [VariableID:9287:27087] */
+  --figma-color-ide-neutral-1: #fafafa; /* Colors/IDE-Neutral/1 [VariableID:78:309] */
+  --figma-color-ide-neutral-2: #f4f4f6; /* Colors/IDE-Neutral/2 [VariableID:78:310] */
+  --figma-color-ide-neutral-3: #ececef; /* Colors/IDE-Neutral/3 [VariableID:78:311] */
+  --figma-color-ide-neutral-4: #dcdce0; /* Colors/IDE-Neutral/4 [VariableID:78:312] */
+  --figma-color-ide-neutral-5: #cfcfd4; /* Colors/IDE-Neutral/5 [VariableID:78:313] */
+  --figma-color-ide-neutral-6: #b0b0b6; /* Colors/IDE-Neutral/6 [VariableID:78:314] */
+  --figma-color-ide-neutral-7: #8e8e95; /* Colors/IDE-Neutral/7 [VariableID:78:315] */
+  --figma-color-ide-neutral-8: #70707a; /* Colors/IDE-Neutral/8 [VariableID:78:316] */
+  --figma-color-ide-neutral-9: #52525b; /* Colors/IDE-Neutral/9 [VariableID:78:317] */
+  --figma-color-ide-neutral-10: #3d3d45; /* Colors/IDE-Neutral/10 [VariableID:78:318] */
+  --figma-color-ide-neutral-11: #28282f; /* Colors/IDE-Neutral/11 [VariableID:78:319] */
+  --figma-color-ide-neutral-12: #18181b; /* Colors/IDE-Neutral/12 [VariableID:78:320] */
+  --figma-color-ide-neutral-13: #111111; /* Colors/IDE-Neutral/13 [VariableID:9287:27088] */
+  --figma-color-base-errorred-1: #f7eded; /* Colors/Base/ErrorRed/1 [VariableID:322:10231] */
+  --figma-color-base-errorred-2: #f0bcbc; /* Colors/Base/ErrorRed/2 [VariableID:322:10232] */
+  --figma-color-base-errorred-3: #e5484d; /* Colors/Base/ErrorRed/3 [VariableID:322:10235] */
+  --figma-color-base-warningyellow-3: #eb990b; /* Colors/Base/WarningYellow/3 [VariableID:322:10245] */
+  --figma-color-base-successgreen-3: #27a86e; /* Colors/Base/SuccessGreen/3 [VariableID:344:11975] */
+  --figma-color-base-systemblue-1: #e9eef7; /* Colors/Base/SystemBlue/1 [VariableID:352:12062] */
+  --figma-color-base-systemblue-2: #b4c2db; /* Colors/Base/SystemBlue/2 [VariableID:352:12063] */
+  --figma-color-base-systemblue-3: #3b83ff; /* Colors/Base/SystemBlue/3 [VariableID:352:12064] */
+  --figma-color-base-systemblue-4: #538ef5; /* Colors/Base/SystemBlue/4 [VariableID:800:26313] */
+  --figma-color-gray-neutral-1: #fcfcfc; /* Colors/Gray-Neutral/1 [VariableID:17:249] */
+  --figma-color-gray-neutral-2: #fafafa; /* Colors/Gray-Neutral/2 [VariableID:17:250] */
+  --figma-color-gray-neutral-3: #f5f5f5; /* Colors/Gray-Neutral/3 [VariableID:17:251] */
+  --figma-color-gray-neutral-4: #e5e5e5; /* Colors/Gray-Neutral/4 [VariableID:17:252] */
+  --figma-color-gray-neutral-5: #d4d4d4; /* Colors/Gray-Neutral/5 [VariableID:17:253] */
+  --figma-color-gray-neutral-6: #a3a3a3; /* Colors/Gray-Neutral/6 [VariableID:17:254] */
+  --figma-color-gray-neutral-7: #737373; /* Colors/Gray-Neutral/7 [VariableID:17:255] */
+  --figma-color-gray-neutral-8: #525252; /* Colors/Gray-Neutral/8 [VariableID:17:256] */
+  --figma-color-gray-neutral-9: #404040; /* Colors/Gray-Neutral/9 [VariableID:17:257] */
+  --figma-color-gray-neutral-10: #262626; /* Colors/Gray-Neutral/10 [VariableID:17:258] */
+  --figma-color-gray-neutral-11: #171717; /* Colors/Gray-Neutral/11 [VariableID:17:259] */
+  --figma-color-gray-neutral-12: #0a0a0a; /* Colors/Gray-Neutral/12 [VariableID:17:260] */
+  --figma-color-mauve-neutral-1: #fdfcfd; /* Colors/Mauve-Neutral/1 [VariableID:17:261] */
+  --figma-color-slate-neutral-1: #ffffff; /* Colors/Slate-Neutral/1 [VariableID:17:273] */
+  --figma-color-slate-neutral-2: #f5f7fa; /* Colors/Slate-Neutral/2 [VariableID:17:274] */
+  --figma-color-slate-neutral-3: #f2f5f8; /* Colors/Slate-Neutral/3 [VariableID:17:275] */
+  --figma-color-slate-neutral-4: #eaecf0; /* Colors/Slate-Neutral/4 [VariableID:17:276] */
+  --figma-color-slate-neutral-5: #cacfd8; /* Colors/Slate-Neutral/5 [VariableID:17:277] */
+  --figma-color-slate-neutral-6: #99a0ae; /* Colors/Slate-Neutral/6 [VariableID:17:278] */
+  --figma-color-slate-neutral-7: #717784; /* Colors/Slate-Neutral/7 [VariableID:17:279] */
+  --figma-color-slate-neutral-8: #525866; /* Colors/Slate-Neutral/8 [VariableID:17:280] */
+  --figma-color-slate-neutral-9: #2b303b; /* Colors/Slate-Neutral/9 [VariableID:17:281] */
+  --figma-color-slate-neutral-10: #222530; /* Colors/Slate-Neutral/10 [VariableID:17:282] */
+  --figma-color-slate-neutral-11: #181b25; /* Colors/Slate-Neutral/11 [VariableID:17:283] */
+  --figma-color-slate-neutral-12: #0e121b; /* Colors/Slate-Neutral/12 [VariableID:17:284] */
+  --figma-color-blackwhite-1: #ffffff; /* Colors/blackwhite/1 [VariableID:105:4] */
+  --figma-color-blackwhite-2: #ededed; /* Colors/blackwhite/2 [VariableID:105:5] */
+  --figma-color-blackwhite-3: #dedede; /* Colors/blackwhite/3 [VariableID:129:556] */
+  --figma-color-blackwhite-4: #c7c7c7; /* Colors/blackwhite/4 [VariableID:129:557] */
+  --figma-color-blackwhite-5: #ababab; /* Colors/blackwhite/5 [VariableID:129:558] */
+  --figma-color-blackwhite-6: #8a8a8a; /* Colors/blackwhite/6 [VariableID:129:559] */
+  --figma-color-blackwhite-7: #666666; /* Colors/blackwhite/7 [VariableID:129:560] */
+  --figma-color-blackwhite-8: #474747; /* Colors/blackwhite/8 [VariableID:129:561] */
+  --figma-color-blackwhite-9: #2e2e2e; /* Colors/blackwhite/9 [VariableID:129:562] */
+  --figma-color-blackwhite-10: #1a1a1a; /* Colors/blackwhite/10 [VariableID:129:563] */
+  --figma-color-blackwhite-11: #0d0d0d; /* Colors/blackwhite/11 [VariableID:129:564] */
+  --figma-color-blackwhite-12: #000000; /* Colors/blackwhite/12 [VariableID:129:565] */
+  --figma-color-overlays-black-1: rgba(0, 0, 0, 0.05); /* Colors/Overlays/Black/1 [VariableID:17:345] */
+  --figma-color-overlays-black-2: rgba(0, 0, 0, 0.1); /* Colors/Overlays/Black/2 [VariableID:17:346] */
+  --figma-color-overlays-black-3: rgba(0, 0, 0, 0.15); /* Colors/Overlays/Black/3 [VariableID:17:347] */
+  --figma-color-overlays-black-4: rgba(0, 0, 0, 0.2); /* Colors/Overlays/Black/4 [VariableID:17:348] */
+  --figma-color-overlays-black-5: rgba(0, 0, 0, 0.3); /* Colors/Overlays/Black/5 [VariableID:17:349] */
+  --figma-color-overlays-black-6: rgba(0, 0, 0, 0.4); /* Colors/Overlays/Black/6 [VariableID:17:350] */
+  --figma-color-overlays-black-7: rgba(0, 0, 0, 0.5); /* Colors/Overlays/Black/7 [VariableID:17:351] */
+  --figma-color-overlays-black-8: rgba(0, 0, 0, 0.6); /* Colors/Overlays/Black/8 [VariableID:17:352] */
+  --figma-color-overlays-black-9: rgba(0, 0, 0, 0.7); /* Colors/Overlays/Black/9 [VariableID:17:353] */
+  --figma-color-overlays-black-10: rgba(0, 0, 0, 0.8); /* Colors/Overlays/Black/10 [VariableID:17:354] */
+  --figma-color-overlays-black-11: rgba(0, 0, 0, 0.9); /* Colors/Overlays/Black/11 [VariableID:17:355] */
+  --figma-color-overlays-black-12: rgba(0, 0, 0, 0.95); /* Colors/Overlays/Black/12 [VariableID:17:356] */
+  --figma-color-overlays-white-1: rgba(255, 255, 255, 0.05); /* Colors/Overlays/White/1 [VariableID:17:693] */
+  --figma-color-overlays-white-2: rgba(255, 255, 255, 0.1); /* Colors/Overlays/White/2 [VariableID:17:694] */
+  --figma-color-overlays-white-3: rgba(255, 255, 255, 0.15); /* Colors/Overlays/White/3 [VariableID:17:695] */
+  --figma-color-overlays-white-4: rgba(255, 255, 255, 0.2); /* Colors/Overlays/White/4 [VariableID:17:696] */
+  --figma-color-overlays-white-5: rgba(255, 255, 255, 0.3); /* Colors/Overlays/White/5 [VariableID:17:697] */
+  --figma-color-overlays-white-6: rgba(255, 255, 255, 0.4); /* Colors/Overlays/White/6 [VariableID:17:698] */
+  --figma-color-overlays-white-7: rgba(255, 255, 255, 0.5); /* Colors/Overlays/White/7 [VariableID:17:699] */
+  --figma-color-overlays-white-8: rgba(255, 255, 255, 0.6); /* Colors/Overlays/White/8 [VariableID:17:700] */
+  --figma-color-overlays-white-9: rgba(255, 255, 255, 0.7); /* Colors/Overlays/White/9 [VariableID:17:701] */
+  --figma-color-overlays-white-10: rgba(255, 255, 255, 0.8); /* Colors/Overlays/White/10 [VariableID:17:702] */
+  --figma-color-overlays-white-11: rgba(255, 255, 255, 0.9); /* Colors/Overlays/White/11 [VariableID:17:703] */
+  --figma-color-overlays-white-12: rgba(255, 255, 255, 0.95); /* Colors/Overlays/White/12 [VariableID:17:704] */
+  --figma-color-mauve-neutral-2: #faf9fb; /* Colors/Mauve-Neutral/2 [VariableID:17:262] */
+  --figma-color-mauve-neutral-3: #f2eff3; /* Colors/Mauve-Neutral/3 [VariableID:17:263] */
+  --figma-color-mauve-neutral-4: #eae7ec; /* Colors/Mauve-Neutral/4 [VariableID:17:264] */
+  --figma-color-mauve-neutral-5: #e3dfe6; /* Colors/Mauve-Neutral/5 [VariableID:17:265] */
+  --figma-color-mauve-neutral-6: #dbd8e0; /* Colors/Mauve-Neutral/6 [VariableID:17:266] */
+  --figma-color-mauve-neutral-7: #d0cdd7; /* Colors/Mauve-Neutral/7 [VariableID:17:267] */
+  --figma-color-mauve-neutral-8: #bcbac7; /* Colors/Mauve-Neutral/8 [VariableID:17:268] */
+  --figma-color-mauve-neutral-9: #8e8c99; /* Colors/Mauve-Neutral/9 [VariableID:17:269] */
+  --figma-color-mauve-neutral-10: #84828e; /* Colors/Mauve-Neutral/10 [VariableID:17:270] */
+  --figma-color-mauve-neutral-11: #65636d; /* Colors/Mauve-Neutral/11 [VariableID:17:271] */
+  --figma-color-mauve-neutral-12: #494553; /* Colors/Mauve-Neutral/12 [VariableID:17:272] */
+  --figma-color-blue-brand-1: #f5f6fa; /* Colors/Blue-brand/1 [VariableID:23:842] */
+  --figma-color-blue-brand-2: #e9ebf7; /* Colors/Blue-brand/2 [VariableID:23:843] */
+  --figma-color-blue-brand-3: #cdd1f4; /* Colors/Blue-brand/3 [VariableID:34:1844] */
+  --figma-color-blue-brand-4: #a2adf6; /* Colors/Blue-brand/4 [VariableID:34:1845] */
+  --figma-color-blue-brand-5: #6073fb; /* Colors/Blue-brand/5 [VariableID:34:1846] */
+  --figma-color-blue-brand-6: #455cff; /* Colors/Blue-brand/6 [VariableID:34:1847] */
+  --figma-color-blue-brand-7: #243ad5; /* Colors/Blue-brand/7 [VariableID:34:1848] */
+  --figma-color-blue-brand-8: #001399; /* Colors/Blue-brand/8 [VariableID:34:1849] */
+  --figma-color-blue-brand-9: #000d66; /* Colors/Blue-brand/9 [VariableID:34:1850] */
+  --figma-color-blue-brand-10: #000842; /* Colors/Blue-brand/10 [VariableID:34:1851] */
+  --figma-color-blue-brand-11: #010628; /* Colors/Blue-brand/11 [VariableID:34:1852] */
+  --figma-color-blue-brand-12: #020518; /* Colors/Blue-brand/12 [VariableID:34:1853] */
+  --figma-color-sage-1: #fbfdfc; /* Colors/Sage/1 [VariableID:17:285] */
+  --figma-color-sage-2: #f7f9f8; /* Colors/Sage/2 [VariableID:17:286] */
+  --figma-color-sage-3: #eef1f0; /* Colors/Sage/3 [VariableID:17:287] */
+  --figma-color-sage-4: #e6e9e8; /* Colors/Sage/4 [VariableID:17:288] */
+  --figma-color-sage-5: #dfe2e0; /* Colors/Sage/5 [VariableID:17:289] */
+  --figma-color-sage-6: #d7dad9; /* Colors/Sage/6 [VariableID:17:290] */
+  --figma-color-sage-7: #cbcfcd; /* Colors/Sage/7 [VariableID:17:291] */
+  --figma-color-sage-8: #b8bcba; /* Colors/Sage/8 [VariableID:17:292] */
+  --figma-color-sage-9: #868e8b; /* Colors/Sage/9 [VariableID:17:293] */
+  --figma-color-sage-10: #7c8481; /* Colors/Sage/10 [VariableID:17:294] */
+  --figma-color-sage-11: #5f6563; /* Colors/Sage/11 [VariableID:17:295] */
+  --figma-color-sage-12: #3a4640; /* Colors/Sage/12 [VariableID:17:296] */
+  --figma-color-olive-1: #fcfdfc; /* Colors/Olive/1 [VariableID:17:297] */
+  --figma-color-olive-2: #f8faf8; /* Colors/Olive/2 [VariableID:17:298] */
+  --figma-color-olive-3: #eff1ef; /* Colors/Olive/3 [VariableID:17:299] */
+  --figma-color-olive-4: #e7e9e7; /* Colors/Olive/4 [VariableID:17:300] */
+  --figma-color-olive-5: #dfe2df; /* Colors/Olive/5 [VariableID:17:301] */
+  --figma-color-olive-6: #d7dad7; /* Colors/Olive/6 [VariableID:17:302] */
+  --figma-color-olive-7: #cccfcc; /* Colors/Olive/7 [VariableID:17:303] */
+  --figma-color-olive-8: #b9bcb8; /* Colors/Olive/8 [VariableID:17:304] */
+  --figma-color-olive-9: #898e87; /* Colors/Olive/9 [VariableID:17:305] */
+  --figma-color-olive-10: #7f847d; /* Colors/Olive/10 [VariableID:17:306] */
+  --figma-color-olive-11: #60655f; /* Colors/Olive/11 [VariableID:17:307] */
+  --figma-color-olive-12: #1d211c; /* Colors/Olive/12 [VariableID:17:308] */
+  --figma-color-sand-1: #fdfdfc; /* Colors/Sand/1 [VariableID:17:309] */
+  --figma-color-sand-2: #f9f9f8; /* Colors/Sand/2 [VariableID:17:310] */
+  --figma-color-sand-3: #f1f0ef; /* Colors/Sand/3 [VariableID:17:311] */
+  --figma-color-sand-4: #e9e8e6; /* Colors/Sand/4 [VariableID:17:312] */
+  --figma-color-sand-5: #e2e1de; /* Colors/Sand/5 [VariableID:17:313] */
+  --figma-color-sand-6: #dad9d6; /* Colors/Sand/6 [VariableID:17:314] */
+  --figma-color-sand-7: #cfceca; /* Colors/Sand/7 [VariableID:17:315] */
+  --figma-color-sand-8: #bcbbb5; /* Colors/Sand/8 [VariableID:17:316] */
+  --figma-color-sand-9: #8d8d86; /* Colors/Sand/9 [VariableID:17:317] */
+  --figma-color-sand-10: #82827c; /* Colors/Sand/10 [VariableID:17:318] */
+  --figma-color-sand-11: #63635e; /* Colors/Sand/11 [VariableID:17:319] */
+  --figma-color-sand-12: #21201c; /* Colors/Sand/12 [VariableID:17:320] */
+  --figma-color-tomato-1: #fffcfc; /* Colors/Tomato/1 [VariableID:17:9] */
+  --figma-color-tomato-2: #fff8f7; /* Colors/Tomato/2 [VariableID:17:10] */
+  --figma-color-tomato-3: #feebe7; /* Colors/Tomato/3 [VariableID:17:11] */
+  --figma-color-tomato-4: #ffdcd3; /* Colors/Tomato/4 [VariableID:17:12] */
+  --figma-color-tomato-5: #ffcdc2; /* Colors/Tomato/5 [VariableID:17:13] */
+  --figma-color-tomato-6: #fdbdaf; /* Colors/Tomato/6 [VariableID:17:14] */
+  --figma-color-tomato-7: #f5a898; /* Colors/Tomato/7 [VariableID:17:15] */
+  --figma-color-tomato-8: #ec8e7b; /* Colors/Tomato/8 [VariableID:17:16] */
+  --figma-color-tomato-9: #e54d2e; /* Colors/Tomato/9 [VariableID:17:17] */
+  --figma-color-tomato-10: #dd4425; /* Colors/Tomato/10 [VariableID:17:18] */
+  --figma-color-tomato-11: #d13415; /* Colors/Tomato/11 [VariableID:17:19] */
+  --figma-color-tomato-12: #5c271f; /* Colors/Tomato/12 [VariableID:17:20] */
+  --figma-color-red-1: #fff2f1; /* Colors/Red/1 [VariableID:17:21] */
+  --figma-color-red-2: #ffe3e1; /* Colors/Red/2 [VariableID:17:22] */
+  --figma-color-red-3: #ffc8c4; /* Colors/Red/3 [VariableID:17:23] */
+  --figma-color-red-4: #ffada7; /* Colors/Red/4 [VariableID:17:24] */
+  --figma-color-red-5: #ff9189; /* Colors/Red/5 [VariableID:17:25] */
+  --figma-color-red-6: #fa786f; /* Colors/Red/6 [VariableID:17:26] */
+  --figma-color-red-7: #f1675f; /* Colors/Red/7 [VariableID:17:27] */
+  --figma-color-red-8: #ee625a; /* Colors/Red/8 [VariableID:17:28] */
+  --figma-color-red-9: #e5484d; /* Colors/Red/9 [VariableID:17:29] */
+  --figma-color-red-10: #da5149; /* Colors/Red/10 [VariableID:17:30] */
+  --figma-color-red-11: #b63f38; /* Colors/Red/11 [VariableID:17:31] */
+  --figma-color-red-12: #6e221e; /* Colors/Red/12 [VariableID:17:32] */
+  --figma-color-ruby-1: #fffcfd; /* Colors/Ruby/1 [VariableID:17:711] */
+  --figma-color-ruby-2: #fff7f9; /* Colors/Ruby/2 [VariableID:17:712] */
+  --figma-color-ruby-3: #feeff3; /* Colors/Ruby/3 [VariableID:17:713] */
+  --figma-color-ruby-4: #ffdce1; /* Colors/Ruby/4 [VariableID:17:714] */
+  --figma-color-ruby-5: #ffced6; /* Colors/Ruby/5 [VariableID:17:715] */
+  --figma-color-ruby-6: #f8bfc8; /* Colors/Ruby/6 [VariableID:17:716] */
+  --figma-color-ruby-7: #efacb8; /* Colors/Ruby/7 [VariableID:17:717] */
+  --figma-color-ruby-8: #e592a3; /* Colors/Ruby/8 [VariableID:17:718] */
+  --figma-color-ruby-9: #e54666; /* Colors/Ruby/9 [VariableID:17:719] */
+  --figma-color-ruby-10: #dc3b5d; /* Colors/Ruby/10 [VariableID:17:720] */
+  --figma-color-ruby-11: #ca244d; /* Colors/Ruby/11 [VariableID:17:721] */
+  --figma-color-ruby-12: #64172b; /* Colors/Ruby/12 [VariableID:17:722] */
+  --figma-color-crimson-1: #fffcfd; /* Colors/Crimson/1 [VariableID:17:33] */
+  --figma-color-crimson-2: #fef7f9; /* Colors/Crimson/2 [VariableID:17:34] */
+  --figma-color-crimson-3: #ffe9f0; /* Colors/Crimson/3 [VariableID:17:35] */
+  --figma-color-crimson-4: #fedce7; /* Colors/Crimson/4 [VariableID:17:36] */
+  --figma-color-crimson-5: #facedd; /* Colors/Crimson/5 [VariableID:17:37] */
+  --figma-color-crimson-6: #f3bed1; /* Colors/Crimson/6 [VariableID:17:38] */
+  --figma-color-crimson-7: #eaacc3; /* Colors/Crimson/7 [VariableID:17:39] */
+  --figma-color-crimson-8: #e093b2; /* Colors/Crimson/8 [VariableID:17:40] */
+  --figma-color-crimson-9: #e93d82; /* Colors/Crimson/9 [VariableID:17:41] */
+  --figma-color-crimson-10: #df3478; /* Colors/Crimson/10 [VariableID:17:42] */
+  --figma-color-crimson-11: #cb1d63; /* Colors/Crimson/11 [VariableID:17:43] */
+  --figma-color-crimson-12: #621639; /* Colors/Crimson/12 [VariableID:17:44] */
+  --figma-color-pink-1: #fffcfe; /* Colors/Pink/1 [VariableID:17:45] */
+  --figma-color-pink-2: #fef7fb; /* Colors/Pink/2 [VariableID:17:46] */
+  --figma-color-pink-3: #fee9f5; /* Colors/Pink/3 [VariableID:17:47] */
+  --figma-color-pink-4: #fbdcef; /* Colors/Pink/4 [VariableID:17:48] */
+  --figma-color-pink-5: #f6cee7; /* Colors/Pink/5 [VariableID:17:49] */
+  --figma-color-pink-6: #efbfdd; /* Colors/Pink/6 [VariableID:17:50] */
+  --figma-color-pink-7: #e7acd0; /* Colors/Pink/7 [VariableID:17:51] */
+  --figma-color-pink-8: #dd93c2; /* Colors/Pink/8 [VariableID:17:52] */
+  --figma-color-pink-9: #d6409f; /* Colors/Pink/9 [VariableID:17:53] */
+  --figma-color-pink-10: #cf3897; /* Colors/Pink/10 [VariableID:17:54] */
+  --figma-color-pink-11: #c2298a; /* Colors/Pink/11 [VariableID:17:55] */
+  --figma-color-pink-12: #651249; /* Colors/Pink/12 [VariableID:17:56] */
+  --figma-color-plum-1: #fefcff; /* Colors/Plum/1 [VariableID:17:57] */
+  --figma-color-plum-2: #fdf7fd; /* Colors/Plum/2 [VariableID:17:58] */
+  --figma-color-plum-3: #fbebfb; /* Colors/Plum/3 [VariableID:17:59] */
+  --figma-color-plum-4: #f7def8; /* Colors/Plum/4 [VariableID:17:60] */
+  --figma-color-plum-5: #f2d1f3; /* Colors/Plum/5 [VariableID:17:61] */
+  --figma-color-plum-6: #e9c2ec; /* Colors/Plum/6 [VariableID:17:62] */
+  --figma-color-plum-7: #deade3; /* Colors/Plum/7 [VariableID:17:63] */
+  --figma-color-plum-8: #cf91d8; /* Colors/Plum/8 [VariableID:17:64] */
+  --figma-color-plum-9: #ab4aba; /* Colors/Plum/9 [VariableID:17:65] */
+  --figma-color-plum-10: #a144af; /* Colors/Plum/10 [VariableID:17:66] */
+  --figma-color-plum-11: #953ea3; /* Colors/Plum/11 [VariableID:17:67] */
+  --figma-color-plum-12: #53195d; /* Colors/Plum/12 [VariableID:17:68] */
+  --figma-color-purple-1: #fefcfe; /* Colors/Purple/1 [VariableID:17:69] */
+  --figma-color-purple-2: #fbf7fe; /* Colors/Purple/2 [VariableID:17:70] */
+  --figma-color-purple-3: #f7edfe; /* Colors/Purple/3 [VariableID:17:71] */
+  --figma-color-purple-4: #f2e2fc; /* Colors/Purple/4 [VariableID:17:72] */
+  --figma-color-purple-5: #ead5f9; /* Colors/Purple/5 [VariableID:17:73] */
+  --figma-color-purple-6: #e0c4f4; /* Colors/Purple/6 [VariableID:17:74] */
+  --figma-color-purple-7: #d1afec; /* Colors/Purple/7 [VariableID:17:75] */
+  --figma-color-purple-8: #be93e4; /* Colors/Purple/8 [VariableID:17:76] */
+  --figma-color-purple-9: #8e4ec6; /* Colors/Purple/9 [VariableID:17:77] */
+  --figma-color-purple-10: #8347b9; /* Colors/Purple/10 [VariableID:17:78] */
+  --figma-color-purple-11: #8145b5; /* Colors/Purple/11 [VariableID:17:79] */
+  --figma-color-purple-12: #402060; /* Colors/Purple/12 [VariableID:17:80] */
+  --figma-color-violet-1: #fdfcfe; /* Colors/Violet/1 [VariableID:17:81] */
+  --figma-color-violet-2: #faf8ff; /* Colors/Violet/2 [VariableID:17:82] */
+  --figma-color-violet-3: #f4f0fe; /* Colors/Violet/3 [VariableID:17:83] */
+  --figma-color-violet-4: #ebe4ff; /* Colors/Violet/4 [VariableID:17:84] */
+  --figma-color-violet-5: #e1d9ff; /* Colors/Violet/5 [VariableID:17:85] */
+  --figma-color-violet-6: #d4cafe; /* Colors/Violet/6 [VariableID:17:86] */
+  --figma-color-violet-7: #c2b5f5; /* Colors/Violet/7 [VariableID:17:87] */
+  --figma-color-violet-8: #aa99ec; /* Colors/Violet/8 [VariableID:17:88] */
+  --figma-color-violet-9: #6e56cf; /* Colors/Violet/9 [VariableID:17:89] */
+  --figma-color-violet-10: #654dc4; /* Colors/Violet/10 [VariableID:17:90] */
+  --figma-color-violet-11: #6550b9; /* Colors/Violet/11 [VariableID:17:91] */
+  --figma-color-violet-12: #2f265f; /* Colors/Violet/12 [VariableID:17:92] */
+  --figma-color-iris-1: #fdfdff; /* Colors/Iris/1 [VariableID:17:747] */
+  --figma-color-iris-2: #f8f8ff; /* Colors/Iris/2 [VariableID:17:748] */
+  --figma-color-iris-3: #f0f1fe; /* Colors/Iris/3 [VariableID:17:749] */
+  --figma-color-iris-4: #e6e7ff; /* Colors/Iris/4 [VariableID:17:750] */
+  --figma-color-iris-5: #dadcff; /* Colors/Iris/5 [VariableID:17:751] */
+  --figma-color-iris-6: #cbcdff; /* Colors/Iris/6 [VariableID:17:752] */
+  --figma-color-iris-7: #b8baf8; /* Colors/Iris/7 [VariableID:17:753] */
+  --figma-color-iris-8: #9b9ef0; /* Colors/Iris/8 [VariableID:17:754] */
+  --figma-color-iris-9: #5b5bd6; /* Colors/Iris/9 [VariableID:17:755] */
+  --figma-color-iris-10: #5151cd; /* Colors/Iris/10 [VariableID:17:756] */
+  --figma-color-iris-11: #5753c6; /* Colors/Iris/11 [VariableID:17:757] */
+  --figma-color-iris-12: #272962; /* Colors/Iris/12 [VariableID:17:758] */
+  --figma-color-indigo-1: #fdfdfe; /* Colors/Indigo/1 [VariableID:17:93] */
+  --figma-color-indigo-2: #f7f9ff; /* Colors/Indigo/2 [VariableID:17:94] */
+  --figma-color-indigo-3: #edf2fe; /* Colors/Indigo/3 [VariableID:17:95] */
+  --figma-color-indigo-4: #e1e9ff; /* Colors/Indigo/4 [VariableID:17:96] */
+  --figma-color-indigo-5: #d2deff; /* Colors/Indigo/5 [VariableID:17:97] */
+  --figma-color-indigo-6: #c1d0ff; /* Colors/Indigo/6 [VariableID:17:98] */
+  --figma-color-indigo-7: #abbdf9; /* Colors/Indigo/7 [VariableID:17:99] */
+  --figma-color-indigo-8: #8da4ef; /* Colors/Indigo/8 [VariableID:17:100] */
+  --figma-color-indigo-9: #3e63dd; /* Colors/Indigo/9 [VariableID:17:101] */
+  --figma-color-indigo-10: #3358d4; /* Colors/Indigo/10 [VariableID:17:102] */
+  --figma-color-indigo-11: #3a5bc7; /* Colors/Indigo/11 [VariableID:17:103] */
+  --figma-color-indigo-12: #1f2d5c; /* Colors/Indigo/12 [VariableID:17:104] */
+  --figma-color-blue-1: #f0f7ff; /* Colors/Blue/1 [VariableID:17:105] */
+  --figma-color-blue-2: #e0eeff; /* Colors/Blue/2 [VariableID:17:106] */
+  --figma-color-blue-3: #c2ddff; /* Colors/Blue/3 [VariableID:17:107] */
+  --figma-color-blue-4: #a3cbff; /* Colors/Blue/4 [VariableID:17:108] */
+  --figma-color-blue-5: #85baff; /* Colors/Blue/5 [VariableID:17:109] */
+  --figma-color-blue-6: #67a9ff; /* Colors/Blue/6 [VariableID:17:110] */
+  --figma-color-blue-7: #4e97ff; /* Colors/Blue/7 [VariableID:17:111] */
+  --figma-color-blue-8: #418bff; /* Colors/Blue/8 [VariableID:17:112] */
+  --figma-color-blue-9: #3b83ff; /* Colors/Blue/9 [VariableID:17:113] */
+  --figma-color-blue-10: #2b73f0; /* Colors/Blue/10 [VariableID:17:114] */
+  --figma-color-blue-11: #1f5fcc; /* Colors/Blue/11 [VariableID:17:115] */
+  --figma-color-blue-12: #123a7a; /* Colors/Blue/12 [VariableID:17:116] */
+  --figma-color-cyan-1: #fafdfe; /* Colors/Cyan/1 [VariableID:17:117] */
+  --figma-color-cyan-2: #f2fafb; /* Colors/Cyan/2 [VariableID:17:118] */
+  --figma-color-cyan-3: #def7f9; /* Colors/Cyan/3 [VariableID:17:119] */
+  --figma-color-cyan-4: #caf1f6; /* Colors/Cyan/4 [VariableID:17:120] */
+  --figma-color-cyan-5: #b5e9f0; /* Colors/Cyan/5 [VariableID:17:121] */
+  --figma-color-cyan-6: #9ddde7; /* Colors/Cyan/6 [VariableID:17:122] */
+  --figma-color-cyan-7: #7dcedc; /* Colors/Cyan/7 [VariableID:17:123] */
+  --figma-color-cyan-8: #3db9cf; /* Colors/Cyan/8 [VariableID:17:124] */
+  --figma-color-cyan-9: #00a2c7; /* Colors/Cyan/9 [VariableID:17:125] */
+  --figma-color-cyan-10: #0797b9; /* Colors/Cyan/10 [VariableID:17:126] */
+  --figma-color-cyan-11: #107d98; /* Colors/Cyan/11 [VariableID:17:127] */
+  --figma-color-cyan-12: #0d3c48; /* Colors/Cyan/12 [VariableID:17:128] */
+  --figma-color-teal-1: #fafefd; /* Colors/Teal/1 [VariableID:17:129] */
+  --figma-color-teal-2: #f3fbf9; /* Colors/Teal/2 [VariableID:17:130] */
+  --figma-color-teal-3: #e0f8f3; /* Colors/Teal/3 [VariableID:17:131] */
+  --figma-color-teal-4: #ccf3ea; /* Colors/Teal/4 [VariableID:17:132] */
+  --figma-color-teal-5: #b8eae0; /* Colors/Teal/5 [VariableID:17:133] */
+  --figma-color-teal-6: #a1ded2; /* Colors/Teal/6 [VariableID:17:134] */
+  --figma-color-teal-7: #83cdc1; /* Colors/Teal/7 [VariableID:17:135] */
+  --figma-color-teal-8: #53b9ab; /* Colors/Teal/8 [VariableID:17:136] */
+  --figma-color-teal-9: #12a594; /* Colors/Teal/9 [VariableID:17:137] */
+  --figma-color-teal-10: #0d9b8a; /* Colors/Teal/10 [VariableID:17:138] */
+  --figma-color-teal-11: #008573; /* Colors/Teal/11 [VariableID:17:139] */
+  --figma-color-teal-12: #0d3d38; /* Colors/Teal/12 [VariableID:17:140] */
+  --figma-color-jade-1: #fbfefd; /* Colors/Jade/1 [VariableID:17:759] */
+  --figma-color-jade-2: #f4fbf7; /* Colors/Jade/2 [VariableID:17:760] */
+  --figma-color-jade-3: #e6f7ed; /* Colors/Jade/3 [VariableID:17:761] */
+  --figma-color-jade-4: #d6f1e3; /* Colors/Jade/4 [VariableID:17:762] */
+  --figma-color-jade-5: #c3e9d7; /* Colors/Jade/5 [VariableID:17:763] */
+  --figma-color-jade-6: #acdec8; /* Colors/Jade/6 [VariableID:17:764] */
+  --figma-color-jade-7: #8bceb6; /* Colors/Jade/7 [VariableID:17:765] */
+  --figma-color-jade-8: #56ba9f; /* Colors/Jade/8 [VariableID:17:766] */
+  --figma-color-jade-9: #29a383; /* Colors/Jade/9 [VariableID:17:767] */
+  --figma-color-jade-10: #26997b; /* Colors/Jade/10 [VariableID:17:768] */
+  --figma-color-jade-11: #208368; /* Colors/Jade/11 [VariableID:17:769] */
+  --figma-color-jade-12: #1d3b31; /* Colors/Jade/12 [VariableID:17:770] */
+  --figma-color-green-1: #eef9f4; /* Colors/Green/1 [VariableID:17:141] */
+  --figma-color-green-2: #ddf3e8; /* Colors/Green/2 [VariableID:17:142] */
+  --figma-color-green-3: #bce7d2; /* Colors/Green/3 [VariableID:17:143] */
+  --figma-color-green-4: #9adabb; /* Colors/Green/4 [VariableID:17:144] */
+  --figma-color-green-5: #78cea5; /* Colors/Green/5 [VariableID:17:145] */
+  --figma-color-green-6: #58c28f; /* Colors/Green/6 [VariableID:17:146] */
+  --figma-color-green-7: #3eb57d; /* Colors/Green/7 [VariableID:17:147] */
+  --figma-color-green-8: #2ead74; /* Colors/Green/8 [VariableID:17:148] */
+  --figma-color-green-9: #27a86e; /* Colors/Green/9 [VariableID:17:149] */
+  --figma-color-green-10: #1c9660; /* Colors/Green/10 [VariableID:17:150] */
+  --figma-color-green-11: #137b4f; /* Colors/Green/11 [VariableID:17:151] */
+  --figma-color-green-12: #0b4b31; /* Colors/Green/12 [VariableID:17:152] */
+  --figma-color-grass-1: #fbfefb; /* Colors/Grass/1 [VariableID:17:153] */
+  --figma-color-bronze-1: #fdfcfc; /* Colors/Bronze/1 [VariableID:17:321] */
+  --figma-color-bronze-2: #fdf7f5; /* Colors/Bronze/2 [VariableID:17:322] */
+  --figma-color-bronze-3: #f6edea; /* Colors/Bronze/3 [VariableID:17:323] */
+  --figma-color-bronze-4: #efe4df; /* Colors/Bronze/4 [VariableID:17:324] */
+  --figma-color-bronze-5: #e7d9d3; /* Colors/Bronze/5 [VariableID:17:325] */
+  --figma-color-bronze-6: #dfcdc5; /* Colors/Bronze/6 [VariableID:17:326] */
+  --figma-color-bronze-7: #d3bcb3; /* Colors/Bronze/7 [VariableID:17:327] */
+  --figma-color-bronze-8: #c2a499; /* Colors/Bronze/8 [VariableID:17:328] */
+  --figma-color-bronze-9: #a18072; /* Colors/Bronze/9 [VariableID:17:329] */
+  --figma-color-bronze-10: #957468; /* Colors/Bronze/10 [VariableID:17:330] */
+  --figma-color-bronze-11: #7d5e54; /* Colors/Bronze/11 [VariableID:17:331] */
+  --figma-color-bronze-12: #43302b; /* Colors/Bronze/12 [VariableID:17:332] */
+  --figma-color-gold-1: #fdfdfc; /* Colors/Gold/1 [VariableID:17:333] */
+  --figma-color-gold-2: #faf9f2; /* Colors/Gold/2 [VariableID:17:334] */
+  --figma-color-gold-3: #f2f0e7; /* Colors/Gold/3 [VariableID:17:335] */
+  --figma-color-gold-4: #eae6db; /* Colors/Gold/4 [VariableID:17:336] */
+  --figma-color-gold-5: #e1dccf; /* Colors/Gold/5 [VariableID:17:337] */
+  --figma-color-gold-6: #d8d0bf; /* Colors/Gold/6 [VariableID:17:338] */
+  --figma-color-gold-7: #cbc0aa; /* Colors/Gold/7 [VariableID:17:339] */
+  --figma-color-gold-8: #b9a88d; /* Colors/Gold/8 [VariableID:17:340] */
+  --figma-color-gold-9: #978365; /* Colors/Gold/9 [VariableID:17:341] */
+  --figma-color-gold-10: #8c7a5e; /* Colors/Gold/10 [VariableID:17:342] */
+  --figma-color-gold-11: #71624b; /* Colors/Gold/11 [VariableID:17:343] */
+  --figma-color-gold-12: #3b352b; /* Colors/Gold/12 [VariableID:17:344] */
+  --figma-color-brown-1: #fefdfc; /* Colors/Brown/1 [VariableID:17:177] */
+  --figma-color-brown-2: #fcf9f6; /* Colors/Brown/2 [VariableID:17:178] */
+  --figma-color-brown-3: #f6eee7; /* Colors/Brown/3 [VariableID:17:179] */
+  --figma-color-brown-4: #f0e4d9; /* Colors/Brown/4 [VariableID:17:180] */
+  --figma-color-brown-5: #ebdaca; /* Colors/Brown/5 [VariableID:17:181] */
+  --figma-color-brown-6: #e4cdb7; /* Colors/Brown/6 [VariableID:17:182] */
+  --figma-color-brown-7: #dcbc9f; /* Colors/Brown/7 [VariableID:17:183] */
+  --figma-color-brown-8: #cea37e; /* Colors/Brown/8 [VariableID:17:184] */
+  --figma-color-brown-9: #ad7f58; /* Colors/Brown/9 [VariableID:17:185] */
+  --figma-color-brown-10: #a07553; /* Colors/Brown/10 [VariableID:17:186] */
+  --figma-color-brown-11: #815e46; /* Colors/Brown/11 [VariableID:17:187] */
+  --figma-color-brown-12: #3e332e; /* Colors/Brown/12 [VariableID:17:188] */
+  --figma-color-grass-2: #f5fbf5; /* Colors/Grass/2 [VariableID:17:154] */
+  --figma-color-grass-3: #e9f6e9; /* Colors/Grass/3 [VariableID:17:155] */
+  --figma-color-grass-4: #daf1db; /* Colors/Grass/4 [VariableID:17:156] */
+  --figma-color-grass-5: #c9e8ca; /* Colors/Grass/5 [VariableID:17:157] */
+  --figma-color-grass-6: #b2ddb5; /* Colors/Grass/6 [VariableID:17:158] */
+  --figma-color-grass-7: #94ce9a; /* Colors/Grass/7 [VariableID:17:159] */
+  --figma-color-grass-8: #65ba74; /* Colors/Grass/8 [VariableID:17:160] */
+  --figma-color-grass-9: #46a758; /* Colors/Grass/9 [VariableID:17:161] */
+  --figma-color-grass-10: #3e9b4f; /* Colors/Grass/10 [VariableID:17:162] */
+  --figma-color-grass-11: #2a7e3b; /* Colors/Grass/11 [VariableID:17:163] */
+  --figma-color-grass-12: #203c25; /* Colors/Grass/12 [VariableID:17:164] */
+  --figma-color-orange-1: #fefcfb; /* Colors/Orange/1 [VariableID:17:165] */
+  --figma-color-amber-plus-1: #fff9ed; /* Colors/Amber+/1 [VariableID:17:237] */
+  --figma-color-amber-plus-2: #fff3db; /* Colors/Amber+/2 [VariableID:17:238] */
+  --figma-color-amber-plus-3: #fee8b8; /* Colors/Amber+/3 [VariableID:17:239] */
+  --figma-color-amber-plus-4: #fddc94; /* Colors/Amber+/4 [VariableID:17:240] */
+  --figma-color-amber-plus-5: #fbcf70; /* Colors/Amber+/5 [VariableID:17:241] */
+  --figma-color-amber-plus-6: #f8c24d; /* Colors/Amber+/6 [VariableID:17:242] */
+  --figma-color-amber-plus-7: #f3b22b; /* Colors/Amber+/7 [VariableID:17:243] */
+  --figma-color-amber-plus-8: #eea314; /* Colors/Amber+/8 [VariableID:17:244] */
+  --figma-color-amber-plus-9: #eb990b; /* Colors/Amber+/9 [VariableID:4993:6166] */
+  --figma-color-amber-plus-10: #d78800; /* Colors/Amber+/10 [VariableID:17:246] */
+  --figma-color-amber-plus-11: #b36e00; /* Colors/Amber+/11 [VariableID:17:247] */
+  --figma-color-amber-plus-12: #6b4300; /* Colors/Amber+/12 [VariableID:17:248] */
+  --figma-color-orange-2: #fff7ed; /* Colors/Orange/2 [VariableID:17:166] */
+  --figma-color-orange-3: #ffefd6; /* Colors/Orange/3 [VariableID:17:167] */
+  --figma-color-orange-4: #ffdfb5; /* Colors/Orange/4 [VariableID:17:168] */
+  --figma-color-orange-5: #ffd19a; /* Colors/Orange/5 [VariableID:17:169] */
+  --figma-color-orange-6: #ffc182; /* Colors/Orange/6 [VariableID:17:170] */
+  --figma-color-orange-7: #f5ae73; /* Colors/Orange/7 [VariableID:17:171] */
+  --figma-color-orange-8: #ec9455; /* Colors/Orange/8 [VariableID:17:172] */
+  --figma-color-orange-9: #f76b15; /* Colors/Orange/9 [VariableID:17:173] */
+  --figma-color-orange-10: #ef5f00; /* Colors/Orange/10 [VariableID:17:174] */
+  --figma-color-orange-11: #cc4e00; /* Colors/Orange/11 [VariableID:17:175] */
+  --figma-color-orange-12: #582d1d; /* Colors/Orange/12 [VariableID:17:176] */
+  --figma-color-yellow-1: #fdfdf9; /* Colors/Yellow/1 [VariableID:17:225] */
+  --figma-color-yellow-2: #fefce9; /* Colors/Yellow/2 [VariableID:17:226] */
+  --figma-color-yellow-3: #fffab8; /* Colors/Yellow/3 [VariableID:17:227] */
+  --figma-color-yellow-4: #fff394; /* Colors/Yellow/4 [VariableID:17:228] */
+  --figma-color-yellow-5: #ffe770; /* Colors/Yellow/5 [VariableID:17:229] */
+  --figma-color-yellow-6: #f3d768; /* Colors/Yellow/6 [VariableID:17:230] */
+  --figma-color-yellow-7: #e4c767; /* Colors/Yellow/7 [VariableID:17:231] */
+  --figma-color-yellow-8: #d5ae39; /* Colors/Yellow/8 [VariableID:17:232] */
+  --figma-color-yellow-9: #ffe629; /* Colors/Yellow/9 [VariableID:17:233] */
+  --figma-color-yellow-10: #ffdc00; /* Colors/Yellow/10 [VariableID:17:234] */
+  --figma-color-yellow-11: #9e6c00; /* Colors/Yellow/11 [VariableID:17:235] */
+  --figma-color-yellow-12: #473b1f; /* Colors/Yellow/12 [VariableID:17:236] */
+  --figma-color-lime-1: #fcfdfa; /* Colors/Lime/1 [VariableID:17:213] */
+  --figma-color-lime-2: #f8faf3; /* Colors/Lime/2 [VariableID:17:214] */
+  --figma-color-lime-3: #eef6d6; /* Colors/Lime/3 [VariableID:17:215] */
+  --figma-color-lime-4: #e2f0bd; /* Colors/Lime/4 [VariableID:17:216] */
+  --figma-color-lime-5: #d3e7a6; /* Colors/Lime/5 [VariableID:17:217] */
+  --figma-color-lime-6: #c2da91; /* Colors/Lime/6 [VariableID:17:218] */
+  --figma-color-lime-7: #abc978; /* Colors/Lime/7 [VariableID:17:219] */
+  --figma-color-lime-8: #8db654; /* Colors/Lime/8 [VariableID:17:220] */
+  --figma-color-lime-9: #bdee63; /* Colors/Lime/9 [VariableID:17:221] */
+  --figma-color-lime-10: #b0e64c; /* Colors/Lime/10 [VariableID:17:222] */
+  --figma-color-lime-11: #5c7c2f; /* Colors/Lime/11 [VariableID:17:223] */
+  --figma-color-lime-12: #37401c; /* Colors/Lime/12 [VariableID:17:224] */
+  --figma-color-mint-1: #f9fefd; /* Colors/Mint/1 [VariableID:17:201] */
+  --figma-color-mint-2: #f2fbf9; /* Colors/Mint/2 [VariableID:17:202] */
+  --figma-color-mint-3: #ddf9f2; /* Colors/Mint/3 [VariableID:17:203] */
+  --figma-color-mint-4: #c8f4e9; /* Colors/Mint/4 [VariableID:17:204] */
+  --figma-color-mint-5: #b3ecde; /* Colors/Mint/5 [VariableID:17:205] */
+  --figma-color-mint-6: #9ce0d0; /* Colors/Mint/6 [VariableID:17:206] */
+  --figma-color-mint-7: #7ecfbd; /* Colors/Mint/7 [VariableID:17:207] */
+  --figma-color-mint-8: #4cbba5; /* Colors/Mint/8 [VariableID:17:208] */
+  --figma-color-mint-9: #86ead4; /* Colors/Mint/9 [VariableID:17:209] */
+  --figma-color-mint-10: #7de0cb; /* Colors/Mint/10 [VariableID:17:210] */
+  --figma-color-mint-11: #027864; /* Colors/Mint/11 [VariableID:17:211] */
+  --figma-color-mint-12: #16433c; /* Colors/Mint/12 [VariableID:17:212] */
+  --figma-color-sky-1: #f9feff; /* Colors/Sky/1 [VariableID:17:189] */
+  --figma-color-sky-2: #f1fafd; /* Colors/Sky/2 [VariableID:17:190] */
+  --figma-color-sky-3: #e1f6fd; /* Colors/Sky/3 [VariableID:17:191] */
+  --figma-color-sky-4: #d1f0fa; /* Colors/Sky/4 [VariableID:17:192] */
+  --figma-color-sky-5: #bee7f5; /* Colors/Sky/5 [VariableID:17:193] */
+  --figma-color-sky-6: #a9daed; /* Colors/Sky/6 [VariableID:17:194] */
+  --figma-color-sky-7: #8dcae3; /* Colors/Sky/7 [VariableID:17:195] */
+  --figma-color-sky-8: #60b3d7; /* Colors/Sky/8 [VariableID:17:196] */
+  --figma-color-sky-9: #7ce2fe; /* Colors/Sky/9 [VariableID:17:197] */
+  --figma-color-sky-10: #74daf8; /* Colors/Sky/10 [VariableID:17:198] */
+  --figma-color-sky-11: #00749e; /* Colors/Sky/11 [VariableID:17:199] */
+  --figma-color-sky-12: #1d3e56; /* Colors/Sky/12 [VariableID:17:200] */
+  --figma-color-overlays-black-white-1: rgba(0, 0, 0, 0.03); /* Colors/Overlays/Black-white/1 [VariableID:392:2261] */
+  --figma-color-overlays-black-white-2: rgba(0, 0, 0, 0.08); /* Colors/Overlays/Black-white/2 [VariableID:392:2262] */
+  --figma-color-overlays-black-white-3: rgba(0, 0, 0, 0.15); /* Colors/Overlays/Black-white/3 [VariableID:392:2263] */
+  --figma-color-overlays-black-white-4: rgba(0, 0, 0, 0.2); /* Colors/Overlays/Black-white/4 [VariableID:392:2264] */
+  --figma-color-overlays-black-white-5: rgba(0, 0, 0, 0.3); /* Colors/Overlays/Black-white/5 [VariableID:392:2265] */
+  --figma-color-overlays-black-white-6: rgba(0, 0, 0, 0.4); /* Colors/Overlays/Black-white/6 [VariableID:392:2266] */
+  --figma-color-overlays-black-white-7: rgba(0, 0, 0, 0.5); /* Colors/Overlays/Black-white/7 [VariableID:392:2267] */
+  --figma-color-overlays-black-white-8: rgba(0, 0, 0, 0.6); /* Colors/Overlays/Black-white/8 [VariableID:392:2268] */
+  --figma-color-overlays-black-white-9: rgba(0, 0, 0, 0.7); /* Colors/Overlays/Black-white/9 [VariableID:392:2269] */
+  --figma-color-overlays-black-white-10: rgba(0, 0, 0, 0.8); /* Colors/Overlays/Black-white/10 [VariableID:392:2270] */
+  --figma-color-overlays-black-white-11: rgba(0, 0, 0, 0.9); /* Colors/Overlays/Black-white/11 [VariableID:392:2271] */
+  --figma-color-overlays-black-white-12: rgba(0, 0, 0, 0.95); /* Colors/Overlays/Black-white/12 [VariableID:392:2272] */
+
+  /* === 02-Typography === */
+  --figma-font-family-pingfang-sc: "PingFang SC"; /* font family/text-PingFang SC [VariableID:25:846] */
+  --figma-font-family-inter: "Inter"; /* font family/text-Inter [VariableID:25:848] */
+  --figma-font-family-sf-pro: "SF Pro"; /* font family/text-SF Pro [VariableID:69:1910] */
+  --figma-font-family-ibm-plex-mono: "IBM Plex Mono"; /* font family/code-IBM Plex Mono [VariableID:25:847] */
+  --figma-font-size-10: 10px; /* font-size/10/font-size [VariableID:110:48] */
+  --figma-line-height-10: 14px; /* font-size/10/line-height [VariableID:110:50] */
+  --figma-font-size-11: 11px; /* font-size/11/font-size [VariableID:26:1080] */
+  --figma-font-weight-light: 300; /* font-weight/light [VariableID:25:975] */
+  --figma-letter-spacing-large: 0.4px; /* letter-spacing/large-letter-spacing [VariableID:29:1362] */
+  --figma-letter-spacing-base: 0px; /* letter-spacing/base-letter-spacing [VariableID:29:1365] */
+  --figma-letter-spacing-small: -0.4px; /* letter-spacing/small-letter-spacing [VariableID:29:1366] */
+  --figma-font-weight-regular: 400; /* font-weight/regular [VariableID:25:976] */
+  --figma-font-weight-medium: 500; /* font-weight/medium [VariableID:25:977] */
+  --figma-font-weight-semi-bold: 600; /* font-weight/semi-bold [VariableID:507:6642] */
+  --figma-font-weight-bold: 700; /* font-weight/bold [VariableID:25:979] */
+  --figma-line-height-11: 16px; /* font-size/11/line-height [VariableID:26:1081] */
+  --figma-font-size-12: 12px; /* font-size/12/font-size [VariableID:25:895] */
+  --figma-font-size-13: 13px; /* font-size/13/font-size [VariableID:86:125] */
+  --figma-line-height-13: 20px; /* font-size/13/line-height [VariableID:86:126] */
+  --figma-line-height-12: 18px; /* font-size/12/line-height [VariableID:25:896] */
+  --figma-font-size-14: 14px; /* font-size/14/font-size [VariableID:25:1069] */
+  --figma-line-height-14: 20px; /* font-size/14/line-height [VariableID:25:1070] */
+  --figma-font-size-16: 16px; /* font-size/16/font-size [VariableID:25:889] */
+  --figma-line-height-16: 24px; /* font-size/16/line-height [VariableID:25:890] */
+  --figma-font-size-18: 18px; /* font-size/18/font-size [VariableID:25:893] */
+  --figma-line-height-18: 28px; /* font-size/18/line-height [VariableID:25:894] */
+  --figma-font-size-20: 20px; /* font-size/20/font-size [VariableID:25:899] */
+  --figma-line-height-20: 28px; /* font-size/20/line-height [VariableID:25:900] */
+  --figma-font-size-24: 24px; /* font-size/24/font-size [VariableID:25:901] */
+  --figma-line-height-24: 32px; /* font-size/24/line-height [VariableID:25:902] */
+  --figma-font-size-32: 32px; /* font-size/32/font-size [VariableID:25:905] */
+  --figma-font-size-36: 36px; /* font-size/36/font-size [VariableID:105:6] */
+  --figma-line-height-36: 44px; /* font-size/36/line-height [VariableID:105:7] */
+  --figma-font-size-40: 40px; /* font-size/40/font-size [VariableID:25:903] */
+  --figma-line-height-40: 48px; /* font-size/40/line-height [VariableID:25:904] */
+  --figma-line-height-32: 40px; /* font-size/32/line-height [VariableID:25:906] */
+  --figma-font-size-48: 48px; /* font-size/48/font-size [VariableID:25:933] */
+  --figma-font-size-56: 56px; /* font-size/56/font-size [VariableID:105:22] */
+  --figma-font-size-60: 60px; /* font-size/60/font-size [VariableID:105:24] */
+  --figma-line-height-60: 68px; /* font-size/60/line-height [VariableID:105:25] */
+  --figma-line-height-56: 64px; /* font-size/56/line-height [VariableID:105:23] */
+  --figma-line-height-48: 56px; /* font-size/48/line-height [VariableID:25:934] */
+
+  /* === 03-Layout === */
+  --figma-space-0: 0px; /* space/space-0 [VariableID:30:1373] */
+  --figma-space-1: 1px; /* space/space-1 [VariableID:393:1765] */
+  --figma-space-2: 2px; /* space/space-2 [VariableID:30:1836] */
+  --figma-space-4: 4px; /* space/space-4 [VariableID:30:1374] */
+  --figma-space-6: 6px; /* space/space-6 [VariableID:30:1837] */
+  --figma-space-7: 7px; /* space/space-7 [VariableID:634:18906] */
+  --figma-space-8: 8px; /* space/space-8 [VariableID:30:1375] */
+  --figma-space-10: 10px; /* space/space-10 [VariableID:30:1838] */
+  --figma-space-12: 12px; /* space/space-12 [VariableID:30:1376] */
+  --figma-space-14: 14px; /* space/space-14 [VariableID:30:1839] */
+  --figma-space-16: 16px; /* space/space-16 [VariableID:30:1377] */
+  --figma-space-20: 20px; /* space/space-20 [VariableID:30:1378] */
+  --figma-space-24: 24px; /* space/space-24 [VariableID:30:1379] */
+  --figma-space-28: 28px; /* space/space-28 [VariableID:30:1380] */
+  --figma-space-32: 32px; /* space/space-32 [VariableID:30:1381] */
+  --figma-space-36: 36px; /* space/space-36 [VariableID:30:1382] */
+  --figma-space-40: 40px; /* space/space-40 [VariableID:30:1383] */
+  --figma-space-44: 44px; /* space/space-44 [VariableID:30:1384] */
+  --figma-space-48: 48px; /* space/space-48 [VariableID:30:1385] */
+  --figma-space-56: 56px; /* space/space-56 [VariableID:30:1386] */
+  --figma-space-64: 64px; /* space/space-64 [VariableID:30:1387] */
+  --figma-space-80: 80px; /* space/space-80 [VariableID:30:1388] */
+  --figma-space-96: 96px; /* space/space-96 [VariableID:30:1389] */
+  --figma-space-112: 112px; /* space/space-112 [VariableID:30:1390] */
+  --figma-space-128: 128px; /* space/space-128 [VariableID:30:1391] */
+  --figma-space-144: 144px; /* space/space-144 [VariableID:30:1392] */
+  --figma-space-160: 160px; /* space/space-160 [VariableID:30:1393] */
+  --figma-space-176: 176px; /* space/space-176 [VariableID:30:1394] */
+  --figma-space-192: 192px; /* space/space-192 [VariableID:30:1395] */
+  --figma-space-208: 208px; /* space/space-208 [VariableID:30:1396] */
+  --figma-space-224: 224px; /* space/space-224 [VariableID:30:1397] */
+  --figma-space-240: 240px; /* space/space-240 [VariableID:30:1398] */
+  --figma-space-256: 256px; /* space/space-256 [VariableID:30:1399] */
+  --figma-space-288: 288px; /* space/space-288 [VariableID:30:1400] */
+  --figma-space-320: 320px; /* space/space-320 [VariableID:30:1401] */
+  --figma-w-0: 0px; /* width/w-0 [VariableID:30:1708] */
+  --figma-w-1: 1px; /* width/w-1 [VariableID:30:1709] */
+  --figma-w-2: 2px; /* width/w-2 [VariableID:30:1710] */
+  --figma-w-4: 4px; /* width/w-4 [VariableID:30:1711] */
+  --figma-w-6: 6px; /* width/w-6 [VariableID:30:1712] */
+  --figma-w-8: 8px; /* width/w-8 [VariableID:30:1713] */
+  --figma-w-10: 10px; /* width/w-10 [VariableID:30:1714] */
+  --figma-w-12: 12px; /* width/w-12 [VariableID:30:1715] */
+  --figma-w-14: 14px; /* width/w-14 [VariableID:30:1716] */
+  --figma-w-16: 16px; /* width/w-16 [VariableID:30:1717] */
+  --figma-w-20: 20px; /* width/w-20 [VariableID:30:1718] */
+  --figma-w-24: 24px; /* width/w-24 [VariableID:30:1719] */
+  --figma-w-28: 28px; /* width/w-28 [VariableID:30:1720] */
+  --figma-w-32: 32px; /* width/w-32 [VariableID:30:1721] */
+  --figma-w-36: 36px; /* width/w-36 [VariableID:30:1722] */
+  --figma-w-40: 40px; /* width/w-40 [VariableID:30:1723] */
+  --figma-w-44: 44px; /* width/w-44 [VariableID:30:1724] */
+  --figma-w-48: 48px; /* width/w-48 [VariableID:30:1725] */
+  --figma-w-56: 56px; /* width/w-56 [VariableID:30:1726] */
+  --figma-w-64: 64px; /* width/w-64 [VariableID:30:1727] */
+  --figma-w-80: 80px; /* width/w-80 [VariableID:30:1728] */
+  --figma-w-96: 96px; /* width/w-96 [VariableID:30:1729] */
+  --figma-w-112: 112px; /* width/w-112 [VariableID:30:1730] */
+  --figma-w-128: 128px; /* width/w-128 [VariableID:30:1731] */
+  --figma-w-144: 144px; /* width/w-144 [VariableID:30:1732] */
+  --figma-w-176: 176px; /* width/w-176 [VariableID:30:1733] */
+  --figma-w-192: 192px; /* width/w-192 [VariableID:30:1734] */
+  --figma-w-208: 208px; /* width/w-208 [VariableID:30:1735] */
+  --figma-w-224: 224px; /* width/w-224 [VariableID:30:1736] */
+  --figma-w-256: 256px; /* width/w-256 [VariableID:30:1737] */
+  --figma-w-288: 288px; /* width/w-288 [VariableID:30:1738] */
+  --figma-w-320: 320px; /* width/w-320 [VariableID:30:1739] */
+  --figma-h-0: 0px; /* height/h-0 [VariableID:30:1741] */
+  --figma-h-1: 1px; /* height/h-1 [VariableID:30:1742] */
+  --figma-h-2: 2px; /* height/h-2 [VariableID:30:1743] */
+  --figma-h-4: 4px; /* height/h-4 [VariableID:30:1744] */
+  --figma-h-6: 6px; /* height/h-6 [VariableID:30:1745] */
+  --figma-h-8: 8px; /* height/h-8 [VariableID:30:1746] */
+  --figma-h-10: 10px; /* height/h-10 [VariableID:30:1747] */
+  --figma-h-12: 12px; /* height/h-12 [VariableID:30:1748] */
+  --figma-h-14: 14px; /* height/h-14 [VariableID:30:1749] */
+  --figma-h-16: 16px; /* height/h-16 [VariableID:30:1750] */
+  --figma-h-20: 20px; /* height/h-20 [VariableID:30:1751] */
+  --figma-h-24: 24px; /* height/h-24 [VariableID:30:1752] */
+  --figma-h-28: 28px; /* height/h-28 [VariableID:30:1753] */
+  --figma-h-32: 32px; /* height/h-32 [VariableID:30:1754] */
+  --figma-h-36: 36px; /* height/h-36 [VariableID:30:1755] */
+  --figma-h-40: 40px; /* height/h-40 [VariableID:30:1756] */
+  --figma-h-44: 44px; /* height/h-44 [VariableID:30:1757] */
+  --figma-h-48: 48px; /* height/h-48 [VariableID:30:1758] */
+  --figma-h-56: 56px; /* height/h-56 [VariableID:30:1759] */
+  --figma-h-64: 64px; /* height/h-64 [VariableID:30:1760] */
+  --figma-h-80: 80px; /* height/h-80 [VariableID:30:1761] */
+  --figma-h-96: 96px; /* height/h-96 [VariableID:30:1762] */
+  --figma-h-112: 112px; /* height/h-112 [VariableID:30:1763] */
+  --figma-h-128: 128px; /* height/h-128 [VariableID:30:1764] */
+  --figma-h-144: 144px; /* height/h-144 [VariableID:30:1765] */
+  --figma-h-176: 176px; /* height/h-176 [VariableID:30:1766] */
+  --figma-h-192: 192px; /* height/h-192 [VariableID:30:1767] */
+  --figma-h-208: 208px; /* height/h-208 [VariableID:30:1768] */
+  --figma-h-224: 224px; /* height/h-224 [VariableID:30:1769] */
+  --figma-h-256: 256px; /* height/h-256 [VariableID:30:1770] */
+  --figma-h-288: 288px; /* height/h-288 [VariableID:30:1771] */
+  --figma-h-320: 320px; /* height/h-320 [VariableID:30:1772] */
+  --figma-h-384: 384px; /* height/h-384 [VariableID:30:1773] */
+  --figma-layout-line-height-4: 4px; /* line-height/line-height-4 [VariableID:30:1793] */
+  --figma-layout-line-height-8: 8px; /* line-height/line-height-8 [VariableID:30:1794] */
+  --figma-layout-line-height-12: 12px; /* line-height/line-height-12 [VariableID:30:1795] */
+  --figma-layout-line-height-16: 16px; /* line-height/line-height-16 [VariableID:30:1796] */
+  --figma-layout-line-height-20: 20px; /* line-height/line-height-20 [VariableID:30:1797] */
+  --figma-layout-line-height-24: 24px; /* line-height/line-height-24 [VariableID:30:1798] */
+  --figma-layout-line-height-28: 28px; /* line-height/line-height-28 [VariableID:30:1799] */
+  --figma-layout-line-height-32: 32px; /* line-height/line-height-32 [VariableID:30:1800] */
+  --figma-layout-line-height-36: 36px; /* line-height/line-height-36 [VariableID:30:1801] */
+  --figma-layout-line-height-40: 40px; /* line-height/line-height-40 [VariableID:30:1802] */
+  --figma-layout-line-height-44: 44px; /* line-height/line-height-44 [VariableID:30:1803] */
+  --figma-layout-line-height-48: 48px; /* line-height/line-height-48 [VariableID:30:1804] */
+  --figma-layout-line-height-52: 52px; /* line-height/line-height-52 [VariableID:30:1805] */
+  --figma-layout-line-height-56: 56px; /* line-height/line-height-56 [VariableID:30:1806] */
+  --figma-layout-line-height-60: 60px; /* line-height/line-height-60 [VariableID:30:1807] */
+  --figma-layout-line-height-64: 64px; /* line-height/line-height-64 [VariableID:30:1808] */
+  --figma-layout-line-height-68: 68px; /* line-height/line-height-68 [VariableID:30:1809] */
+  --figma-layout-line-height-72: 72px; /* line-height/line-height-72 [VariableID:30:1810] */
+  --figma-layout-line-height-76: 76px; /* line-height/line-height-76 [VariableID:30:1811] */
+  --figma-layout-leading-20: 80px; /* line-height/leading-20 [VariableID:30:1812] */
+  --figma-breakpoint-sm: 640px; /* break-point/breakpoint-sm [VariableID:30:1408] */
+  --figma-breakpoint-md: 768px; /* break-point/breakpoint-md [VariableID:30:1409] */
+  --figma-breakpoint-lg: 1024px; /* break-point/breakpoint-lg [VariableID:30:1410] */
+  --figma-breakpoint-xl: 1280px; /* break-point/breakpoint-xl [VariableID:30:1411] */
+  --figma-breakpoint-2xl: 1536px; /* break-point/breakpoint-2xl [VariableID:30:1412] */
+  --figma-min-w-24: 24px; /* min-width/min-w-24 [VariableID:30:1778] */
+  --figma-min-w-28: 28px; /* min-width/min-w-28 [VariableID:30:1779] */
+  --figma-min-w-32: 32px; /* min-width/min-w-32 [VariableID:30:1780] */
+  --figma-min-w-36: 36px; /* min-width/min-w-36 [VariableID:30:1781] */
+  --figma-min-w-40: 40px; /* min-width/min-w-40 [VariableID:30:1782] */
+  --figma-min-w-48: 48px; /* min-width/min-w-48 [VariableID:30:1783] */
+  --figma-min-w-56: 56px; /* min-width/min-w-56 [VariableID:30:1784] */
+  --figma-min-w-64: 64px; /* min-width/min-w-64 [VariableID:30:1785] */
+  --figma-min-w-80: 80px; /* min-width/min-w-80 [VariableID:30:1786] */
+  --figma-min-w-96: 96px; /* min-width/min-w-96 [VariableID:30:1787] */
+  --figma-min-w-112: 112px; /* min-width/min-w-112 [VariableID:30:1788] */
+  --figma-min-w-128: 128px; /* min-width/min-w-128 [VariableID:30:1789] */
+  --figma-min-w-144: 144px; /* min-width/min-w-144 [VariableID:454:9027] */
+  --figma-min-w-160: 160px; /* min-width/min-w-160 [VariableID:30:1790] */
+  --figma-min-w-192: 192px; /* min-width/min-w-192 [VariableID:152:408] */
+  --figma-min-w-224: 224px; /* min-width/min-w-224 [VariableID:152:409] */
+  --figma-max-w-256: 256px; /* max-width/max-w-256 [VariableID:30:1429] */
+  --figma-max-w-288: 288px; /* max-width/max-w-288 [VariableID:30:1430] */
+  --figma-max-w-320: 320px; /* max-width/max-w-320 [VariableID:30:1431] */
+  --figma-max-w-384: 384px; /* max-width/max-w-384 [VariableID:30:1432] */
+  --figma-max-w-448: 448px; /* max-width/max-w-448 [VariableID:30:1433] */
+  --figma-max-w-512: 512px; /* max-width/max-w-512 [VariableID:30:1434] */
+  --figma-max-w-576: 576px; /* max-width/max-w-576 [VariableID:30:1435] */
+  --figma-max-w-672: 672px; /* max-width/max-w-672 [VariableID:30:1436] */
+  --figma-max-w-768: 768px; /* max-width/max-w-768 [VariableID:30:1437] */
+  --figma-max-w-896: 896px; /* max-width/max-w-896 [VariableID:30:1438] */
+  --figma-max-w-1024: 1024px; /* max-width/max-w-1024 [VariableID:30:1439] */
+  --figma-max-w-1152: 1152px; /* max-width/max-w-1152 [VariableID:30:1440] */
+  --figma-max-w-1280: 1280px; /* max-width/max-w-1280 [VariableID:30:1441] */
+
+  /* === 04-Style === */
+  --figma-radius-0: 0px; /* radius/radius-0 [VariableID:69:2019] */
+  --figma-radius-2: 2px; /* radius/radius-2 [VariableID:69:2020] */
+  --figma-radius-3: 3px; /* radius/radius-3 [VariableID:393:1754] */
+  --figma-radius-4: 4px; /* radius/radius-4 [VariableID:106:510] */
+  --figma-radius-6: 6px; /* radius/radius-6 [VariableID:69:2021] */
+  --figma-radius-8: 8px; /* radius/radius-8 [VariableID:69:2022] */
+  --figma-radius-10: 10px; /* radius/radius-10 [VariableID:69:2023] */
+  --figma-radius-14: 14px; /* radius/radius-14 [VariableID:69:2024] */
+  --figma-radius-16: 16px; /* radius/rounded-16 [VariableID:69:2025] */
+  --figma-radius-24: 24px; /* radius/rounded-24 [VariableID:69:2026] */
+  --figma-radius-32: 32px; /* radius/rounded-32 [VariableID:69:2027] */
+  --figma-radius-full: 9999px; /* radius/rounded-full [VariableID:69:2028] */
+  --figma-opacity-0: 0%; /* opacity/opacity-0 [VariableID:69:2043] */
+  --figma-opacity-5: 5%; /* opacity/opacity-5 [VariableID:69:2044] */
+  --figma-opacity-10: 10%; /* opacity/opacity-10 [VariableID:69:2045] */
+  --figma-opacity-15: 15%; /* opacity/opacity-15 [VariableID:69:2046] */
+  --figma-opacity-20: 20%; /* opacity/opacity-20 [VariableID:69:2047] */
+  --figma-opacity-25: 25%; /* opacity/opacity-25 [VariableID:69:2048] */
+  --figma-opacity-30: 30%; /* opacity/opacity-30 [VariableID:69:2049] */
+  --figma-opacity-35: 35%; /* opacity/opacity-35 [VariableID:69:2050] */
+  --figma-opacity-40: 40%; /* opacity/opacity-40 [VariableID:69:2051] */
+  --figma-opacity-45: 45%; /* opacity/opacity-45 [VariableID:69:2052] */
+  --figma-opacity-50: 50%; /* opacity/opacity-50 [VariableID:69:2053] */
+  --figma-opacity-55: 55%; /* opacity/opacity-55 [VariableID:69:2054] */
+  --figma-opacity-60: 60%; /* opacity/opacity-60 [VariableID:69:2055] */
+  --figma-opacity-65: 65%; /* opacity/opacity-65 [VariableID:69:2056] */
+  --figma-opacity-70: 70%; /* opacity/opacity-70 [VariableID:69:2057] */
+  --figma-opacity-75: 75%; /* opacity/opacity-75 [VariableID:69:2058] */
+  --figma-opacity-80: 80%; /* opacity/opacity-80 [VariableID:69:2059] */
+  --figma-opacity-85: 85%; /* opacity/opacity-85 [VariableID:69:2060] */
+  --figma-opacity-90: 90%; /* opacity/opacity-90 [VariableID:69:2061] */
+  --figma-opacity-95: 95%; /* opacity/opacity-95 [VariableID:69:2062] */
+  --figma-opacity-100: 100%; /* opacity/opacity-100 [VariableID:69:2063] */
+  --figma-stroke-0: 0px; /* stroke/stroke-0 [VariableID:69:2163] */
+  --figma-stroke-0-5: 0.5px; /* stroke/stroke-0,5 [VariableID:81:2338] */
+  --figma-stroke-1: 1px; /* stroke/stroke-1 [VariableID:69:2164] */
+  --figma-stroke-2: 2px; /* stroke/stroke-2 [VariableID:69:2165] */
+  --figma-stroke-3: 3px; /* stroke/stroke-3 [VariableID:69:2166] */
+  --figma-stroke-4: 4px; /* stroke/stroke-4 [VariableID:69:2167] */
+  --figma-stroke-5: 5px; /* stroke/stroke-5 [VariableID:69:2168] */
+  --figma-stroke-6: 6px; /* stroke/stroke-6 [VariableID:69:2169] */
+  --figma-stroke-7: 7px; /* stroke/stroke-7 [VariableID:69:2170] */
+  --figma-stroke-8: 8px; /* stroke/stroke-8 [VariableID:69:2171] */
+  --figma-blur-4: 4px; /* blur/blur-4 [VariableID:69:2180] */
+  --figma-blur-8: 8px; /* blur/blur-8 [VariableID:69:2181] */
+  --figma-blur-12: 12px; /* blur/blur-12 [VariableID:69:2182] */
+  --figma-blur-16: 16px; /* blur/blur-16 [VariableID:69:2183] */
+  --figma-blur-24: 24px; /* blur/blur-24 [VariableID:69:2184] */
+  --figma-blur-40: 40px; /* blur/blur-40 [VariableID:69:2185] */
+  --figma-blur-64: 64px; /* blur/blur-64 [VariableID:69:2186] */
+  --figma-shadow-1-1-1-x1: 0px; /* shadow/shadow-1-1/shadow-1-x1 [VariableID:74:2203] */
+  --figma-shadow-1-1-1-y1: 1px; /* shadow/shadow-1-1/shadow-1-y1 [VariableID:74:2204] */
+  --figma-shadow-1-1-1-blur1: 2px; /* shadow/shadow-1-1/shadow-1-blur1 [VariableID:74:2205] */
+  --figma-shadow-1-1-1-spread1: 0px; /* shadow/shadow-1-1/shadow-1-spread1 [VariableID:74:2206] */
+  --figma-shadow-1-1-1-color1: rgba(0, 0, 0, 0.06); /* shadow/shadow-1-1/shadow-1-color1 [VariableID:74:2208] */
+  --figma-shadow-1-2-1-x2: 0px; /* shadow/shadow-1-2/shadow-1-x2 [VariableID:74:2209] */
+  --figma-shadow-1-2-1-y2: 1px; /* shadow/shadow-1-2/shadow-1-y2 [VariableID:74:2210] */
+  --figma-shadow-1-2-1-blur2: 3px; /* shadow/shadow-1-2/shadow-1-blur2 [VariableID:74:2211] */
+  --figma-shadow-1-2-1-spread2: 0px; /* shadow/shadow-1-2/shadow-1-spread2 [VariableID:74:2212] */
+  --figma-shadow-1-2-1-color1: rgba(0, 0, 0, 0.08); /* shadow/shadow-1-2/shadow-1-color1 [VariableID:74:2213] */
+  --figma-shadow-2-1-2-x1: 0px; /* shadow/shadow-2-1/shadow-2-x1 [VariableID:74:2214] */
+  --figma-shadow-2-1-2-y1: 4px; /* shadow/shadow-2-1/shadow-2-y1 [VariableID:74:2215] */
+  --figma-shadow-2-1-2-blur1: 6px; /* shadow/shadow-2-1/shadow-2-blur1 [VariableID:74:2216] */
+  --figma-shadow-2-1-2-spread1: 0px; /* shadow/shadow-2-1/shadow-2-spread1 [VariableID:74:2217] */
+  --figma-shadow-2-1-1-color1: rgba(0, 0, 0, 0.07); /* shadow/shadow-2-1/shadow-1-color1 [VariableID:74:2218] */
+  --figma-shadow-2-2-2-x2: 0px; /* shadow/shadow-2-2/shadow-2-x2 [VariableID:74:2219] */
+  --figma-shadow-2-2-2-y2: 2px; /* shadow/shadow-2-2/shadow-2-y2 [VariableID:74:2220] */
+  --figma-shadow-2-2-2-blur2: 4px; /* shadow/shadow-2-2/shadow-2-blur2 [VariableID:74:2221] */
+  --figma-shadow-2-2-2-spread2: 0px; /* shadow/shadow-2-2/shadow-2-spread2 [VariableID:74:2222] */
+  --figma-shadow-2-2-2-color2: rgba(0, 0, 0, 0.06); /* shadow/shadow-2-2/shadow-2-color2 [VariableID:74:2223] */
+  --figma-shadow-3-1-3-x1: 0px; /* shadow/shadow-3-1/shadow-3-x1 [VariableID:74:2224] */
+  --figma-shadow-3-1-3-y1: 10px; /* shadow/shadow-3-1/shadow-3-y1 [VariableID:74:2225] */
+  --figma-shadow-3-1-3-blur1: 15px; /* shadow/shadow-3-1/shadow-3-blur1 [VariableID:74:2226] */
+  --figma-shadow-3-1-3-spread1: 0px; /* shadow/shadow-3-1/shadow-3-spread1 [VariableID:74:2227] */
+  --figma-shadow-3-1-3-color1: rgba(0, 0, 0, 0.08); /* shadow/shadow-3-1/shadow-3-color1 [VariableID:74:2228] */
+  --figma-shadow-3-2-3-x2: 0px; /* shadow/shadow-3-2/shadow-3-x2 [VariableID:74:2229] */
+  --figma-shadow-3-2-3-y2: 4px; /* shadow/shadow-3-2/shadow-3-y2 [VariableID:74:2230] */
+  --figma-shadow-3-2-3-blur2: 6px; /* shadow/shadow-3-2/shadow-3-blur2 [VariableID:74:2231] */
+  --figma-shadow-3-2-3-spread2: 0px; /* shadow/shadow-3-2/shadow-3-spread2 [VariableID:74:2232] */
+  --figma-shadow-3-2-3-color2: rgba(0, 0, 0, 0.05); /* shadow/shadow-3-2/shadow-3-color2 [VariableID:74:2233] */
+  --figma-shadow-4-1-4-x1: 0px; /* shadow/shadow-4-1/shadow-4-x1 [VariableID:74:2234] */
+  --figma-shadow-4-1-4-y1: 20px; /* shadow/shadow-4-1/shadow-4-y1 [VariableID:74:2235] */
+  --figma-shadow-4-1-4-blur1: 25px; /* shadow/shadow-4-1/shadow-4-blur1 [VariableID:74:2236] */
+  --figma-shadow-4-1-4-spread1: 0px; /* shadow/shadow-4-1/shadow-4-spread1 [VariableID:74:2237] */
+  --figma-shadow-4-1-4-color1: rgba(0, 0, 0, 0.1); /* shadow/shadow-4-1/shadow-4-color1 [VariableID:74:2238] */
+  --figma-shadow-4-2-4-x2: 0px; /* shadow/shadow-4-2/shadow-4-x2 [VariableID:74:2239] */
+  --figma-shadow-4-2-4-y2: 8px; /* shadow/shadow-4-2/shadow-4-y2 [VariableID:74:2240] */
+  --figma-shadow-4-2-4-blur2: 10px; /* shadow/shadow-4-2/shadow-4-blur2 [VariableID:74:2241] */
+  --figma-shadow-4-2-4-spread2: 0px; /* shadow/shadow-4-2/shadow-4-spread2 [VariableID:74:2242] */
+  --figma-shadow-4-2-4-color2: rgba(0, 0, 0, 0.06); /* shadow/shadow-4-2/shadow-4-color2 [VariableID:74:2243] */
+  --figma-style-todo-summary: 0; /* 待办汇总 [VariableID:9072:50096] */
+
+  /* === Effect Styles (Shadows) === */
+  --shadow-raised: 0px 1px 2px 0px rgba(0, 0, 0, 0.06), 0px 1px 3px 0px rgba(0, 0, 0, 0.08); /* Shadow/Raised Shadow [S:312d7139768aa7d6b571f09057991f2f0c59ac04,] */
+  --shadow-floating: 0px 2px 4px 0px rgba(0, 0, 0, 0.06), 0px 4px 6px 0px rgba(0, 0, 0, 0.07); /* Shadow/Floating Shadow [S:e457e9cdb45313ee5eda209de239cd867adf1b3d,] */
+  --shadow-overlay: 0px 4px 6px 0px rgba(0, 0, 0, 0.05), 0px 10px 15px 0px rgba(0, 0, 0, 0.08); /* Shadow/Overlay Shadow [S:8ed8f48614260526582aea73f670be25db17a595,] */
+  --shadow-modal: 0px 8px 10px 0px rgba(0, 0, 0, 0.06), 0px 20px 25px 0px rgba(0, 0, 0, 0.1); /* Shadow/Modal Shadow [S:07b07964bdd42ea08f3c0de64eeb4a56be729006,] */
+}
+
+[data-theme="dark"] {
+  --figma-color-ide-neutral-0: #111111; /* Colors/IDE-Neutral/0 */
+  --figma-color-ide-neutral-1: #1b1b1f; /* Colors/IDE-Neutral/1 */
+  --figma-color-ide-neutral-2: #232326; /* Colors/IDE-Neutral/2 */
+  --figma-color-ide-neutral-3: #2e2e32; /* Colors/IDE-Neutral/3 */
+  --figma-color-ide-neutral-4: #3a3a3f; /* Colors/IDE-Neutral/4 */
+  --figma-color-ide-neutral-5: #4c4c52; /* Colors/IDE-Neutral/5 */
+  --figma-color-ide-neutral-6: #6b6b72; /* Colors/IDE-Neutral/6 */
+  --figma-color-ide-neutral-7: #8a8a92; /* Colors/IDE-Neutral/7 */
+  --figma-color-ide-neutral-8: #a5a5ac; /* Colors/IDE-Neutral/8 */
+  --figma-color-ide-neutral-9: #c2c2c8; /* Colors/IDE-Neutral/9 */
+  --figma-color-ide-neutral-10: #d8d8de; /* Colors/IDE-Neutral/10 */
+  --figma-color-ide-neutral-11: #ebebef; /* Colors/IDE-Neutral/11 */
+  --figma-color-ide-neutral-12: #f5f5f8; /* Colors/IDE-Neutral/12 */
+  --figma-color-ide-neutral-13: #ffffff; /* Colors/IDE-Neutral/13 */
+  --figma-color-base-errorred-1: #322727; /* Colors/Base/ErrorRed/1 */
+  --figma-color-base-errorred-2: #593133; /* Colors/Base/ErrorRed/2 */
+  --figma-color-base-systemblue-1: #282e3d; /* Colors/Base/SystemBlue/1 */
+  --figma-color-base-systemblue-2: #3b465e; /* Colors/Base/SystemBlue/2 */
+  --figma-color-base-systemblue-4: #659af5; /* Colors/Base/SystemBlue/4 */
+  --figma-color-gray-neutral-1: #111111; /* Colors/Gray-Neutral/1 */
+  --figma-color-gray-neutral-2: #191919; /* Colors/Gray-Neutral/2 */
+  --figma-color-gray-neutral-3: #222222; /* Colors/Gray-Neutral/3 */
+  --figma-color-gray-neutral-4: #2a2a2a; /* Colors/Gray-Neutral/4 */
+  --figma-color-gray-neutral-5: #313131; /* Colors/Gray-Neutral/5 */
+  --figma-color-gray-neutral-6: #3a3a3a; /* Colors/Gray-Neutral/6 */
+  --figma-color-gray-neutral-7: #484848; /* Colors/Gray-Neutral/7 */
+  --figma-color-gray-neutral-8: #606060; /* Colors/Gray-Neutral/8 */
+  --figma-color-gray-neutral-9: #6e6e6e; /* Colors/Gray-Neutral/9 */
+  --figma-color-gray-neutral-10: #7b7b7b; /* Colors/Gray-Neutral/10 */
+  --figma-color-gray-neutral-11: #b4b4b4; /* Colors/Gray-Neutral/11 */
+  --figma-color-gray-neutral-12: #eeeeee; /* Colors/Gray-Neutral/12 */
+  --figma-color-mauve-neutral-1: #121113; /* Colors/Mauve-Neutral/1 */
+  --figma-color-slate-neutral-1: #111113; /* Colors/Slate-Neutral/1 */
+  --figma-color-slate-neutral-2: #18191b; /* Colors/Slate-Neutral/2 */
+  --figma-color-slate-neutral-3: #212225; /* Colors/Slate-Neutral/3 */
+  --figma-color-slate-neutral-4: #272a2d; /* Colors/Slate-Neutral/4 */
+  --figma-color-slate-neutral-5: #2e3135; /* Colors/Slate-Neutral/5 */
+  --figma-color-slate-neutral-6: #363a3f; /* Colors/Slate-Neutral/6 */
+  --figma-color-slate-neutral-7: #43484e; /* Colors/Slate-Neutral/7 */
+  --figma-color-slate-neutral-8: #5a6169; /* Colors/Slate-Neutral/8 */
+  --figma-color-slate-neutral-9: #696e77; /* Colors/Slate-Neutral/9 */
+  --figma-color-slate-neutral-10: #777b84; /* Colors/Slate-Neutral/10 */
+  --figma-color-slate-neutral-11: #b0b4ba; /* Colors/Slate-Neutral/11 */
+  --figma-color-slate-neutral-12: #edeef0; /* Colors/Slate-Neutral/12 */
+  --figma-color-mauve-neutral-2: #1a191b; /* Colors/Mauve-Neutral/2 */
+  --figma-color-mauve-neutral-3: #232225; /* Colors/Mauve-Neutral/3 */
+  --figma-color-mauve-neutral-4: #2b292d; /* Colors/Mauve-Neutral/4 */
+  --figma-color-mauve-neutral-5: #323035; /* Colors/Mauve-Neutral/5 */
+  --figma-color-mauve-neutral-6: #3c393f; /* Colors/Mauve-Neutral/6 */
+  --figma-color-mauve-neutral-7: #49474e; /* Colors/Mauve-Neutral/7 */
+  --figma-color-mauve-neutral-8: #625f69; /* Colors/Mauve-Neutral/8 */
+  --figma-color-mauve-neutral-9: #6f6d78; /* Colors/Mauve-Neutral/9 */
+  --figma-color-mauve-neutral-10: #7c7a85; /* Colors/Mauve-Neutral/10 */
+  --figma-color-mauve-neutral-11: #b5b2bc; /* Colors/Mauve-Neutral/11 */
+  --figma-color-mauve-neutral-12: #d0d0de; /* Colors/Mauve-Neutral/12 */
+  --figma-color-sage-1: #101211; /* Colors/Sage/1 */
+  --figma-color-sage-2: #171918; /* Colors/Sage/2 */
+  --figma-color-sage-3: #202221; /* Colors/Sage/3 */
+  --figma-color-sage-4: #272a29; /* Colors/Sage/4 */
+  --figma-color-sage-5: #2e3130; /* Colors/Sage/5 */
+  --figma-color-sage-6: #373b39; /* Colors/Sage/6 */
+  --figma-color-sage-7: #444947; /* Colors/Sage/7 */
+  --figma-color-sage-8: #5b625f; /* Colors/Sage/8 */
+  --figma-color-sage-9: #63706b; /* Colors/Sage/9 */
+  --figma-color-sage-10: #717d79; /* Colors/Sage/10 */
+  --figma-color-sage-11: #adb5b2; /* Colors/Sage/11 */
+  --figma-color-sage-12: #eceeed; /* Colors/Sage/12 */
+  --figma-color-olive-1: #111210; /* Colors/Olive/1 */
+  --figma-color-olive-2: #181917; /* Colors/Olive/2 */
+  --figma-color-olive-3: #212220; /* Colors/Olive/3 */
+  --figma-color-olive-4: #282a27; /* Colors/Olive/4 */
+  --figma-color-olive-5: #2f312e; /* Colors/Olive/5 */
+  --figma-color-olive-6: #383a36; /* Colors/Olive/6 */
+  --figma-color-olive-7: #454843; /* Colors/Olive/7 */
+  --figma-color-olive-8: #5c625b; /* Colors/Olive/8 */
+  --figma-color-olive-9: #687066; /* Colors/Olive/9 */
+  --figma-color-olive-10: #767d74; /* Colors/Olive/10 */
+  --figma-color-olive-11: #afb5ad; /* Colors/Olive/11 */
+  --figma-color-olive-12: #eceeec; /* Colors/Olive/12 */
+  --figma-color-sand-1: #111110; /* Colors/Sand/1 */
+  --figma-color-sand-2: #191918; /* Colors/Sand/2 */
+  --figma-color-sand-3: #222221; /* Colors/Sand/3 */
+  --figma-color-sand-4: #2a2a28; /* Colors/Sand/4 */
+  --figma-color-sand-5: #31312e; /* Colors/Sand/5 */
+  --figma-color-sand-6: #3b3a37; /* Colors/Sand/6 */
+  --figma-color-sand-7: #494844; /* Colors/Sand/7 */
+  --figma-color-sand-8: #62605b; /* Colors/Sand/8 */
+  --figma-color-sand-9: #6f6d66; /* Colors/Sand/9 */
+  --figma-color-sand-10: #7c7b74; /* Colors/Sand/10 */
+  --figma-color-sand-11: #b5b3ad; /* Colors/Sand/11 */
+  --figma-color-sand-12: #eeeeec; /* Colors/Sand/12 */
+  --figma-color-tomato-1: #181111; /* Colors/Tomato/1 */
+  --figma-color-tomato-2: #1f1513; /* Colors/Tomato/2 */
+  --figma-color-tomato-3: #391714; /* Colors/Tomato/3 */
+  --figma-color-tomato-4: #4e1511; /* Colors/Tomato/4 */
+  --figma-color-tomato-5: #5e1c16; /* Colors/Tomato/5 */
+  --figma-color-tomato-6: #6e2920; /* Colors/Tomato/6 */
+  --figma-color-tomato-7: #853a2d; /* Colors/Tomato/7 */
+  --figma-color-tomato-8: #ac4d39; /* Colors/Tomato/8 */
+  --figma-color-tomato-10: #ec6142; /* Colors/Tomato/10 */
+  --figma-color-tomato-11: #ff977d; /* Colors/Tomato/11 */
+  --figma-color-tomato-12: #fbd3cb; /* Colors/Tomato/12 */
+  --figma-color-red-1: #1f0a09; /* Colors/Red/1 */
+  --figma-color-red-2: #2a0e0c; /* Colors/Red/2 */
+  --figma-color-red-3: #381311; /* Colors/Red/3 */
+  --figma-color-red-4: #491917; /* Colors/Red/4 */
+  --figma-color-red-5: #5c211e; /* Colors/Red/5 */
+  --figma-color-red-6: #722b27; /* Colors/Red/6 */
+  --figma-color-red-7: #8d3732; /* Colors/Red/7 */
+  --figma-color-red-8: #b0463f; /* Colors/Red/8 */
+  --figma-color-red-10: #f57b74; /* Colors/Red/10 */
+  --figma-color-red-11: #ffa9a4; /* Colors/Red/11 */
+  --figma-color-red-12: #ffd9d6; /* Colors/Red/12 */
+  --figma-color-ruby-1: #191113; /* Colors/Ruby/1 */
+  --figma-color-ruby-2: #1e1517; /* Colors/Ruby/2 */
+  --figma-color-ruby-3: #3a141e; /* Colors/Ruby/3 */
+  --figma-color-ruby-4: #4e1325; /* Colors/Ruby/4 */
+  --figma-color-ruby-5: #5e1a2e; /* Colors/Ruby/5 */
+  --figma-color-ruby-6: #6f2539; /* Colors/Ruby/6 */
+  --figma-color-ruby-7: #883447; /* Colors/Ruby/7 */
+  --figma-color-ruby-8: #b3445a; /* Colors/Ruby/8 */
+  --figma-color-ruby-10: #ec5a72; /* Colors/Ruby/10 */
+  --figma-color-ruby-11: #ff949d; /* Colors/Ruby/11 */
+  --figma-color-ruby-12: #fed2e1; /* Colors/Ruby/12 */
+  --figma-color-crimson-1: #191114; /* Colors/Crimson/1 */
+  --figma-color-crimson-2: #201318; /* Colors/Crimson/2 */
+  --figma-color-crimson-3: #381525; /* Colors/Crimson/3 */
+  --figma-color-crimson-4: #4d122f; /* Colors/Crimson/4 */
+  --figma-color-crimson-5: #5c1839; /* Colors/Crimson/5 */
+  --figma-color-crimson-6: #6d2545; /* Colors/Crimson/6 */
+  --figma-color-crimson-7: #873356; /* Colors/Crimson/7 */
+  --figma-color-crimson-8: #b0436e; /* Colors/Crimson/8 */
+  --figma-color-crimson-10: #ee518a; /* Colors/Crimson/10 */
+  --figma-color-crimson-11: #ff92ad; /* Colors/Crimson/11 */
+  --figma-color-crimson-12: #fdd3e8; /* Colors/Crimson/12 */
+  --figma-color-pink-1: #191117; /* Colors/Pink/1 */
+  --figma-color-pink-2: #21121d; /* Colors/Pink/2 */
+  --figma-color-pink-3: #37172f; /* Colors/Pink/3 */
+  --figma-color-pink-4: #4b143d; /* Colors/Pink/4 */
+  --figma-color-pink-5: #591c47; /* Colors/Pink/5 */
+  --figma-color-pink-6: #692955; /* Colors/Pink/6 */
+  --figma-color-pink-7: #833869; /* Colors/Pink/7 */
+  --figma-color-pink-8: #a84885; /* Colors/Pink/8 */
+  --figma-color-pink-10: #de51a8; /* Colors/Pink/10 */
+  --figma-color-pink-11: #ff8dcc; /* Colors/Pink/11 */
+  --figma-color-pink-12: #fdd1ea; /* Colors/Pink/12 */
+  --figma-color-plum-1: #181118; /* Colors/Plum/1 */
+  --figma-color-plum-2: #201320; /* Colors/Plum/2 */
+  --figma-color-plum-3: #351a35; /* Colors/Plum/3 */
+  --figma-color-plum-4: #451d47; /* Colors/Plum/4 */
+  --figma-color-plum-5: #512454; /* Colors/Plum/5 */
+  --figma-color-plum-6: #5e3061; /* Colors/Plum/6 */
+  --figma-color-plum-7: #734079; /* Colors/Plum/7 */
+  --figma-color-plum-8: #92549c; /* Colors/Plum/8 */
+  --figma-color-plum-10: #b658c4; /* Colors/Plum/10 */
+  --figma-color-plum-11: #e796f3; /* Colors/Plum/11 */
+  --figma-color-plum-12: #f4d4f4; /* Colors/Plum/12 */
+  --figma-color-purple-1: #18111b; /* Colors/Purple/1 */
+  --figma-color-purple-2: #1e1523; /* Colors/Purple/2 */
+  --figma-color-purple-3: #301c3b; /* Colors/Purple/3 */
+  --figma-color-purple-4: #3d224e; /* Colors/Purple/4 */
+  --figma-color-purple-5: #48295c; /* Colors/Purple/5 */
+  --figma-color-purple-6: #54346b; /* Colors/Purple/6 */
+  --figma-color-purple-7: #664282; /* Colors/Purple/7 */
+  --figma-color-purple-8: #8457aa; /* Colors/Purple/8 */
+  --figma-color-purple-10: #9a5cd0; /* Colors/Purple/10 */
+  --figma-color-purple-11: #d19dff; /* Colors/Purple/11 */
+  --figma-color-purple-12: #ecd9fa; /* Colors/Purple/12 */
+  --figma-color-violet-1: #14121f; /* Colors/Violet/1 */
+  --figma-color-violet-2: #1b1525; /* Colors/Violet/2 */
+  --figma-color-violet-3: #291f43; /* Colors/Violet/3 */
+  --figma-color-violet-4: #33255b; /* Colors/Violet/4 */
+  --figma-color-violet-5: #3c2e69; /* Colors/Violet/5 */
+  --figma-color-violet-6: #473876; /* Colors/Violet/6 */
+  --figma-color-violet-7: #56468b; /* Colors/Violet/7 */
+  --figma-color-violet-8: #6958ad; /* Colors/Violet/8 */
+  --figma-color-violet-10: #7d66d9; /* Colors/Violet/10 */
+  --figma-color-violet-11: #baa7ff; /* Colors/Violet/11 */
+  --figma-color-violet-12: #e2ddfe; /* Colors/Violet/12 */
+  --figma-color-iris-1: #13131e; /* Colors/Iris/1 */
+  --figma-color-iris-2: #171625; /* Colors/Iris/2 */
+  --figma-color-iris-3: #202248; /* Colors/Iris/3 */
+  --figma-color-iris-4: #262a65; /* Colors/Iris/4 */
+  --figma-color-iris-5: #303374; /* Colors/Iris/5 */
+  --figma-color-iris-6: #3d3e82; /* Colors/Iris/6 */
+  --figma-color-iris-7: #4a4a95; /* Colors/Iris/7 */
+  --figma-color-iris-8: #5958b1; /* Colors/Iris/8 */
+  --figma-color-iris-10: #6e6ade; /* Colors/Iris/10 */
+  --figma-color-iris-11: #b1a9ff; /* Colors/Iris/11 */
+  --figma-color-iris-12: #e0dffe; /* Colors/Iris/12 */
+  --figma-color-indigo-1: #11131f; /* Colors/Indigo/1 */
+  --figma-color-indigo-2: #141726; /* Colors/Indigo/2 */
+  --figma-color-indigo-3: #182449; /* Colors/Indigo/3 */
+  --figma-color-indigo-4: #1d2e62; /* Colors/Indigo/4 */
+  --figma-color-indigo-5: #253974; /* Colors/Indigo/5 */
+  --figma-color-indigo-6: #304384; /* Colors/Indigo/6 */
+  --figma-color-indigo-7: #3a4f97; /* Colors/Indigo/7 */
+  --figma-color-indigo-8: #435db1; /* Colors/Indigo/8 */
+  --figma-color-indigo-10: #5472e4; /* Colors/Indigo/10 */
+  --figma-color-indigo-11: #9eb1ff; /* Colors/Indigo/11 */
+  --figma-color-indigo-12: #d6e1ff; /* Colors/Indigo/12 */
+  --figma-color-blue-1: #07111f; /* Colors/Blue/1 */
+  --figma-color-blue-2: #0a172b; /* Colors/Blue/2 */
+  --figma-color-blue-3: #0e203b; /* Colors/Blue/3 */
+  --figma-color-blue-4: #122b4d; /* Colors/Blue/4 */
+  --figma-color-blue-5: #173760; /* Colors/Blue/5 */
+  --figma-color-blue-6: #1c4577; /* Colors/Blue/6 */
+  --figma-color-blue-7: #235691; /* Colors/Blue/7 */
+  --figma-color-blue-8: #2d6cb5; /* Colors/Blue/8 */
+  --figma-color-blue-10: #5c99ff; /* Colors/Blue/10 */
+  --figma-color-blue-11: #8bbcff; /* Colors/Blue/11 */
+  --figma-color-blue-12: #c9e0ff; /* Colors/Blue/12 */
+  --figma-color-cyan-1: #0b161a; /* Colors/Cyan/1 */
+  --figma-color-cyan-2: #101b20; /* Colors/Cyan/2 */
+  --figma-color-cyan-3: #082c36; /* Colors/Cyan/3 */
+  --figma-color-cyan-4: #003848; /* Colors/Cyan/4 */
+  --figma-color-cyan-5: #004558; /* Colors/Cyan/5 */
+  --figma-color-cyan-6: #045468; /* Colors/Cyan/6 */
+  --figma-color-cyan-7: #12677e; /* Colors/Cyan/7 */
+  --figma-color-cyan-8: #11809c; /* Colors/Cyan/8 */
+  --figma-color-cyan-10: #23afd0; /* Colors/Cyan/10 */
+  --figma-color-cyan-11: #4ccce6; /* Colors/Cyan/11 */
+  --figma-color-cyan-12: #b6ecf7; /* Colors/Cyan/12 */
+  --figma-color-teal-1: #0d1514; /* Colors/Teal/1 */
+  --figma-color-teal-2: #111c1b; /* Colors/Teal/2 */
+  --figma-color-teal-3: #0d2d2a; /* Colors/Teal/3 */
+  --figma-color-teal-4: #023b37; /* Colors/Teal/4 */
+  --figma-color-teal-5: #084843; /* Colors/Teal/5 */
+  --figma-color-teal-6: #145750; /* Colors/Teal/6 */
+  --figma-color-teal-7: #1c6961; /* Colors/Teal/7 */
+  --figma-color-teal-8: #207e73; /* Colors/Teal/8 */
+  --figma-color-teal-10: #0eb39e; /* Colors/Teal/10 */
+  --figma-color-teal-11: #0bd8b6; /* Colors/Teal/11 */
+  --figma-color-teal-12: #adf0dd; /* Colors/Teal/12 */
+  --figma-color-jade-1: #0d1512; /* Colors/Jade/1 */
+  --figma-color-jade-2: #121c18; /* Colors/Jade/2 */
+  --figma-color-jade-3: #0f2e22; /* Colors/Jade/3 */
+  --figma-color-jade-4: #0b3b2c; /* Colors/Jade/4 */
+  --figma-color-jade-5: #114837; /* Colors/Jade/5 */
+  --figma-color-jade-6: #1b5745; /* Colors/Jade/6 */
+  --figma-color-jade-7: #246854; /* Colors/Jade/7 */
+  --figma-color-jade-8: #2a7e68; /* Colors/Jade/8 */
+  --figma-color-jade-10: #27b08b; /* Colors/Jade/10 */
+  --figma-color-jade-11: #1fd8a4; /* Colors/Jade/11 */
+  --figma-color-jade-12: #adf0d4; /* Colors/Jade/12 */
+  --figma-color-green-1: #08160f; /* Colors/Green/1 */
+  --figma-color-green-2: #0c1f15; /* Colors/Green/2 */
+  --figma-color-green-3: #102b1c; /* Colors/Green/3 */
+  --figma-color-green-4: #143824; /* Colors/Green/4 */
+  --figma-color-green-5: #18472d; /* Colors/Green/5 */
+  --figma-color-green-6: #1c5938; /* Colors/Green/6 */
+  --figma-color-green-7: #206e45; /* Colors/Green/7 */
+  --figma-color-green-8: #248654; /* Colors/Green/8 */
+  --figma-color-green-10: #3fbc82; /* Colors/Green/10 */
+  --figma-color-green-11: #71d2a5; /* Colors/Green/11 */
+  --figma-color-green-12: #bcefd6; /* Colors/Green/12 */
+  --figma-color-grass-1: #0e1511; /* Colors/Grass/1 */
+  --figma-color-bronze-1: #141110; /* Colors/Bronze/1 */
+  --figma-color-bronze-2: #1c1917; /* Colors/Bronze/2 */
+  --figma-color-bronze-3: #262220; /* Colors/Bronze/3 */
+  --figma-color-bronze-4: #302a27; /* Colors/Bronze/4 */
+  --figma-color-bronze-5: #3b3330; /* Colors/Bronze/5 */
+  --figma-color-bronze-6: #493e3a; /* Colors/Bronze/6 */
+  --figma-color-bronze-7: #5a4c47; /* Colors/Bronze/7 */
+  --figma-color-bronze-8: #6f5f58; /* Colors/Bronze/8 */
+  --figma-color-bronze-10: #ae8c7e; /* Colors/Bronze/10 */
+  --figma-color-bronze-11: #d4b3a5; /* Colors/Bronze/11 */
+  --figma-color-bronze-12: #ede0d9; /* Colors/Bronze/12 */
+  --figma-color-gold-1: #121211; /* Colors/Gold/1 */
+  --figma-color-gold-2: #1b1a17; /* Colors/Gold/2 */
+  --figma-color-gold-3: #24231f; /* Colors/Gold/3 */
+  --figma-color-gold-4: #2d2b26; /* Colors/Gold/4 */
+  --figma-color-gold-5: #38352e; /* Colors/Gold/5 */
+  --figma-color-gold-6: #444039; /* Colors/Gold/6 */
+  --figma-color-gold-7: #544f46; /* Colors/Gold/7 */
+  --figma-color-gold-8: #696256; /* Colors/Gold/8 */
+  --figma-color-gold-10: #a39073; /* Colors/Gold/10 */
+  --figma-color-gold-11: #cbb99f; /* Colors/Gold/11 */
+  --figma-color-gold-12: #e8e2d9; /* Colors/Gold/12 */
+  --figma-color-brown-1: #12110f; /* Colors/Brown/1 */
+  --figma-color-brown-2: #1c1816; /* Colors/Brown/2 */
+  --figma-color-brown-3: #28211d; /* Colors/Brown/3 */
+  --figma-color-brown-4: #322922; /* Colors/Brown/4 */
+  --figma-color-brown-5: #3e3128; /* Colors/Brown/5 */
+  --figma-color-brown-6: #4d3c2f; /* Colors/Brown/6 */
+  --figma-color-brown-7: #614a39; /* Colors/Brown/7 */
+  --figma-color-brown-8: #7c5f46; /* Colors/Brown/8 */
+  --figma-color-brown-10: #b88c67; /* Colors/Brown/10 */
+  --figma-color-brown-11: #dbb594; /* Colors/Brown/11 */
+  --figma-color-brown-12: #f2e1ca; /* Colors/Brown/12 */
+  --figma-color-grass-2: #141a15; /* Colors/Grass/2 */
+  --figma-color-grass-3: #1b2a1e; /* Colors/Grass/3 */
+  --figma-color-grass-4: #1d3a24; /* Colors/Grass/4 */
+  --figma-color-grass-5: #25482d; /* Colors/Grass/5 */
+  --figma-color-grass-6: #2d5736; /* Colors/Grass/6 */
+  --figma-color-grass-7: #366740; /* Colors/Grass/7 */
+  --figma-color-grass-8: #3e7949; /* Colors/Grass/8 */
+  --figma-color-grass-10: #53b365; /* Colors/Grass/10 */
+  --figma-color-grass-11: #71d083; /* Colors/Grass/11 */
+  --figma-color-grass-12: #c2f0c2; /* Colors/Grass/12 */
+  --figma-color-orange-1: #17120e; /* Colors/Orange/1 */
+  --figma-color-amber-plus-1: #1b1304; /* Colors/Amber+/1 */
+  --figma-color-amber-plus-2: #241905; /* Colors/Amber+/2 */
+  --figma-color-amber-plus-3: #322207; /* Colors/Amber+/3 */
+  --figma-color-amber-plus-4: #412d08; /* Colors/Amber+/4 */
+  --figma-color-amber-plus-5: #543b09; /* Colors/Amber+/5 */
+  --figma-color-amber-plus-6: #6b4a09; /* Colors/Amber+/6 */
+  --figma-color-amber-plus-7: #875c08; /* Colors/Amber+/7 */
+  --figma-color-amber-plus-8: #a97207; /* Colors/Amber+/8 */
+  --figma-color-amber-plus-10: #f5aa2e; /* Colors/Amber+/10 */
+  --figma-color-amber-plus-11: #ffbf63; /* Colors/Amber+/11 */
+  --figma-color-amber-plus-12: #ffe2b3; /* Colors/Amber+/12 */
+  --figma-color-orange-2: #1e160f; /* Colors/Orange/2 */
+  --figma-color-orange-3: #331e0b; /* Colors/Orange/3 */
+  --figma-color-orange-4: #462100; /* Colors/Orange/4 */
+  --figma-color-orange-5: #562800; /* Colors/Orange/5 */
+  --figma-color-orange-6: #66350c; /* Colors/Orange/6 */
+  --figma-color-orange-7: #7e451d; /* Colors/Orange/7 */
+  --figma-color-orange-8: #a35829; /* Colors/Orange/8 */
+  --figma-color-orange-10: #ff801f; /* Colors/Orange/10 */
+  --figma-color-orange-11: #ffa057; /* Colors/Orange/11 */
+  --figma-color-orange-12: #ffe0c2; /* Colors/Orange/12 */
+  --figma-color-yellow-1: #14120b; /* Colors/Yellow/1 */
+  --figma-color-yellow-2: #1b180f; /* Colors/Yellow/2 */
+  --figma-color-yellow-3: #2d2305; /* Colors/Yellow/3 */
+  --figma-color-yellow-4: #362b00; /* Colors/Yellow/4 */
+  --figma-color-yellow-5: #433500; /* Colors/Yellow/5 */
+  --figma-color-yellow-6: #524202; /* Colors/Yellow/6 */
+  --figma-color-yellow-7: #665417; /* Colors/Yellow/7 */
+  --figma-color-yellow-8: #836a21; /* Colors/Yellow/8 */
+  --figma-color-yellow-10: #ffff57; /* Colors/Yellow/10 */
+  --figma-color-yellow-11: #f5e147; /* Colors/Yellow/11 */
+  --figma-color-yellow-12: #f6eeb4; /* Colors/Yellow/12 */
+  --figma-color-lime-1: #11130c; /* Colors/Lime/1 */
+  --figma-color-lime-2: #151a10; /* Colors/Lime/2 */
+  --figma-color-lime-3: #1f2917; /* Colors/Lime/3 */
+  --figma-color-lime-4: #29371d; /* Colors/Lime/4 */
+  --figma-color-lime-5: #334423; /* Colors/Lime/5 */
+  --figma-color-lime-6: #3d522a; /* Colors/Lime/6 */
+  --figma-color-lime-7: #496231; /* Colors/Lime/7 */
+  --figma-color-lime-8: #577538; /* Colors/Lime/8 */
+  --figma-color-lime-10: #d4ff70; /* Colors/Lime/10 */
+  --figma-color-lime-11: #bde56c; /* Colors/Lime/11 */
+  --figma-color-lime-12: #e3f7ba; /* Colors/Lime/12 */
+  --figma-color-mint-1: #0e1515; /* Colors/Mint/1 */
+  --figma-color-mint-2: #0f1b1b; /* Colors/Mint/2 */
+  --figma-color-mint-3: #092c2b; /* Colors/Mint/3 */
+  --figma-color-mint-4: #003a38; /* Colors/Mint/4 */
+  --figma-color-mint-5: #004744; /* Colors/Mint/5 */
+  --figma-color-mint-6: #105650; /* Colors/Mint/6 */
+  --figma-color-mint-7: #1e685f; /* Colors/Mint/7 */
+  --figma-color-mint-8: #277f70; /* Colors/Mint/8 */
+  --figma-color-mint-10: #a8f5e5; /* Colors/Mint/10 */
+  --figma-color-mint-11: #58d5ba; /* Colors/Mint/11 */
+  --figma-color-mint-12: #c4f5e1; /* Colors/Mint/12 */
+  --figma-color-sky-1: #0d141f; /* Colors/Sky/1 */
+  --figma-color-sky-2: #111a27; /* Colors/Sky/2 */
+  --figma-color-sky-3: #112840; /* Colors/Sky/3 */
+  --figma-color-sky-4: #113555; /* Colors/Sky/4 */
+  --figma-color-sky-5: #154467; /* Colors/Sky/5 */
+  --figma-color-sky-6: #1b537b; /* Colors/Sky/6 */
+  --figma-color-sky-7: #1f6692; /* Colors/Sky/7 */
+  --figma-color-sky-8: #197cae; /* Colors/Sky/8 */
+  --figma-color-sky-10: #a8eeff; /* Colors/Sky/10 */
+  --figma-color-sky-11: #75c7f0; /* Colors/Sky/11 */
+  --figma-color-sky-12: #c2f3ff; /* Colors/Sky/12 */
+  --figma-color-overlays-black-white-1: rgba(255, 255, 255, 0.04); /* Colors/Overlays/Black-white/1 */
+  --figma-color-overlays-black-white-2: rgba(255, 255, 255, 0.11); /* Colors/Overlays/Black-white/2 */
+  --figma-color-overlays-black-white-3: rgba(255, 255, 255, 0.16); /* Colors/Overlays/Black-white/3 */
+  --figma-color-overlays-black-white-4: rgba(255, 255, 255, 0.22); /* Colors/Overlays/Black-white/4 */
+  --figma-color-overlays-black-white-5: rgba(255, 255, 255, 0.3); /* Colors/Overlays/Black-white/5 */
+  --figma-color-overlays-black-white-6: rgba(255, 255, 255, 0.4); /* Colors/Overlays/Black-white/6 */
+  --figma-color-overlays-black-white-7: rgba(255, 255, 255, 0.5); /* Colors/Overlays/Black-white/7 */
+  --figma-color-overlays-black-white-8: rgba(255, 255, 255, 0.6); /* Colors/Overlays/Black-white/8 */
+  --figma-color-overlays-black-white-9: rgba(255, 255, 255, 0.7); /* Colors/Overlays/Black-white/9 */
+  --figma-color-overlays-black-white-10: rgba(255, 255, 255, 0.8); /* Colors/Overlays/Black-white/10 */
+  --figma-color-overlays-black-white-11: rgba(255, 255, 255, 0.9); /* Colors/Overlays/Black-white/11 */
+  --figma-color-overlays-black-white-12: rgba(255, 255, 255, 0.95); /* Colors/Overlays/Black-white/12 */
+}

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>工作台 Design System · 组件与规范中心</title>
+  <link rel="icon" href="assets/design-system-icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="tokens/figma-tokens.css?v=20261211a">
+  <link rel="stylesheet" href="tokens/semantic.css?v=20261211a">
+  <link rel="stylesheet" href="tokens.css?v=20261209b">
+  <link rel="stylesheet" href="components/core.css?v=20261209b">
+  <link rel="stylesheet" href="design-system.css?v=icons3">
+  <script src="components/inline-icons.js?v=ip1" defer></script>
+  <script src="extensions-data.js?v=ip1" defer></script>
+  <script src="components/ds-bundle.js?v=ip1" defer></script>
+  <script src="icons/core.js?v=ip1" defer></script>
+  <script src="icons/studio.js?v=ip1" defer></script>
+  <script src="design-system.js?v=ip1" defer></script>
+</head>
+<body>
+  <div class="ds-shell">
+    <header class="ds-topbar">
+      <div class="ds-topbar-inner">
+        <a class="ds-brand" href="#foundations">
+          <span class="ds-brand-wordmark">工作台 Design System</span>
+          <span id="ds-version-pill" class="ds-brand-ver">v0.1</span>
+        </a>
+
+        <nav class="ds-top-tabs" aria-label="设计系统一级导航">
+          <a href="#foundations" data-ds-tab="foundations" aria-current="page">Foundations</a>
+          <a href="#components" data-ds-tab="components">Components</a>
+          <a href="#icons" data-ds-tab="icons">Icons</a>
+          <a href="#agent-docs" data-ds-tab="agent-docs">Agent &amp; Docs</a>
+          <a href="#audit" data-ds-tab="audit">Audit</a>
+        </nav>
+
+        <div class="ds-topbar-actions">
+          <a id="ds-figma-global" class="ds-text-link" href="https://www.figma.com/design/cNZuY3R4Dr26HE2AQgr29N/%E5%B7%A5%E4%BD%9C%E5%8F%B0-demo" target="_blank" rel="noopener noreferrer">
+            Figma ↗
+          </a>
+          <a class="ds-primary-link" href="index.html">打开 Demo ↗</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="ds-main" class="ds-main">
+      <div class="ds-loading">正在加载 Design System 数据...</div>
+    </main>
+  </div>
+
+  <div id="ds-toast" class="ds-toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>
